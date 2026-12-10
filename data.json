@@ -1,0 +1,151 @@
+{
+  "updated_at": "2026-12-10T21:20:49Z",
+  "date": "2026-12-10",
+  "paper": true,
+  "market_open": false,
+  "desks": {
+    "stocks": {
+      "budget": 1000.0,
+      "day_pl": -68.92,
+      "stop_at": -150.0,
+      "lock_at": 200.0,
+      "halted": null
+    },
+    "crypto": {
+      "budget": 1000.0,
+      "day_pl": 0,
+      "stop_at": -150.0,
+      "lock_at": 200.0,
+      "halted": null
+    }
+  },
+  "totals": {
+    "actual_today": -68.92,
+    "potential_today": 0,
+    "actual_all": -68.92,
+    "potential_all": 0,
+    "taken_all": 3,
+    "passed_all": 0,
+    "taken_today": 3,
+    "passed_today": 0,
+    "wins": 0,
+    "losses": 3,
+    "since": "2026-12-10",
+    "bot_vs_spy": {
+      "bot": -68.92,
+      "spy": -51.17,
+      "since": "2026-12-10"
+    }
+  },
+  "members": [
+    {
+      "id": "goldie",
+      "name": "Goldie Bullard",
+      "title": "The Greedy One",
+      "right": 0,
+      "calls": 0
+    },
+    {
+      "id": "margaret",
+      "name": "Margaret Hale",
+      "title": "The Conservative",
+      "right": 0,
+      "calls": 0
+    },
+    {
+      "id": "professor",
+      "name": "Dr. Felix Brandt",
+      "title": "The Professor",
+      "right": 0,
+      "calls": 0
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia Wire",
+      "title": "The News Hound",
+      "right": 0,
+      "calls": 0
+    },
+    {
+      "id": "vic",
+      "name": "Vic Contrario",
+      "title": "The Contrarian",
+      "right": 0,
+      "calls": 0
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-10",
+      "actual": -68.92,
+      "potential": 0.0,
+      "taken": 3,
+      "passed": 0,
+      "wins": 0,
+      "losses": 3,
+      "account_day_pl": -68.92
+    }
+  ],
+  "trades": [
+    {
+      "date": "2026-12-10",
+      "time_et": "14:31",
+      "desk": "stocks",
+      "symbol": "VRSK",
+      "qty": 14.0,
+      "entry": 212.92,
+      "stop": 210.89,
+      "target": 216.5,
+      "max_loss": 28.42,
+      "approve": null,
+      "votes_n": 0,
+      "votes": [],
+      "decision": "taken",
+      "source": "no board",
+      "result": "close",
+      "exit": 211.43,
+      "pl": -20.86,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-10",
+      "time_et": "14:31",
+      "desk": "stocks",
+      "symbol": "LSCC",
+      "qty": 21.0,
+      "entry": 140.46,
+      "stop": 138.39,
+      "target": 144.18,
+      "max_loss": 43.47,
+      "approve": null,
+      "votes_n": 0,
+      "votes": [],
+      "decision": "taken",
+      "source": "no board",
+      "result": "stop",
+      "exit": 138.36,
+      "pl": -44.1,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-10",
+      "time_et": "14:31",
+      "desk": "stocks",
+      "symbol": "DIS",
+      "qty": 22.0,
+      "entry": 133.04,
+      "stop": 132.37,
+      "target": 134.35,
+      "max_loss": 14.74,
+      "approve": null,
+      "votes_n": 0,
+      "votes": [],
+      "decision": "taken",
+      "source": "no board",
+      "result": "close",
+      "exit": 132.86,
+      "pl": -3.96,
+      "pl_kind": "actual"
+    }
+  ]
+}

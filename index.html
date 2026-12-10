@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Paper Desk</title>
+<meta name="description" content="A paper-money trading desk: Benny trades stocks, Ziggy trades crypto, and a five-member board votes on every trade. Actual results for taken trades, potential results for vetoed ones.">
+<meta name="claude:search" content="Public pixel-art dashboard for an automated paper trading bot: an animated pixel office with a stock trader, a crypto trader and a five-member board on the couch, plus actual P&L for taken trades, potential P&L for vetoed trades, a full trade log with every board vote, desk day stops, board scorecard and daily history. Paper money only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a friendly office game that tells the truth about fake money
+   IDEA the trading floor as a pixel office; the numbers below are its scoreboard
+   PICTURE an animated night/day office: board on the couch, Benny and Ziggy at their desks facing their screens
+   COLOUR deep navy ground, warm wood, lamp gold; green for gains, red for losses, always with a sign and a word
+   TYPE Press Start 2P for small labels + Inter for everything people read
+   LAYOUT laptop: scene full width, four score tiles, two desk cards, trade log, board, days. phone: one column, trade rows become cards */
+:root{color-scheme:dark;--bg:#0c1020;--panel:#141a2e;--panel2:#1a2140;--line:#28315a;--ink:#eef1f8;--mute:#a3acc6;--dim:#7d87a6;--win:#3ddc84;--loss:#ff6b6b;--gold:#ffcf5a;--blue:#6fa8ff;--violet:#b48aff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(3.5vw,14px)}
+.px{font-family:"Press Start 2P",monospace;font-weight:400;letter-spacing:.02em}
+header{padding:28px 0 14px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+h1{margin:0;font:400 clamp(18px,2.6vw,28px)/1.35 "Press Start 2P",monospace}
+.lede{margin:8px 0 0;color:var(--mute);max-width:64ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 13px/1 Inter,sans-serif;padding:8px 10px;border:1px solid var(--line);background:var(--panel);border-radius:4px;color:var(--mute);display:inline-flex;gap:6px;align-items:center}
+.chip b{color:var(--ink)}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--dim)}
+.dot.on{background:var(--win)}
+.banner{margin:0 0 12px;padding:10px 14px;border:2px dashed var(--gold);color:var(--gold);border-radius:4px;font-weight:600}
+.stage{position:relative;border:4px solid #05070f;outline:2px solid var(--line);background:#000;border-radius:6px;overflow:hidden}
+.stage{container-type:inline-size}
+.stage canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges}
+.ov{position:absolute;left:0;right:0;top:0;aspect-ratio:384/216;pointer-events:none;font-family:"Press Start 2P",monospace;--u:calc(100cqw / 384)}
+.ov>*{position:absolute;font-size:max(5px,calc(var(--u) * 5));line-height:1.35;white-space:nowrap;color:#eef1f8}
+.ov .hud{font-size:max(6px,calc(var(--u) * 5));left:calc(var(--u)*3);top:calc(var(--u)*3);background:#0c1020;border:3px solid #ffcf5a;padding:.55em .75em;display:grid;gap:.4em}
+.ov .hud b{color:#ffcf5a;font-weight:400}
+.ov .tag{transform:translateX(-50%);background:#0c1020;border:2px solid currentColor;padding:.4em .55em;font-size:max(4px,calc(var(--u) * 4.2))}
+.ov .vote{left:calc(var(--u)*49);top:calc(var(--u)*68.5);display:grid;gap:.35em;font-size:max(4px,calc(var(--u) * 4.6))}
+.ov .wb{left:calc(var(--u)*344.5);top:calc(var(--u)*72);display:grid;gap:.3em;color:#3a3f55;font-size:max(3px,calc(var(--u) * 3.8))}
+.ov .bub{transform:translate(-50%,-100%);background:#fff;color:#1b1420;border:2px solid #1b1420;padding:.35em .5em}
+.ov .halt{transform:translateX(-50%);background:#ffcf5a;color:#1b1420;border:2px solid #1b1420;padding:.3em .5em}
+.g{color:#3ddc84}.r{color:#ff6b6b}.w{color:#eef1f8}
+.sbar{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;background:#0c1020;border-top:2px solid #28315a;padding:10px 12px;font:400 11px/1.4 "Press Start 2P",monospace;color:#9aa4c0}
+.sbar span b{font-weight:400}
+.stage .cap{position:absolute;right:8px;bottom:8px;font-size:12px;color:#cfd6ea;background:rgba(5,7,15,.72);padding:4px 8px;border-radius:3px}
+section{padding:26px 0 4px}
+h2{margin:0 0 4px;font:400 14px/1.6 "Press Start 2P",monospace}
+.hint{margin:0 0 14px;color:var(--mute);font-size:15px;max-width:80ch}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:6px;align-content:start}
+.tile .k{font:400 10px/1.6 "Press Start 2P",monospace;color:var(--mute)}
+.tile .v{font:700 clamp(28px,3.4vw,40px)/1.05 Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.tile .s{color:var(--mute);font-size:14px}
+.tile .s b{color:var(--ink);font-variant-numeric:tabular-nums}
+.pos{color:var(--win)}.neg{color:var(--loss)}.zero{color:var(--ink)}
+.desks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.desk{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:10px}
+.desk .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.desk h3{margin:0;font:400 12px/1.6 "Press Start 2P",monospace}
+.desk .pl{font:700 26px/1 Inter,sans-serif;font-variant-numeric:tabular-nums}
+.meter{position:relative;height:14px;background:var(--panel2);border:1px solid var(--line);border-radius:3px}
+.meter .zero{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--mute)}
+.meter .fill{position:absolute;top:2px;bottom:2px;border-radius:2px}
+.meter .fill.pos{background:var(--win)}.meter .fill.neg{background:var(--loss)}
+.mlab{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.status{font-size:14px;color:var(--mute)}
+.status b{color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 12px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:5px;overflow:hidden}
+.seg span{padding:0 10px;color:var(--dim);font-size:13px;display:flex;align-items:center;background:var(--panel)}
+.seg button{font:600 14px Inter,sans-serif;color:var(--mute);background:var(--panel);border:0;border-left:1px solid var(--line);padding:0 14px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--gold);color:#1a1300}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tablewrap{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font:600 12px/1.3 Inter,sans-serif;color:var(--mute);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--panel2);text-transform:uppercase;letter-spacing:.05em}
+td{padding:10px 12px;border-bottom:1px solid #1f2747;vertical-align:middle;font-size:15px}
+th.r,td.r{text-align:right}
+tr.day td{background:#10162b;color:var(--mute);font-size:13px;font-weight:600;padding:8px 12px}
+tr.day td b{color:var(--ink)}
+.sym{font-weight:700}
+.sub{color:var(--dim);font-size:13px}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:3px;white-space:nowrap}
+.b-taken{background:#123a2a;color:#9ff0c4;border:1px solid #1f6b48}
+.b-vetoed{background:#3a1620;color:#ffb3b3;border:1px solid #7a2a36}
+.b-skipped{background:#2e2a12;color:#ffe08a;border:1px solid #6b5a1f}
+.b-test{background:#1d2747;color:#c3cbe6;border:1px solid #33407a}
+.votes{display:inline-flex;gap:3px;vertical-align:middle;margin-right:6px}
+.votes i{width:18px;height:18px;font:700 10px/18px Inter,sans-serif;text-align:center;font-style:normal;border-radius:3px;color:#0c1020}
+.votes i.y{background:var(--win)}.votes i.n{background:var(--loss)}
+.kind{display:block;font-size:11px;font-weight:600;color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
+.more{font:600 13px Inter,sans-serif;color:var(--blue);background:none;border:1px solid var(--line);border-radius:4px;padding:0 10px;min-height:36px;cursor:pointer}
+tr.detail td{background:#0f1428;padding:12px 16px 16px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 18px;margin-bottom:10px}
+.dgrid div{font-size:14px;color:var(--mute)}
+.dgrid b{display:block;color:var(--ink);font-variant-numeric:tabular-nums}
+.vlist{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.vlist li{font-size:14px;color:var(--mute)}
+.vlist li b{color:var(--ink)}
+tfoot td{background:var(--panel2);font-weight:600;color:var(--mute);border-bottom:0}
+tfoot td b{color:var(--ink)}
+.empty{padding:28px;text-align:center;color:var(--mute)}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.member{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;display:grid;gap:6px;justify-items:start}
+.member canvas{width:64px;height:auto;image-rendering:pixelated;background:#1d2547;border-radius:4px}
+.member b{font-size:15px}
+.member .t{color:var(--mute);font-size:13px}
+.bar{width:100%;height:8px;background:var(--panel2);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold)}
+.days td,.days th{white-space:nowrap}
+footer{padding:30px 0 40px;color:var(--dim);font-size:14px}
+footer p{margin:6px 0;max-width:80ch}
+@media(max-width:980px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+@media(max-width:720px){
+  .desks{grid-template-columns:minmax(0,1fr)}
+  table.trades thead{display:none}
+  table.trades,table.trades tbody,table.trades tr,table.trades td,table.trades tfoot{display:block;width:100%}
+  table.trades tr.row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px;border-bottom:1px solid #1f2747}
+  table.trades tr.row td{border:0;padding:0}
+  table.trades tr.row td[data-l]::before{content:attr(data-l) ": ";color:var(--dim);font-size:13px}
+  table.trades tr.row td.r{text-align:right}
+  table.trades tr.row td.time::before,table.trades tr.row td.plc::before{content:none}
+  .days{display:block;overflow-x:auto}
+}
+@media(max-width:480px){.tiles{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>The Paper Desk</h1>
+    <p class="lede">One desk trades stocks, one trades crypto, and a board of five votes on every trade before it happens. All with fake money on a paper account.</p>
+  </div>
+  <div class="chips" aria-live="polite">
+    <span class="chip">Paper money only</span>
+    <span class="chip" id="mkt"><span class="dot"></span> Market</span>
+    <span class="chip" id="upd">Loading...</span>
+  </div>
+</header>
+<div id="banner"></div>
+<div class="stage"><canvas id="scene" width="384" height="216" role="img" aria-label="Pixel office: the board on the couch, the stocks desk and the crypto desk"></canvas>
+<div class="ov" aria-hidden="true"><div class="hud"><b>PAPER DESK</b><span id="o-today"></span><span id="o-count"></span></div>
+<div class="tag" id="o-stocks"></div><div class="tag" id="o-crypto"></div><div class="vote" id="o-vote"></div><div class="wb" id="o-wb"></div>
+<div class="bub" id="o-bub"></div><div class="halt" id="o-hs"></div><div class="halt" id="o-hc"></div></div>
+<div class="sbar" id="sbar"></div></div>
+
+<section aria-labelledby="h-score">
+  <h2 id="h-score">Scoreboard</h2>
+  <p class="hint"><b>Actual P&amp;L</b> is real paper-account money from trades the board approved. <b>Potential P&amp;L</b> is what the trades the board turned down would have made, played forward with real prices.</p>
+  <div class="tiles" id="tiles"></div>
+</section>
+
+<section aria-labelledby="h-desks">
+  <h2 id="h-desks">Today's desks</h2>
+  <p class="hint">Each desk has $1,000 a day and risks at most $100 per trade. A desk stops for the day if it is down 15% or up 20%.</p>
+  <div class="desks" id="desks"></div>
+</section>
+
+<section aria-labelledby="h-trades">
+  <h2 id="h-trades">Every trade idea</h2>
+  <p class="hint">Every idea the board voted on, taken or not. Open a row to see each member's vote and reason.</p>
+  <div class="filters">
+    <div class="seg" role="group" aria-label="Show"><span>Show</span><button data-f="show" data-v="all">All</button><button data-f="show" data-v="taken">Taken</button><button data-f="show" data-v="passed">Vetoed</button></div>
+    <div class="seg" role="group" aria-label="Desk"><span>Desk</span><button data-f="desk" data-v="all">Both</button><button data-f="desk" data-v="stocks">Stocks</button><button data-f="desk" data-v="crypto">Crypto</button></div>
+    <div class="seg" role="group" aria-label="When"><span>When</span><button data-f="range" data-v="today">Today</button><button data-f="range" data-v="7">7 days</button><button data-f="range" data-v="all">All</button></div>
+  </div>
+  <div class="tablewrap"><table class="trades" id="trades"></table></div>
+</section>
+
+<section aria-labelledby="h-board">
+  <h2 id="h-board">The board's record</h2>
+  <p class="hint">A right call is a yes on a trade that made money, or a no on one that would have lost. Only finished trades count.</p>
+  <div class="board" id="board"></div>
+</section>
+
+<section aria-labelledby="h-days">
+  <h2 id="h-days">Day by day</h2>
+  <div class="tablewrap"><table class="days" id="days"></table></div>
+</section>
+
+<footer>
+  <p>Paper trading with fake money on an Alpaca paper account. Nothing here is investment advice.</p>
+  <p>Updates about once an hour during market hours. Times are New York time (ET).</p>
+</footer>
+</div>
+
+<script>
+{
+// ------------------------------------------------------------------ data
+const MEMBERS = {
+  goldie: {name: "Goldie Bullard", short: "G", skin: "#f0b98f", skinD: "#cf9670", shirt: "#f4f1ea", shirtD: "#c9c6bf", hair: "#4a2c16", style: "slick", pants: "#2b2f45", extras: ["suspenders", "chain"]},
+  margaret: {name: "Margaret Hale", short: "M", skin: "#f6d2b8", skinD: "#d9ae90", shirt: "#9a5bb5", shirtD: "#7a4590", hair: "#d0d3dc", style: "bob", pants: "#3a3550", extras: ["glasses", "pearls"], glass: "#c9a14a"},
+  professor: {name: "Dr. Felix Brandt", short: "P", skin: "#eab896", skinD: "#c99a78", shirt: "#a57c4f", shirtD: "#80603a", hair: "#f2f2f2", style: "wild", pants: "#4a3a28", extras: ["glasses", "bowtie"], glass: "#2a2a2a"},
+  nadia: {name: "Nadia Wire", short: "N", skin: "#a86f4c", skinD: "#87573a", shirt: "#e7edf4", shirtD: "#b9c3d0", hair: "#1c1310", style: "long", pants: "#2b3a55", extras: ["headset", "badge"]},
+  vic: {name: "Vic Contrario", short: "V", skin: "#d9a582", skinD: "#b38464", shirt: "#26262e", shirtD: "#15151a", hair: "#141414", style: "short", pants: "#1d1d24", extras: ["stubble", "brow"]}
+};
+const ORDER = ["goldie", "margaret", "professor", "nadia", "vic"];
+let D = null;
+const state = {show: "all", desk: "all", range: "all", open: new Set()};
+
+const fmt = new Intl.NumberFormat("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const money = v => v == null ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + "$" + fmt.format(Math.abs(v));
+const cls = v => v == null || Math.abs(v) < 0.005 ? "zero" : v > 0 ? "pos" : "neg";
+const price = v => v == null ? "—" : "$" + (v >= 100 ? v.toFixed(2) : v >= 1 ? v.toFixed(2) : v.toPrecision(4));
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
+const qtyf = q => q == null ? "" : (Math.abs(q - Math.round(q)) < 1e-9 ? String(Math.round(q)) : (+q).toPrecision(4).replace(/\.?0+$/, ""));
+const t12 = hhmm => { if (!hhmm) return ""; const [h, m] = hhmm.split(":").map(Number); return ((h + 11) % 12 + 1) + ":" + String(m).padStart(2, "0") + (h < 12 ? " AM" : " PM"); };
+const dayName = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", {weekday: "short", month: "short", day: "numeric", timeZone: "UTC"});
+const RESULT = {target: "Hit target", stop: "Stopped out", close: "Closed at end of day", open: "Still open", pending: "Waiting to fill", canceled: "Never filled"};
+const DECISION = {taken: ["Taken", "b-taken"], vetoed: ["Vetoed", "b-vetoed"], skipped: ["Approved, not placed", "b-skipped"]};
+
+async function load() {
+  try {
+    const r = await fetch("data.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    D = await r.json();
+    render();
+  } catch (e) {
+    if (window.__DATA && !D) { D = window.__DATA; render(); return; }
+    document.getElementById("upd").textContent = "Couldn't load the latest numbers";
+  }
+}
+
+function render() {
+  const T = D.totals || {};
+  document.getElementById("banner").innerHTML = D.sample ? `<p class="banner">Sample numbers for a preview. The real site shows the paper account's actual trades.</p>` : "";
+  const mk = document.getElementById("mkt");
+  mk.innerHTML = `<span class="dot ${D.market_open ? "on" : ""}"></span> Market <b>${D.market_open ? "open" : "closed"}</b>`;
+  const up = new Date(D.updated_at);
+  const et = up.toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"});
+  const ago = Math.round((Date.now() - up) / 60000);
+  document.getElementById("upd").innerHTML = `Updated <b>${esc(et)} ET</b>${ago > 90 && !D.sample ? ` (${ago > 1440 ? Math.round(ago / 1440) + " d" : Math.round(ago / 60) + " h"} ago)` : ""}`;
+
+  // tiles
+  const saved = -(T.potential_all || 0), savedT = -(T.potential_today || 0);
+  const vs = T.bot_vs_spy;
+  const tiles = [
+    {k: "Actual P&L", v: T.actual_today, sub: `Today, from <b>${T.taken_today || 0}</b> trade${T.taken_today === 1 ? "" : "s"} taken.<br>All time: <b class="${cls(T.actual_all)}">${money(T.actual_all)}</b> from ${T.taken_all || 0} (${T.wins || 0} won, ${T.losses || 0} lost).`},
+    {k: "Potential P&L", v: T.potential_today, sub: `What today's <b>${T.passed_today || 0}</b> vetoed idea${T.passed_today === 1 ? "" : "s"} would have made.<br>All time: <b class="${cls(T.potential_all)}">${money(T.potential_all)}</b> from ${T.passed_all || 0}.`},
+    {k: saved >= 0 ? "Vetoes saved" : "Vetoes cost", v: Math.abs(saved), neutralSign: true, cls: saved >= 0 ? "pos" : "neg", sub: saved >= 0 ? `Saying no avoided this much in losses, all time.<br>Today: <b>${money(savedT)}</b>.` : `Saying no missed this much in gains, all time.<br>Today: <b>${money(savedT)}</b>.`},
+    {k: "Versus SPY", v: vs ? vs.bot - vs.spy : null, sub: vs ? `Bot <b class="${cls(vs.bot)}">${money(vs.bot)}</b> vs SPY <b class="${cls(vs.spy)}">${money(vs.spy)}</b> with the same budget, since ${dayName(vs.since)}.` : `Starts after the first full trading day is logged.`}
+  ];
+  document.getElementById("tiles").innerHTML = tiles.map(t => `<div class="tile"><span class="k">${t.k}</span><span class="v ${t.cls || cls(t.v)}">${t.v == null ? "—" : t.neutralSign ? "$" + fmt.format(t.v) : money(t.v)}</span><span class="s">${t.sub}</span></div>`).join("");
+
+  // desks
+  const desks = D.desks || {};
+  document.getElementById("desks").innerHTML = [["stocks", "Stocks desk"], ["crypto", "Crypto desk"]].map(([k, name]) => {
+    const d = desks[k] || {budget: 1000, day_pl: 0, stop_at: -150, lock_at: 200};
+    const lo = d.stop_at, hi = d.lock_at, span = hi - lo, z = (-lo) / span * 100;
+    const v = Math.max(lo, Math.min(hi, d.day_pl || 0)), p = (v - lo) / span * 100;
+    const left = Math.min(z, p), w = Math.abs(p - z);
+    const todays = (D.trades || []).filter(t => t.date === D.date && t.desk === k);
+    const tk = todays.filter(t => t.decision === "taken").length, ps = todays.length - tk;
+    const st = d.halted ? `<b>Done for the day.</b> ${esc(/profit/.test(d.halted) ? "Profit locked at +20%." : "Stopped out at −15%.")}` : D.market_open ? `<b>Trading.</b> ${tk} taken, ${ps} vetoed today.` : `<b>Market closed.</b> ${tk} taken, ${ps} vetoed today.`;
+    return `<div class="desk"><div class="top"><h3>${name}</h3><span class="pl ${cls(d.day_pl)}">${money(d.day_pl || 0)}</span></div>
+      <div class="meter" role="img" aria-label="${name} day P&L ${money(d.day_pl || 0)} on a scale from ${money(lo)} to ${money(hi)}"><span class="fill ${v >= 0 ? "pos" : "neg"}" style="left:${left}%;width:${w}%"></span><span class="zero" style="left:calc(${z}% - 1px)"></span></div>
+      <div class="mlab"><span>Stops at ${money(lo)}</span><span>Locks profit at ${money(hi)}</span></div>
+      <div class="status">${st}</div></div>`;
+  }).join("");
+
+  renderTrades();
+  renderBoard();
+  renderDays();
+  scene.update(D);
+}
+
+function filtered() {
+  const all = D.trades || [];
+  const dates = [...new Set(all.map(t => t.date))].sort().reverse();
+  let cut = null;
+  if (state.range === "today") cut = D.date;
+  else if (state.range === "7") { const c = new Date(D.date + "T12:00:00Z"); c.setUTCDate(c.getUTCDate() - 6); cut = c.toISOString().slice(0, 10); }
+  return all.filter(t => (state.show === "all" || (state.show === "taken" ? t.decision === "taken" : t.decision !== "taken"))
+    && (state.desk === "all" || t.desk === state.desk) && (!cut || (state.range === "today" ? t.date === cut : t.date >= cut)));
+}
+function voteDots(t) {
+  if (t.source === "no board") return `<span class="badge b-test">No vote (early test)</span>`;
+  const by = {}; (t.votes || []).forEach(v => by[v.m] = v.v);
+  const dots = ORDER.map(m => by[m] ? `<i class="${by[m] === "approve" ? "y" : "n"}" title="${esc(MEMBERS[m].name)}: ${by[m] === "approve" ? "yes" : "no"}">${MEMBERS[m].short}</i>` : "").join("");
+  const yes = t.approve != null ? t.approve : (t.votes || []).filter(v => v.v === "approve").length, n = t.votes_n || (t.votes || []).length;
+  return `<span class="votes" aria-hidden="true">${dots}</span><span>${yes}–${n - yes}</span>`;
+}
+function renderTrades() {
+  document.querySelectorAll(".filters button").forEach(b => b.setAttribute("aria-pressed", String(state[b.dataset.f] === b.dataset.v)));
+  const rows = filtered();
+  const el = document.getElementById("trades");
+  if (!rows.length) { el.innerHTML = `<tbody><tr><td class="empty">${(D.trades || []).length ? "No trade ideas match these filters." : "No trade ideas yet. The first ones arrive at the next hourly run during market hours."}</td></tr></tbody>`; return; }
+  let html = `<thead><tr><th>Time</th><th>Trade</th><th>Board vote</th><th>Decision</th><th>Result</th><th class="r">P&amp;L</th><th><span class="sr" style="position:absolute;left:-9999px">Details</span></th></tr></thead><tbody>`;
+  let day = null;
+  rows.forEach((t, i) => {
+    if (t.date !== day) {
+      day = t.date;
+      const ds = rows.filter(x => x.date === day);
+      const a = ds.filter(x => x.pl_kind === "actual").reduce((s, x) => s + (x.pl || 0), 0), p = ds.filter(x => x.pl_kind === "potential").reduce((s, x) => s + (x.pl || 0), 0);
+      html += `<tr class="day"><td colspan="7">${dayName(day)}${day === D.date ? " (today)" : ""} · Actual <b class="${cls(a)}">${money(a)}</b> · Potential <b class="${cls(p)}">${money(p)}</b></td></tr>`;
+    }
+    const id = t.date + "|" + t.time_et + "|" + t.symbol + "|" + i;
+    const open = state.open.has(id);
+    const [dl, dc] = DECISION[t.decision] || ["", ""];
+    const deskc = t.desk === "crypto" ? "Crypto" : "Stocks";
+    html += `<tr class="row">
+      <td class="time">${esc(t12(t.time_et))}<span class="sub" style="display:block">${deskc}</span></td>
+      <td data-l="Trade"><span class="sym">${esc(t.symbol)}</span> <span class="sub">${qtyf(t.qty)} @ ${price(t.entry)}</span></td>
+      <td data-l="Board">${voteDots(t)}</td>
+      <td data-l="Decision"><span class="badge ${dc}">${dl}</span></td>
+      <td data-l="Result">${esc(RESULT[t.result] || t.result || "Waiting")}${t.exit != null && t.result !== "pending" ? ` <span class="sub">${t.result === "open" ? "now" : "at"} ${price(t.exit)}</span>` : ""}</td>
+      <td class="r plc"><b class="${cls(t.pl)}">${money(t.pl)}</b><span class="kind">${t.pl_kind === "potential" ? "Potential" : "Actual"}</span></td>
+      <td class="r"><button class="more" data-id="${esc(id)}" aria-expanded="${open}">${open ? "Hide" : "Votes"}</button></td></tr>`;
+    if (open) {
+      const vl = (t.votes || []).length ? (t.votes || []).slice().sort((a, b) => ORDER.indexOf(a.m) - ORDER.indexOf(b.m)).map(v => `<li><b>${esc((MEMBERS[v.m] || {name: v.m}).name)}: ${v.v === "approve" ? "Yes" : "No"}.</b> ${esc(v.r)}</li>`).join("") : `<li>${t.source === "no board" ? "Placed during an early test, before the board existed." : "Vote details weren't recorded for this one."}</li>`;
+      html += `<tr class="detail"><td colspan="7"><div class="dgrid">
+        <div>Entry<b>${price(t.entry)}</b></div><div>Stop<b>${price(t.stop)}</b></div><div>Target<b>${price(t.target)}</b></div>
+        <div>Most it could lose<b>${t.max_loss != null ? "$" + fmt.format(t.max_loss) : "—"}</b></div><div>${t.result === "open" ? "Price now" : "Exit"}<b>${price(t.exit)}</b></div>
+        <div>${t.pl_kind === "potential" ? "Potential P&amp;L" : "Actual P&amp;L"}<b class="${cls(t.pl)}">${money(t.pl)}</b></div></div><ul class="vlist">${vl}</ul></td></tr>`;
+    }
+  });
+  const a = rows.filter(x => x.pl_kind === "actual"), p = rows.filter(x => x.pl_kind === "potential");
+  const sa = a.reduce((s, x) => s + (x.pl || 0), 0), sp = p.reduce((s, x) => s + (x.pl || 0), 0);
+  html += `</tbody><tfoot><tr><td colspan="7">Shown: Actual <b class="${cls(sa)}">${money(sa)}</b> from ${rows.filter(x => x.decision === "taken").length} taken · Potential <b class="${cls(sp)}">${money(sp)}</b> from ${rows.filter(x => x.decision !== "taken").length} vetoed or not placed</td></tr></tfoot>`;
+  el.innerHTML = html;
+}
+function renderBoard() {
+  const by = {}; (D.members || []).forEach(m => by[m.id] = m);
+  document.getElementById("board").innerHTML = ORDER.map(id => {
+    const m = by[id] || {right: 0, calls: 0, title: ""}, M = MEMBERS[id];
+    const pct = m.calls ? Math.round(m.right / m.calls * 100) : 0;
+    return `<div class="member"><canvas width="16" height="16" data-m="${id}" aria-hidden="true"></canvas><b>${esc(M.name)}</b><span class="t">${esc(m.title)}</span>
+      <span class="t">${m.calls ? `Right calls: <b style="color:var(--ink)">${m.right} of ${m.calls}</b> (${pct}%)` : "No finished votes yet"}</span>
+      <span class="bar" role="img" aria-label="${pct}% right"><i style="width:${pct}%"></i></span></div>`;
+  }).join("");
+  document.querySelectorAll(".member canvas").forEach(c => {
+    const g = c.getContext("2d"); g.fillStyle = "#1d2547"; g.fillRect(0, 0, 16, 16);
+    seatedFront(g, 1, 1, Object.assign({mood: "calm"}, MEMBERS[c.dataset.m]), 0, false);
+  });
+}
+function renderDays() {
+  const ds = D.days || [];
+  const el = document.getElementById("days");
+  if (!ds.length) { el.innerHTML = `<tbody><tr><td class="empty">The first day appears after the first trade idea.</td></tr></tbody>`; return; }
+  el.innerHTML = `<thead><tr><th>Day</th><th class="r">Taken</th><th class="r">Vetoed</th><th class="r">Won / lost</th><th class="r">Actual P&amp;L</th><th class="r">Potential P&amp;L</th></tr></thead><tbody>` +
+    ds.map(d => `<tr><td>${dayName(d.date)}</td><td class="r">${d.taken}</td><td class="r">${d.passed}</td><td class="r">${d.wins} / ${d.losses}</td><td class="r ${cls(d.actual)}">${money(d.actual)}</td><td class="r ${cls(d.potential)}">${money(d.potential)}</td></tr>`).join("") + `</tbody>`;
+}
+document.querySelector(".filters").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  state[b.dataset.f] = b.dataset.v; renderTrades();
+});
+document.getElementById("trades").addEventListener("click", e => {
+  const b = e.target.closest("button.more"); if (!b) return;
+  const id = b.dataset.id; state.open.has(id) ? state.open.delete(id) : state.open.add(id); renderTrades();
+  const again = [...document.querySelectorAll("button.more")].find(x => x.dataset.id === id); if (again) again.focus();
+});
+
+// ------------------------------------------------------------------ pixel art
+const F = {"0":"111101101101111","1":"010110010010111","2":"111001111100111","3":"111001111001111","4":"101101111001001","5":"111100111001111","6":"111100111101111","7":"111001010010010","8":"111101111101111","9":"111101111001111","+":"000010111010000","-":"000000111000000","$":"011110010011110",".":"000000000000010","/":"001001010100100","%":"101001010100101",":":"000010000010000"," ":"000000000000000","?":"111001011000010","!":"010010010000010","A":"010101111101101","B":"110101110101110","C":"011100100100011","D":"110101101101110","E":"111100110100111","F":"111100110100100","G":"011100101101011","H":"101101111101101","I":"111010010010111","J":"001001001101010","K":"101101110101101","L":"100100100100111","M":"101111111101101","N":"110101101101101","O":"010101101101010","P":"110101110100100","Q":"010101101110011","R":"110101110101101","S":"011100010001110","T":"111010010010010","U":"101101101101111","V":"101101101101010","W":"101101111111101","X":"101101010101101","Y":"101101010010010","Z":"111001010100111","Z2":"","=":"000111000111000"};
+const R = (g, x, y, w, h, c) => { g.fillStyle = c; g.fillRect(x | 0, y | 0, w, h); };
+const P = (g, x, y, c) => R(g, x, y, 1, 1, c);
+const TX = (g, x, y, s, c) => { for (const ch of String(s).toUpperCase()) { const gl = F[ch] || F[" "]; for (let i = 0; i < 15; i++) if (gl[i] === "1") P(g, x + i % 3, y + (i / 3 | 0), c); x += 4; } return x; };
+const TW = s => String(s).length * 4 - 1;
+const OL = "#1b1420";
+const box = (g, x, y, w, h, fill, ol = OL) => { R(g, x, y, w, h, ol); R(g, x + 1, y + 1, w - 2, h - 2, fill); };
+const pxMoney = v => (v > 0 ? "+" : v < 0 ? "-" : "") + "$" + Math.abs(v || 0).toFixed(Math.abs(v || 0) >= 1000 ? 0 : 2);
+
+// a seated character facing the viewer (14 x 26), used on the couch and in portraits
+function seatedFront(g, x, y, o, t, full = true) {
+  const sk = o.skin, hr = o.hair, sh = o.shirt, shD = o.shirtD || sh;
+  const blink = ((t + (o.phase || 0) * 1.7) % 4.2) < 0.14;
+  const bob = full ? (Math.floor(t * 0.9 + (o.phase || 0)) % 2) : 0;
+  const hy = y + bob;
+  if (o.style === "long") box(g, x + 2, hy + 1, 10, 16, hr);
+  if (o.style === "bob") box(g, x + 1, hy + 1, 12, 11, hr);
+  // body
+  if (full) {
+    box(g, x + 2, y + 20, 10, 5, o.pants || "#2b2f45");
+    R(g, x + 3, y + 24, 3, 2, OL); R(g, x + 8, y + 24, 3, 2, OL);
+  }
+  box(g, x + 1, y + 10, 12, full ? 11 : 6, sh);
+  R(g, x + 2, y + 11, 1, full ? 9 : 4, shD); R(g, x + 11, y + 11, 1, full ? 9 : 4, shD);
+  if (full) { R(g, x + 2, y + 19, 2, 1, sk); R(g, x + 10, y + 19, 2, 1, sk); }
+  const ex = o.extras || [];
+  if (ex.includes("suspenders")) { R(g, x + 4, y + 11, 1, full ? 9 : 4, "#d6312b"); R(g, x + 9, y + 11, 1, full ? 9 : 4, "#d6312b"); }
+  if (ex.includes("chain")) { R(g, x + 5, y + 12, 4, 1, "#ffcf5a"); P(g, x + 6, y + 13, "#ffcf5a"); P(g, x + 7, y + 13, "#ffcf5a"); }
+  if (ex.includes("pearls")) for (let i = 0; i < 5; i++) P(g, x + 4 + i + (i > 1 ? 1 : 0), y + 11 + (i === 2 ? 1 : 0), "#fffaf0");
+  if (ex.includes("bowtie")) { R(g, x + 5, y + 10, 2, 2, "#d6312b"); R(g, x + 8, y + 10, 2, 2, "#d6312b"); P(g, x + 7, y + 11, "#a82420"); }
+  if (ex.includes("badge")) R(g, x + 9, y + 13, 2, 2, "#ffcf5a");
+  // head
+  box(g, x + 3, hy + 1, 9, 10, sk);
+  P(g, x + 3, hy + 5, sk); P(g, x + 11, hy + 5, sk);
+  const HAIR = {
+    short: () => { R(g, x + 3, hy, 9, 3, hr); P(g, x + 4, hy + 3, hr); P(g, x + 10, hy + 3, hr); },
+    slick: () => { R(g, x + 3, hy, 9, 3, hr); R(g, x + 3, hy + 3, 1, 2, hr); R(g, x + 11, hy + 3, 1, 2, hr); P(g, x + 6, hy + 1, "#7a5232"); P(g, x + 7, hy + 1, "#7a5232"); },
+    bob: () => { R(g, x + 2, hy, 11, 3, hr); R(g, x + 2, hy + 3, 2, 7, hr); R(g, x + 11, hy + 3, 2, 7, hr); },
+    wild: () => { R(g, x + 1, hy, 13, 3, hr); [[2, -1], [5, -2], [8, -1], [11, -2], [0, 2], [14, 2], [13, -1]].forEach(([a, b]) => P(g, x + a, hy + b, hr)); R(g, x + 1, hy + 3, 2, 4, hr); R(g, x + 12, hy + 3, 2, 4, hr); },
+    long: () => { R(g, x + 3, hy, 9, 3, hr); R(g, x + 3, hy + 3, 1, 4, hr); R(g, x + 11, hy + 3, 1, 4, hr); },
+    messy: () => { R(g, x + 3, hy, 9, 3, hr); [[4, -1], [7, -1], [10, -1], [2, 1], [12, 1]].forEach(([a, b]) => P(g, x + a, hy + b, hr)); }
+  };
+  HAIR[o.style]();
+  // face
+  if (blink) { R(g, x + 5, hy + 6, 2, 1, OL); R(g, x + 8, hy + 6, 2, 1, OL); }
+  else { R(g, x + 5, hy + 5, 1, 2, OL); R(g, x + 9, hy + 5, 1, 2, OL); }
+  if (ex.includes("glasses")) { const gc = o.glass || OL; R(g, x + 4, hy + 4, 3, 1, gc); R(g, x + 8, hy + 4, 3, 1, gc); R(g, x + 4, hy + 4, 1, 3, gc); R(g, x + 6, hy + 4, 1, 3, gc); R(g, x + 8, hy + 4, 1, 3, gc); R(g, x + 10, hy + 4, 1, 3, gc); P(g, x + 7, hy + 5, gc); }
+  if (ex.includes("brow")) { R(g, x + 8, hy + 3, 3, 1, OL); }
+  if (ex.includes("stubble")) { P(g, x + 5, hy + 9, o.skinD); P(g, x + 7, hy + 9, o.skinD); P(g, x + 9, hy + 9, o.skinD); }
+  const m = o.mood;
+  if (m === "happy") { R(g, x + 6, hy + 8, 3, 1, "#7a2e22"); P(g, x + 5, hy + 7, "#7a2e22"); P(g, x + 9, hy + 7, "#7a2e22"); }
+  else if (m === "sad") { R(g, x + 6, hy + 8, 3, 1, "#7a2e22"); P(g, x + 5, hy + 9, "#7a2e22"); P(g, x + 9, hy + 9, "#7a2e22"); }
+  else R(g, x + 6, hy + 8, 3, 1, "#8a3e30");
+  if (ex.includes("headset")) { R(g, x + 2, hy + 4, 2, 3, "#2b2b33"); R(g, x + 3, hy + 8, 3, 1, "#2b2b33"); }
+}
+
+// a seated character seen from behind, at a desk (16 x 28). pose: type | cheer | slump
+function seatedBack(g, x, y, o, t) {
+  const sk = o.skin, hr = o.hair, sh = o.shirt, shD = o.shirtD;
+  const bob = Math.floor(t * 0.9 + (o.phase || 0)) % 2;
+  const pose = o.pose;
+  const hy = y + bob + (pose === "slump" ? 2 : 0);
+  // arms
+  if (pose === "cheer") {
+    box(g, x - 1, y - 9, 4, 20, sh); box(g, x + 13, y - 9, 4, 20, sh);
+    box(g, x - 1, y - 12, 4, 4, sk); box(g, x + 13, y - 12, 4, 4, sk);
+  } else if (pose === "slump") {
+    box(g, x, y + 4, 4, 9, sh); box(g, x + 12, y + 4, 4, 9, sh);
+    box(g, x + 2, hy + 2, 3, 3, sk); box(g, x + 11, hy + 2, 3, 3, sk);
+  } else {
+    const k = Math.floor(t * 7) % 2;
+    box(g, x, y + 5, 4, 8, sh); box(g, x + 12, y + 5, 4, 8, sh);
+    box(g, x + 1, y + 3 - k, 3, 3, sk); box(g, x + 12, y + 2 + k, 3, 3, sk);
+  }
+  // torso
+  box(g, x + 1, y + 10, 14, 12, sh); R(g, x + 2, y + 11, 12, 1, shD);
+  if (o.hood) { box(g, x + 4, y + 8, 8, 4, shD); }
+  // head from behind
+  box(g, x + 4, hy, 8, 10, hr);
+  R(g, x + 6, hy + 8, 4, 1, sk);
+  P(g, x + 3, hy + 4, sk); P(g, x + 3, hy + 5, sk); P(g, x + 12, hy + 4, sk); P(g, x + 12, hy + 5, sk);
+  if (o.style === "messy") { [[5, -1], [8, -1], [10, 0], [3, 1]].forEach(([a, b]) => P(g, x + a, hy + b, hr)); [[6, 2], [9, 3], [7, 5], [10, 6], [5, 6]].forEach(([a, b]) => R(g, x + a, hy + b, 1, 2, "#c99a2e")); }
+  else [[6, 2], [9, 4], [7, 6]].forEach(([a, b]) => R(g, x + a, hy + b, 2, 1, "rgba(255,255,255,.12)"));
+  if (o.phones) { R(g, x + 4, hy - 1, 8, 1, "#e33b8f"); box(g, x + 2, hy + 3, 3, 4, "#e33b8f"); box(g, x + 11, hy + 3, 3, 4, "#e33b8f"); }
+  if (pose === "slump" && Math.floor(t * 2) % 2) { P(g, x + 14, hy - 2, "#8fd0ff"); R(g, x + 14, hy - 1, 1, 2, "#8fd0ff"); }
+  // chair back covers the lower back
+  box(g, x + 2, y + 17, 12, 9, "#3a3f55", "#171a26"); R(g, x + 3, y + 18, 10, 1, "#4e5572");
+  R(g, x + 7, y + 26, 2, 3, "#171a26"); R(g, x + 3, y + 29, 10, 1, "#171a26");
+}
+
+const scene = (() => {
+  const cv = document.getElementById("scene"), g = cv.getContext("2d");
+  const W = 384, H = 216;
+  let data = null, lastDraw = 0, bubbleIx = 0;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // stable skyline
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const blds = []; for (let x = 0; x < W;) { const w = 10 + (rnd() * 18 | 0); blds.push({x, w, h: 14 + (rnd() * 34 | 0), lit: Array.from({length: 40}, () => rnd())}); x += w + 1; }
+  const stars = Array.from({length: 26}, () => [rnd() * W | 0, 6 + rnd() * 18 | 0]);
+
+  function etParts() {
+    const s = new Date().toLocaleTimeString("en-GB", {hour12: false, timeZone: "America/New_York"});
+    const [h, m] = s.split(":").map(Number); return {h, m};
+  }
+  function sky(day) {
+    const top = day ? "#78aee6" : "#0e1636", bot = day ? "#c3dcf3" : "#25336a";
+    for (let y = 4; y < 62; y++) { const k = (y - 4) / 58; R(g, 0, y, W, 1, k < .5 ? top : bot); }
+    if (!day) stars.forEach(([x, y], i) => P(g, x, y, i % 3 ? "#c9d3ff" : "#ffffff"));
+    else { [[40, 14], [210, 10], [300, 18]].forEach(([x, y]) => { R(g, x, y, 18, 4, "#ffffff"); R(g, x + 4, y - 3, 10, 3, "#ffffff"); }); }
+    blds.forEach((b, i) => {
+      const top = 62 - b.h;
+      R(g, b.x, top, b.w, b.h, day ? (i % 2 ? "#5d6f93" : "#6b7ea3") : (i % 2 ? "#1b2349" : "#212a57"));
+      for (let yy = top + 3, k = 0; yy < 58; yy += 4) for (let xx = b.x + 2; xx < b.x + b.w - 2; xx += 3, k++) {
+        const on = b.lit[k % 40] > (day ? .8 : .55);
+        if (on) R(g, xx, yy, 1, 2, day ? "#9fb8d8" : "#ffd86b");
+      }
+    });
+  }
+  function windows(day) {
+    sky(day);
+    R(g, 0, 0, W, 4, "#141826");
+    for (let x = 0; x <= W; x += 64) R(g, x - 2, 4, 4, 58, "#20263a");
+    R(g, 0, 38, W, 2, "#20263a");
+    R(g, 0, 60, W, 4, "#20263a"); R(g, 0, 64, W, 3, "#5e3c1f");
+  }
+  function floor() {
+    for (let y = 67; y < H; y += 12) for (let x = 0; x < W; x += 16) {
+      R(g, x, y, 16, 12, ((x / 16 + y / 12) | 0) % 2 ? "#c9a878" : "#c39f70");
+      R(g, x, y, 16, 1, "#b8966a"); R(g, x, y, 1, 12, "#b8966a");
+    }
+  }
+  function clock() {
+    const {h, m} = etParts(), cx = 192, cy = 14;
+    for (let yy = -8; yy <= 8; yy++) for (let xx = -8; xx <= 8; xx++) { const d = xx * xx + yy * yy; if (d <= 64) P(g, cx + xx, cy + yy, d > 46 ? "#20263a" : "#f4f1ea"); }
+    const line = (a, len, c) => { for (let i = 0; i <= len; i++) P(g, Math.round(cx + Math.sin(a) * i), Math.round(cy - Math.cos(a) * i), c); };
+    line(((h % 12) + m / 60) / 12 * Math.PI * 2, 4, OL); line(m / 60 * Math.PI * 2, 6, "#3a3f55");
+  }
+  function plant(x, y) { box(g, x, y + 8, 8, 7, "#b5542f"); R(g, x + 1, y + 9, 6, 1, "#d06a3e"); [[3, 0, 2, 9], [0, 3, 3, 3], [5, 2, 3, 3], [1, 6, 2, 3], [5, 5, 3, 3]].forEach(([a, b, w, h]) => R(g, x + a, y + b, w, h, "#3f8f4a")); P(g, x + 4, y + 1, "#6cc077"); }
+  function lounge(t) {
+    // rug
+    R(g, 10, 106, 140, 66, "#7a3326"); R(g, 13, 109, 134, 60, "#93412f");
+    for (let x = 16; x < 144; x += 6) for (let y = 112; y < 166; y += 6) P(g, x, y, "#b85a40");
+    // vote screen on a stand
+    const last = latestDecision();
+    box(g, 46, 66, 72, 22, "#22232c", "#0c0d12");
+    R(g, 48, 68, 68, 18, "#0d1a2e");
+    // couch
+    box(g, 16, 98, 132, 12, "#4f6488", "#1e2638");
+    for (let x = 22; x < 142; x += 24) R(g, x, 100, 1, 9, "#3e5275");
+    const mood = boardMood();
+    ORDER.forEach((id, i) => {
+      seatedFront(g, 22 + i * 24, 90, Object.assign({}, MEMBERS[id], {mood: mood[id], phase: i * .37}), t);
+    });
+    box(g, 16, 110, 132, 10, "#5c739a", "#1e2638");
+    box(g, 10, 96, 8, 26, "#4f6488", "#1e2638"); box(g, 146, 96, 8, 26, "#4f6488", "#1e2638");
+    // coffee table
+    box(g, 44, 138, 76, 16, "#8a5a34", "#3b2616"); R(g, 45, 139, 74, 2, "#a8724a");
+    box(g, 52, 141, 14, 9, "#f4f1ea"); R(g, 54, 143, 10, 1, "#9aa4c0"); R(g, 54, 145, 8, 1, "#9aa4c0");
+    box(g, 74, 140, 18, 10, "#2b2f45"); R(g, 76, 142, 14, 5, "#3b6fd8");
+    box(g, 100, 142, 6, 6, "#ffffff"); box(g, 110, 143, 6, 6, "#d6312b");
+    if (Math.floor(t * 2) % 2) P(g, 102, 140, "#ffffff"); else P(g, 103, 139, "#ffffff");
+    // floor lamp
+    R(g, 158, 82, 1, 30, "#2b2f45"); box(g, 154, 76, 9, 7, "#ffe9a8", "#8a6a2a"); R(g, 155, 112, 7, 2, "#2b2f45");
+  }
+  function desk(cx, d, t) {
+    const x0 = cx - 30;
+    const pl = (d && d.day_pl) || 0, good = pl >= 0;
+    // monitor
+    box(g, cx - 16, 96, 32, 20, "#22232c", "#0c0d12");
+    R(g, cx - 14, 98, 28, 16, good ? "#0e2a1d" : "#2e0f12");
+    const pts = [];
+    for (let i = 0; i < 26; i++) { const base = good ? 12 - i * .35 : 3 + i * .35; pts.push(Math.max(1, Math.min(14, base + Math.sin(i * 1.7 + t * 2) * 1.6 | 0))); }
+    pts.forEach((v, i) => P(g, cx - 13 + i, 98 + v, good ? "#3ddc84" : "#ff6b6b"));
+    if (Math.floor(t * 2) % 2) P(g, cx + 12, 98 + pts[25], "#ffffff");
+    R(g, cx - 3, 116, 6, 3, "#0c0d12");
+    // desk
+    box(g, x0, 118, 60, 16, "#a8724a", "#3b2616"); R(g, x0 + 1, 119, 58, 2, "#c08a5c");
+    R(g, x0, 134, 60, 4, "#5e3c1f"); R(g, x0 + 2, 138, 3, 8, "#3b2616"); R(g, x0 + 55, 138, 3, 8, "#3b2616");
+    // name tag
+  }
+  function benny(t, d) {
+    const cx = 222;
+    desk(cx, d, t);
+    // mug + ashtray + smoke
+    box(g, cx - 26, 121, 7, 7, "#ffffff"); R(g, cx - 19, 123, 2, 3, "#ffffff"); R(g, cx - 25, 124, 5, 1, "#d6312b");
+    box(g, cx + 17, 125, 9, 4, "#8b93a6"); R(g, cx + 19, 124, 6, 1, "#f4f1ea"); P(g, cx + 25, 124, "#ff7a3c");
+    for (let i = 0; i < 6; i++) { const yy = 122 - i * 3 - (t * 6 % 3 | 0), xx = cx + 25 + Math.round(Math.sin(t * 2 + i) * 1.5); P(g, xx, yy, i % 2 ? "#d9dde8" : "#b7bdcc"); }
+    R(g, cx - 10, 128, 20, 3, "#2b2f45");
+    const pose = pickPose("stocks", d, t, .0);
+    seatedBack(g, cx - 8, 127, {skin: "#f0b98f", hair: "#3a2416", shirt: "#4f7fca", shirtD: "#3a63a6", style: "short", pose, phase: .2}, t);
+  }
+  function ziggy(t, d) {
+    const cx = 304;
+    desk(cx, d, t);
+    box(g, cx - 27, 120, 6, 9, "#3ddc84"); R(g, cx - 26, 121, 4, 1, "#ffffff");
+    box(g, cx + 16, 110, 12, 10, "#22232c", "#0c0d12"); R(g, cx + 18, 112, 8, 6, "#10172e");
+    for (let i = 0; i < 4; i++) R(g, cx + 18 + i * 2, 113 + ((i + Math.floor(t)) % 3), 1, 3, i % 2 ? "#ff6b6b" : "#3ddc84");
+    R(g, cx - 10, 128, 20, 3, "#22232c");
+    for (let i = 0; i < 6; i++) P(g, cx - 8 + i * 3, 129, ["#ff4fd8", "#4fd8ff", "#7cff4f"][(i + Math.floor(t * 3)) % 3]);
+    const pose = pickPose("crypto", d, t, 1.3);
+    seatedBack(g, cx - 8, 127, {skin: "#c98e6a", hair: "#f2c94c", shirt: "#8f5ad6", shirtD: "#6b3fa0", style: "messy", hood: true, phones: true, pose, phase: .8}, t);
+  }
+  function pickPose(desk, d, t, off) {
+    const pl = (d && d.day_pl) || 0;
+    if (pl < -0.005) return "slump";
+    if (pl > 0.005 && ((t + off) % 7) < 1.6) return "cheer";
+    return "type";
+  }
+  function decor(t) {
+    plant(2, 72); plant(160, 72); plant(366, 150);
+    // bookshelf
+    box(g, 196, 62, 22, 30, "#6a4426", "#3b2616");
+    [[0, "#c0392b"], [3, "#2f6fd6"], [6, "#e0a92e"], [9, "#3f8f4a"], [13, "#8f5ad6"], [16, "#c0392b"]].forEach(([a, c], i) => { R(g, 198 + a, 64, 2, 7, c); R(g, 199 + (a + 4) % 18, 73, 2, 7, ["#e0a92e", "#3f8f4a", "#2f6fd6"][i % 3]); R(g, 198 + (a + 8) % 18, 82, 2, 7, c); });
+    R(g, 197, 71, 20, 1, "#3b2616"); R(g, 197, 80, 20, 1, "#3b2616");
+    // water cooler
+    box(g, 176, 74, 10, 18, "#e8edf5"); box(g, 177, 64, 8, 11, "#5aa9e6"); R(g, 179, 66, 2, 6, "#9ad0f7");
+    // whiteboard with today's count
+    const T = (data && data.totals) || {};
+    box(g, 341, 70, 41, 25, "#f4f6fb", "#6b7280"); R(g, 348, 95, 2, 12, "#6b7280"); R(g, 373, 95, 2, 12, "#6b7280");
+    // kitchenette
+    box(g, 4, 180, 14, 32, "#e8edf5"); R(g, 15, 188, 1, 6, "#9aa4c0"); R(g, 5, 192, 12, 1, "#b9c3d0");
+    box(g, 18, 194, 60, 16, "#8a5a34", "#3b2616"); R(g, 19, 195, 58, 2, "#a8724a");
+    box(g, 24, 184, 10, 11, "#2b2f45"); R(g, 26, 187, 6, 3, "#5d6680"); if (Math.floor(t) % 2) P(g, 28, 182, "#ffffff");
+    box(g, 40, 188, 6, 7, "#ffffff"); box(g, 50, 188, 6, 7, "#ffcf5a");
+    // trash
+    box(g, 92, 200, 8, 10, "#5d6680");
+  }
+  const O = id => document.getElementById(id), cache = {};
+  const put = (id, html, style) => { const k = html + "|" + (style || ""); if (cache[id] === k) return; cache[id] = k; const el = O(id); el.innerHTML = html; el.style.cssText = style || ""; };
+  const pm = v => `<span class="${(v || 0) > 0.005 ? "g" : (v || 0) < -0.005 ? "r" : "w"}">${esc(pxMoney(v || 0))}</span>`;
+  const pct = (x, y) => `left:${(x / W * 100).toFixed(2)}%;top:${(y / H * 100).toFixed(2)}%`;
+  function overlay(t) {
+    const T = (data && data.totals) || {}, d = (data && data.desks) || {};
+    put("o-today", "TODAY " + pm(T.actual_today));
+    put("o-count", `${T.taken_today || 0} TAKEN · ${T.passed_today || 0} VETO`);
+    [["stocks", 222, "o-stocks", "o-hs"], ["crypto", 304, "o-crypto", "o-hc"]].forEach(([k, cx, tid, hid]) => {
+      const v = (d[k] && d[k].day_pl) || 0;
+      put(tid, k.toUpperCase() + " " + esc(pxMoney(v)), pct(cx, 81) + ";color:" + (v >= 0 ? "#3ddc84" : "#ff6b6b"));
+      const hl = d[k] && d[k].halted;
+      put(hid, hl ? (/profit/.test(hl) ? "LOCKED" : "STOPPED") : "", hl ? pct(cx, 104) : "display:none");
+    });
+    const last = latestDecision();
+    if (last) {
+      const yes = last.approve != null ? last.approve : 0, n = last.votes_n || 5, tak = last.decision === "taken";
+      put("o-vote", `<span style="color:#ffcf5a">VOTE ${esc(last.symbol.replace("/USD", ""))}</span><span class="${tak ? "g" : "r"}">${yes}-${n - yes} ${tak ? "BUY" : last.decision === "vetoed" ? "VETO" : "SKIP"}</span>`);
+    } else put("o-vote", `<span style="color:#9aa4c0">NO VOTES</span><span style="color:#9aa4c0">YET</span>`);
+    put("o-wb", `<span>TODAY</span><span style="color:#1f8a4c">TAKEN ${T.taken_today || 0}</span><span style="color:#c0392b">VETO ${T.passed_today || 0}</span>`);
+    if (last && last.votes && last.votes.length) {
+      const vs = last.votes.slice().sort((a, b) => ORDER.indexOf(a.m) - ORDER.indexOf(b.m)), v = vs[Math.floor(t / 2.6) % vs.length], i = ORDER.indexOf(v.m);
+      put("o-bub", v.v === "approve" ? "YES" : "NO", i < 0 ? "display:none" : pct(22 + i * 24 + 7, 88) + ";color:" + (v.v === "approve" ? "#1f8a4c" : "#c0392b"));
+    } else put("o-bub", "", "display:none");
+    const up = data ? new Date(data.updated_at).toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"}) : "";
+    put("sbar", `<span>STOCKS ${pm(d.stocks && d.stocks.day_pl)}</span><span>CRYPTO ${pm(d.crypto && d.crypto.day_pl)}</span><span>POTENTIAL ${pm(T.potential_today)}</span><span>UPDATED ${esc(up)} ET</span>`);
+  }
+  function latestDecision() {
+    const ts = (data && data.trades || []).filter(t => t.source !== "no board");
+    return ts[0] || null;
+  }
+  function boardMood() {
+    const last = latestDecision(), m = {};
+    ORDER.forEach(id => m[id] = "calm");
+    if (last && last.votes) last.votes.forEach(v => {
+      if (last.pl == null || Math.abs(last.pl) < .005) m[v.m] = "calm";
+      else m[v.m] = ((v.v === "approve") === (last.pl > 0)) ? "happy" : "sad";
+    });
+    return m;
+  }
+  function draw(t) {
+    const {h} = etParts();
+    const day = data ? !!data.market_open || (h >= 7 && h < 17) : true;
+    windows(day); floor(); clock();
+    decor(t); lounge(t);
+    const d = (data && data.desks) || {};
+    benny(t, d.stocks); ziggy(t, d.crypto);
+    overlay(t);
+  }
+  function loop(ts) {
+    if (ts - lastDraw > 120) { draw(ts / 1000); lastDraw = ts; }
+    requestAnimationFrame(loop);
+  }
+  if (reduce) draw(0); else requestAnimationFrame(loop);
+  return {update(d) { data = d; if (reduce) draw(0); }};
+})();
+
+load();
+setInterval(load, 5 * 60 * 1000);
+}
+</script>
+</body>
+</html>
