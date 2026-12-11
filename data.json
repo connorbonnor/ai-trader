@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T20:40:41Z",
+  "updated_at": "2026-12-11T20:40:51Z",
   "date": "2026-12-11",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": 0.06,
+      "day_pl": -0.17,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,20 +27,20 @@
     }
   },
   "totals": {
-    "actual_today": 0.06,
+    "actual_today": -0.17,
     "potential_today": 37.42,
-    "actual_all": -68.86,
+    "actual_all": -69.09,
     "potential_all": 37.42,
     "taken_all": 8,
     "passed_all": 32,
     "taken_today": 5,
     "passed_today": 32,
     "wins": 1,
-    "losses": 6,
+    "losses": 7,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": -68.92,
-      "spy": -51.17,
+      "bot": -69.29,
+      "spy": -97.71,
       "since": "2026-12-10"
     }
   },
@@ -51,19 +51,19 @@
       "budget": 2000.0,
       "ideas": 40,
       "taken": 8,
-      "closed": 7,
+      "closed": 8,
       "wins": 1,
-      "losses": 6,
-      "win_rate": 14,
-      "avg_r": 0.13,
+      "losses": 7,
+      "win_rate": 12,
+      "avg_r": 0.08,
       "profit_factor": 0.08,
-      "actual_pl": -68.86,
+      "actual_pl": -69.09,
       "vetoed_pl": 4.03,
       "vetoed_n": 6,
       "skipped_pl": 34.45,
       "skipped_n": 15,
       "since": "2026-12-10",
-      "spy_same_budget": -51.17
+      "spy_same_budget": -48.85
     },
     {
       "desk": "crypto",
@@ -112,46 +112,47 @@
       "name": "Goldie Bullard",
       "title": "The Greedy One",
       "right": 12,
-      "calls": 25
+      "calls": 26
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
       "right": 7,
-      "calls": 25
+      "calls": 26
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
       "right": 8,
-      "calls": 25
+      "calls": 26
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
       "right": 15,
-      "calls": 25
+      "calls": 26
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 15,
-      "calls": 25
+      "right": 16,
+      "calls": 26
     }
   ],
   "days": [
     {
       "date": "2026-12-11",
-      "actual": 0.06,
+      "actual": -0.17,
       "potential": 37.42,
       "taken": 5,
       "passed": 32,
       "wins": 1,
-      "losses": 3
+      "losses": 4,
+      "account_day_pl": -0.17
     },
     {
       "date": "2026-12-10",
@@ -1538,9 +1539,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 12.625,
-      "pl": -2.99,
+      "result": "close",
+      "exit": 12.62,
+      "pl": -3.22,
       "pl_kind": "actual"
     },
     {
