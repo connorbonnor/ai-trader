@@ -55,7 +55,8 @@ h2{margin:0 0 4px;font:400 14px/1.6 "Press Start 2P",monospace}
 .tile .s{color:var(--mute);font-size:14px}
 .tile .s b{color:var(--ink);font-variant-numeric:tabular-nums}
 .pos{color:var(--win)}.neg{color:var(--loss)}.zero{color:var(--ink)}
-.desks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.desks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sc td,.sc th{white-space:nowrap}.sc .nm{font:400 11px/1.6 "Press Start 2P",monospace}
 .desk{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:10px}
 .desk .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
 .desk h3{margin:0;font:400 12px/1.6 "Press Start 2P",monospace}
@@ -133,7 +134,7 @@ footer p{margin:6px 0;max-width:80ch}
 <header>
   <div>
     <h1>The Paper Desk</h1>
-    <p class="lede">One desk trades stocks, one trades crypto, and a board of five votes on every trade before it happens. All with fake money on a paper account.</p>
+    <p class="lede">One desk trades stocks, one trades crypto, one trades options both ways (calls when a stock breaks out, puts when it breaks down), and a board of five votes on every trade before it happens. All with fake money on a paper account.</p>
   </div>
   <div class="chips" aria-live="polite">
     <span class="chip">Paper money only</span>
@@ -154,9 +155,15 @@ footer p{margin:6px 0;max-width:80ch}
   <div class="tiles" id="tiles"></div>
 </section>
 
+<section aria-labelledby="h-sc">
+  <h2 id="h-sc">Which desk is working?</h2>
+  <p class="hint"><b>Avg R</b> is the average result per closed trade, measured in units of the amount risked. Above 0 means the desk has an edge; +0.5R means it makes half its risk per trade on average. Give each desk about 30 closed trades before trusting it. <b>Board effect</b> is what the vetoed ideas would have made: negative means the vetoes helped. Options P&amp;L is counted at the worse side of the bid/ask spread.</p>
+  <div class="tablewrap"><table class="trades sc" id="scorecard"></table></div>
+</section>
+
 <section aria-labelledby="h-desks">
   <h2 id="h-desks">Today's desks</h2>
-  <p class="hint">Each desk has $1,000 a day and risks at most $100 per trade. A desk stops for the day if it is down 15% or up 20%.</p>
+  <p class="hint" id="desk-hint">Each desk risks at most $100 per trade, and stops for the day if it is down 15% or up 20% of its budget.</p>
   <div class="desks" id="desks"></div>
 </section>
 
@@ -165,7 +172,7 @@ footer p{margin:6px 0;max-width:80ch}
   <p class="hint">Every idea the board voted on, taken or not. Open a row to see each member's vote and reason.</p>
   <div class="filters">
     <div class="seg" role="group" aria-label="Show"><span>Show</span><button data-f="show" data-v="all">All</button><button data-f="show" data-v="taken">Taken</button><button data-f="show" data-v="passed">Vetoed</button></div>
-    <div class="seg" role="group" aria-label="Desk"><span>Desk</span><button data-f="desk" data-v="all">Both</button><button data-f="desk" data-v="stocks">Stocks</button><button data-f="desk" data-v="crypto">Crypto</button></div>
+    <div class="seg" role="group" aria-label="Desk"><span>Desk</span><button data-f="desk" data-v="all">All</button><button data-f="desk" data-v="stocks">Stocks</button><button data-f="desk" data-v="crypto">Crypto</button><button data-f="desk" data-v="options">Options</button></div>
     <div class="seg" role="group" aria-label="When"><span>When</span><button data-f="range" data-v="today">Today</button><button data-f="range" data-v="7">7 days</button><button data-f="range" data-v="all">All</button></div>
   </div>
   <div class="tablewrap"><table class="trades" id="trades"></table></div>
@@ -248,7 +255,7 @@ function render() {
 
   // desks
   const desks = D.desks || {};
-  document.getElementById("desks").innerHTML = [["stocks", "Stocks desk"], ["crypto", "Crypto desk"]].map(([k, name]) => {
+  document.getElementById("desks").innerHTML = [["stocks", "Stocks desk"], ["crypto", "Crypto desk"], ["options", "Options desk"]].map(([k, name]) => {
     const d = desks[k] || {budget: 1000, day_pl: 0, stop_at: -150, lock_at: 200};
     const lo = d.stop_at, hi = d.lock_at, span = hi - lo, z = (-lo) / span * 100;
     const v = Math.max(lo, Math.min(hi, d.day_pl || 0)), p = (v - lo) / span * 100;
@@ -256,12 +263,14 @@ function render() {
     const todays = (D.trades || []).filter(t => t.date === D.date && t.desk === k);
     const tk = todays.filter(t => t.decision === "taken").length, ps = todays.length - tk;
     const st = d.halted ? `<b>Done for the day.</b> ${esc(/profit/.test(d.halted) ? "Profit locked at +20%." : "Stopped out at −15%.")}` : D.market_open ? `<b>Trading.</b> ${tk} taken, ${ps} vetoed today.` : `<b>Market closed.</b> ${tk} taken, ${ps} vetoed today.`;
-    return `<div class="desk"><div class="top"><h3>${name}</h3><span class="pl ${cls(d.day_pl)}">${money(d.day_pl || 0)}</span></div>
+    const bud = d.budget ? ` <span class="sub">$${fmt.format(d.budget).replace(/\.00$/, "")} budget</span>` : "";
+    return `<div class="desk"><div class="top"><h3>${name}${bud}</h3><span class="pl ${cls(d.day_pl)}">${money(d.day_pl || 0)}</span></div>
       <div class="meter" role="img" aria-label="${name} day P&L ${money(d.day_pl || 0)} on a scale from ${money(lo)} to ${money(hi)}"><span class="fill ${v >= 0 ? "pos" : "neg"}" style="left:${left}%;width:${w}%"></span><span class="zero" style="left:calc(${z}% - 1px)"></span></div>
       <div class="mlab"><span>Stops at ${money(lo)}</span><span>Locks profit at ${money(hi)}</span></div>
       <div class="status">${st}</div></div>`;
   }).join("");
 
+  renderScorecard();
   renderTrades();
   renderBoard();
   renderDays();
@@ -301,10 +310,10 @@ function renderTrades() {
     const id = t.date + "|" + t.time_et + "|" + t.symbol + "|" + i;
     const open = state.open.has(id);
     const [dl, dc] = DECISION[t.decision] || ["", ""];
-    const deskc = t.desk === "crypto" ? "Crypto" : "Stocks";
+    const deskc = t.desk === "crypto" ? "Crypto" : t.desk === "options" ? (t.side === "put" ? "Options · put" : t.side === "call" ? "Options · call" : "Options") : "Stocks";
     html += `<tr class="row">
       <td class="time">${esc(t12(t.time_et))}<span class="sub" style="display:block">${deskc}</span></td>
-      <td data-l="Trade"><span class="sym">${esc(t.symbol)}</span> <span class="sub">${qtyf(t.qty)} @ ${price(t.entry)}</span></td>
+      <td data-l="Trade"><span class="sym">${esc(t.label || t.symbol)}</span> <span class="sub">${t.desk === "options" ? qtyf(t.qty / 100) + " contract" + (t.qty === 100 ? "" : "s") : qtyf(t.qty)} @ ${price(t.entry)}</span></td>
       <td data-l="Board">${voteDots(t)}</td>
       <td data-l="Decision"><span class="badge ${dc}">${dl}</span></td>
       <td data-l="Result">${esc(RESULT[t.result] || t.result || "Waiting")}${t.exit != null && t.result !== "pending" ? ` <span class="sub">${t.result === "open" ? "now" : "at"} ${price(t.exit)}</span>` : ""}</td>
@@ -322,6 +331,21 @@ function renderTrades() {
   const sa = a.reduce((s, x) => s + (x.pl || 0), 0), sp = p.reduce((s, x) => s + (x.pl || 0), 0);
   html += `</tbody><tfoot><tr><td colspan="7">Shown: Actual <b class="${cls(sa)}">${money(sa)}</b> from ${rows.filter(x => x.decision === "taken").length} taken · Potential <b class="${cls(sp)}">${money(sp)}</b> from ${rows.filter(x => x.decision !== "taken").length} vetoed or not placed</td></tr></tfoot>`;
   el.innerHTML = html;
+}
+function renderScorecard() {
+  const S = D.scorecard || [];
+  const el = document.getElementById("scorecard");
+  if (!S.length) { el.innerHTML = `<tbody><tr><td class="empty">The scorecard fills in after the first trades close.</td></tr></tbody>`; return; }
+  const r = v => v == null ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2) + "R";
+  el.innerHTML = `<thead><tr><th>Desk</th><th class="r">Closed trades</th><th class="r">Win rate</th><th class="r">Avg R</th><th class="r">Profit factor</th><th class="r">Actual P&amp;L</th><th class="r">SPY, same budget</th><th class="r">Board effect</th></tr></thead><tbody>` +
+    S.map(d => `<tr class="row"><td><span class="nm">${esc(d.name)}</span>${d.since ? `<span class="sub" style="display:block">since ${dayName(d.since)}</span>` : ""}</td>
+      <td class="r" data-l="Closed trades">${d.closed} <span class="sub">(${d.wins}W ${d.losses}L)</span></td>
+      <td class="r" data-l="Win rate">${d.win_rate == null ? "—" : d.win_rate + "%"}</td>
+      <td class="r" data-l="Avg R"><b class="${cls(d.avg_r)}">${r(d.avg_r)}</b></td>
+      <td class="r" data-l="Profit factor">${d.profit_factor == null ? "—" : d.profit_factor.toFixed(2)}</td>
+      <td class="r" data-l="Actual P&amp;L"><b class="${cls(d.actual_pl)}">${money(d.actual_pl)}</b></td>
+      <td class="r" data-l="SPY, same budget"><span class="${cls(d.spy_same_budget)}">${money(d.spy_same_budget)}</span></td>
+      <td class="r" data-l="Board effect"><span class="${cls(d.vetoed_pl)}">${money(d.vetoed_pl)}</span> <span class="sub">${d.vetoed_n} vetoed</span></td></tr>`).join("") + `</tbody>`;
 }
 function renderBoard() {
   const by = {}; (D.members || []).forEach(m => by[m.id] = m);
@@ -607,7 +631,7 @@ const scene = (() => {
       put("o-bub", v.v === "approve" ? "YES" : "NO", i < 0 ? "display:none" : pct(22 + i * 24 + 7, 88) + ";color:" + (v.v === "approve" ? "#1f8a4c" : "#c0392b"));
     } else put("o-bub", "", "display:none");
     const up = data ? new Date(data.updated_at).toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"}) : "";
-    put("sbar", `<span>STOCKS ${pm(d.stocks && d.stocks.day_pl)}</span><span>CRYPTO ${pm(d.crypto && d.crypto.day_pl)}</span><span>POTENTIAL ${pm(T.potential_today)}</span><span>UPDATED ${esc(up)} ET</span>`);
+    put("sbar", `<span>STOCKS ${pm(d.stocks && d.stocks.day_pl)}</span><span>CRYPTO ${pm(d.crypto && d.crypto.day_pl)}</span><span>OPTIONS ${pm(d.options && d.options.day_pl)}</span><span>POTENTIAL ${pm(T.potential_today)}</span><span>UPDATED ${esc(up)} ET</span>`);
   }
   function latestDecision() {
     const ts = (data && data.trades || []).filter(t => t.source !== "no board");
