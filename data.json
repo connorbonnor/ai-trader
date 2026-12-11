@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T19:17:47Z",
+  "updated_at": "2026-12-11T20:40:41Z",
   "date": "2026-12-11",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": 2.86,
+      "day_pl": 0.06,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,16 +27,16 @@
     }
   },
   "totals": {
-    "actual_today": 2.86,
-    "potential_today": 51.49,
-    "actual_all": -66.06,
-    "potential_all": 51.49,
+    "actual_today": 0.06,
+    "potential_today": 37.42,
+    "actual_all": -68.86,
+    "potential_all": 37.42,
     "taken_all": 8,
     "passed_all": 32,
     "taken_today": 5,
     "passed_today": 32,
     "wins": 1,
-    "losses": 5,
+    "losses": 6,
     "since": "2026-12-10",
     "bot_vs_spy": {
       "bot": -68.92,
@@ -51,17 +51,17 @@
       "budget": 2000.0,
       "ideas": 40,
       "taken": 8,
-      "closed": 6,
+      "closed": 7,
       "wins": 1,
-      "losses": 5,
-      "win_rate": 17,
-      "avg_r": 0.19,
+      "losses": 6,
+      "win_rate": 14,
+      "avg_r": 0.13,
       "profit_factor": 0.08,
-      "actual_pl": -66.06,
-      "vetoed_pl": 4.49,
-      "vetoed_n": 4,
-      "skipped_pl": 42.59,
-      "skipped_n": 11,
+      "actual_pl": -68.86,
+      "vetoed_pl": 4.03,
+      "vetoed_n": 6,
+      "skipped_pl": 34.45,
+      "skipped_n": 15,
       "since": "2026-12-10",
       "spy_same_budget": -51.17
     },
@@ -111,47 +111,47 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 8,
-      "calls": 18
+      "right": 12,
+      "calls": 25
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
       "right": 7,
-      "calls": 18
+      "calls": 25
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 7,
-      "calls": 18
+      "right": 8,
+      "calls": 25
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 11,
-      "calls": 18
+      "right": 15,
+      "calls": 25
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 10,
-      "calls": 18
+      "right": 15,
+      "calls": 25
     }
   ],
   "days": [
     {
       "date": "2026-12-11",
-      "actual": 2.86,
-      "potential": 51.49,
+      "actual": 0.06,
+      "potential": 37.42,
       "taken": 5,
       "passed": 32,
       "wins": 1,
-      "losses": 2
+      "losses": 3
     },
     {
       "date": "2026-12-10",
@@ -267,8 +267,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 74.455,
-      "pl": -0.09,
+      "exit": 74.51,
+      "pl": -0.03,
       "pl_kind": "potential"
     },
     {
@@ -320,8 +320,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 66.13,
-      "pl": -0.09,
+      "exit": 66.03,
+      "pl": -0.19,
       "pl_kind": "potential"
     },
     {
@@ -373,8 +373,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 44.11,
-      "pl": 0.06,
+      "exit": 43.885,
+      "pl": -0.39,
       "pl_kind": "potential"
     },
     {
@@ -426,8 +426,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 11.81,
-      "pl": -0.32,
+      "exit": 11.75,
+      "pl": -0.8,
       "pl_kind": "potential"
     },
     {
@@ -479,8 +479,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 89.43,
-      "pl": -0.32,
+      "exit": 90.16,
+      "pl": 0.41,
       "pl_kind": "potential"
     },
     {
@@ -691,8 +691,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 77.37,
-      "pl": 0.2,
+      "exit": 77.38,
+      "pl": 0.24,
       "pl_kind": "potential"
     },
     {
@@ -743,9 +743,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 199.545,
-      "pl": -0.64,
+      "result": "stop",
+      "exit": 199.24,
+      "pl": -0.94,
       "pl_kind": "potential"
     },
     {
@@ -849,9 +849,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 160.1,
-      "pl": -0.48,
+      "result": "stop",
+      "exit": 159.48,
+      "pl": -1.72,
       "pl_kind": "potential"
     },
     {
@@ -956,8 +956,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 128.025,
-      "pl": 2.79,
+      "exit": 128.095,
+      "pl": 2.93,
       "pl_kind": "potential"
     },
     {
@@ -1008,9 +1008,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 27.3,
-      "pl": -0.12,
+      "result": "close",
+      "exit": 27.31,
+      "pl": -0.1,
       "pl_kind": "actual"
     },
     {
@@ -1062,8 +1062,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 12.88,
-      "pl": 0.36,
+      "exit": 12.745,
+      "pl": -0.18,
       "pl_kind": "potential"
     },
     {
@@ -1114,9 +1114,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 48.17,
-      "pl": -0.16,
+      "result": "stop",
+      "exit": 48.07,
+      "pl": -0.26,
       "pl_kind": "potential"
     },
     {
@@ -1274,8 +1274,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 55.565,
-      "pl": 0.39,
+      "exit": 55.57,
+      "pl": 0.4,
       "pl_kind": "potential"
     },
     {
@@ -1327,8 +1327,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 35.04,
-      "pl": 0.04,
+      "exit": 34.985,
+      "pl": -0.02,
       "pl_kind": "potential"
     },
     {
@@ -1379,9 +1379,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 42.73,
-      "pl": -0.12,
+      "result": "stop",
+      "exit": 42.66,
+      "pl": -0.19,
       "pl_kind": "potential"
     },
     {
@@ -1485,9 +1485,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 46.79,
-      "pl": -0.2,
+      "result": "stop",
+      "exit": 46.72,
+      "pl": -0.27,
       "pl_kind": "potential"
     },
     {
@@ -1539,8 +1539,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 12.685,
-      "pl": -0.17,
+      "exit": 12.625,
+      "pl": -2.99,
       "pl_kind": "actual"
     },
     {
@@ -1591,9 +1591,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 10.23,
-      "pl": 3.48,
+      "result": "stop",
+      "exit": 10.08,
+      "pl": -5.22,
       "pl_kind": "potential"
     },
     {
@@ -1804,8 +1804,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 12.12,
-      "pl": -0.49,
+      "exit": 12.06,
+      "pl": -3.43,
       "pl_kind": "potential"
     },
     {
