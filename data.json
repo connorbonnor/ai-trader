@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T21:22:04Z",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11T15:15:52Z",
+  "date": "2026-12-11",
   "paper": true,
-  "market_open": false,
+  "market_open": true,
   "desks": {
     "stocks": {
       "budget": 1000.0,
-      "day_pl": -68.92,
+      "day_pl": 0,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
@@ -20,14 +20,14 @@
     }
   },
   "totals": {
-    "actual_today": -68.92,
+    "actual_today": 0,
     "potential_today": 0,
     "actual_all": -68.92,
     "potential_all": 0,
-    "taken_all": 3,
-    "passed_all": 0,
-    "taken_today": 3,
-    "passed_today": 0,
+    "taken_all": 5,
+    "passed_all": 10,
+    "taken_today": 2,
+    "passed_today": 10,
     "wins": 0,
     "losses": 3,
     "since": "2026-12-10",
@@ -76,6 +76,15 @@
   ],
   "days": [
     {
+      "date": "2026-12-11",
+      "actual": 0.0,
+      "potential": 0.0,
+      "taken": 2,
+      "passed": 10,
+      "wins": 0,
+      "losses": 0
+    },
+    {
       "date": "2026-12-10",
       "actual": -68.92,
       "potential": 0.0,
@@ -87,6 +96,618 @@
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "NU",
+      "qty": 47.0,
+      "entry": 12.68,
+      "stop": 12.47,
+      "target": 13.1,
+      "max_loss": 9.87,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.85,
+          "r": "Nearly a million shares and a 3.3% target. That's a real breakout with real muscle behind it, so load the boat."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "Good volume, a 0.49 percent gap and nothing on the docket; this is a tidy, boring breakout."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.7,
+          "r": "Reward to risk is 2.0, entry is only 0.08% past the high, the 3.1% range is wide but the 1.7% stop stays reasonable, and the 9:55 trigger on heavy volume fits the favorable base rate."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.65,
+          "r": "There's no headline, but nearly a million shares and a clean break above 12.67 off the open tell me someone big knows something, and the tape is real."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.7,
+          "r": "It's up about 3.7% before 10:15, so the party already happened, and the biggest risk is that the early buyers take profits on our shares."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "VALE",
+      "qty": 58.0,
+      "entry": 10.17,
+      "stop": 10.08,
+      "target": 10.32,
+      "max_loss": 5.22,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.75,
+          "r": "842K shares slamming through the range on a gap-up, with a 1.5% pop on the table. That's the kind of tape I like to ride."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "A plain breakout on heavy volume with a 0.75 percent gap and no news on the calendar is exactly the sort of dull trade I prefer."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.65,
+          "r": "Reward to risk of 1.67 clears my 1.5 bar, entry is only 0.05% past the range high, and a 1.5% range gives a sensible 0.9% stop on a 9:50 trigger with heavy volume."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.6,
+          "r": "No headlines on the tape, but 842k shares on IEX and a clean push off a 0.75% gap make this look like real money moving rather than noise."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.55,
+          "r": "It's already up about 2.3% from yesterday's close on heavy volume with no news to explain it, so the biggest risk is that we're buying a commodity pop after the move has already happened."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "WMT",
+      "qty": 4.0,
+      "entry": 126.21,
+      "stop": 125.14,
+      "target": 128.35,
+      "max_loss": 4.28,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.7,
+          "r": "Big boy's actually moving today: 0.42% through the range on 256K shares with fresh deal headlines, and 1.7% to go. I'll take it."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "An appliance partnership and Apple Pay housekeeping are not binary events, and with a 0.17 percent gap this is a sensible, steady name."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Reward to risk is 2.0 and the 1.3% range is sound, but price has already run 0.21% past the high, about a quarter of the 0.85% stop distance, which erodes the edge; the partnership headlines do not change the odds."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.75,
+          "r": "Fresh this morning: Lowe's and Walmart just announced an appliance partnership, a real catalyst that's carrying a 0.42% break on heavy volume."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.65,
+          "r": "Three headlines in 36 hours and a mega-cap everyone owns already up 1.3%, so the biggest risk is that the Lowe's partnership news is the top rather than the start."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "INTC",
+      "qty": 11.0,
+      "entry": 53.91,
+      "stop": 53.37,
+      "target": 54.99,
+      "max_loss": 5.94,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.8,
+          "r": "Half a million shares pushing Intel through the range with 2% to run. That's momentum with a heartbeat, so let's go."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.65,
+          "r": "A price-target trim with the Buy rating kept is routine analyst housekeeping, not event risk, and the 0.87 percent gap is well within bounds."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.7,
+          "r": "Reward to risk is 2.0, entry is 0.13% past the high, and the 1.75% range gives a 1.0% stop that noise is unlikely to hit; the price-target headline changes nothing, ceteris paribus."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.5,
+          "r": "Citi's price-target trim is yesterday's news and doesn't explain today's lift, so I'm judging the tape: 558k shares and a clean clear of 53.84 look real enough."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.65,
+          "r": "Intel is the most-discussed comeback story on the tape and Citi just cut its target, so the biggest risk is that the crowd is already in and there's nobody left to buy from us."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "TTD",
+      "qty": 40.0,
+      "entry": 14.69,
+      "stop": 14.56,
+      "target": 14.95,
+      "max_loss": 5.2,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.65,
+          "r": "It's clearing the range by 0.2% and already printed 14.82, with a near-2% target. Scary enough to buy, so I'm in."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.65,
+          "r": "I find no news, no scheduled event and only a 0.27 percent gap, so I am content to let this ordinary breakout proceed."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.7,
+          "r": "Reward to risk is 2.0, entry is 0.07% past the high, the 1.6% range gives a stop at about 0.9%, and the 9:50 breakout is early: sound numbers."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.55,
+          "r": "There's no news, it already tagged 14.825 and slipped back toward the range, and 75k shares is too thin for me to believe the move without a story behind it."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.6,
+          "r": "A forgotten former darling sitting near $14, no news, about 1% up, and no one at the table cares, though the biggest risk is that it already tried 14.82 and got turned back."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "QXO",
+      "qty": 49.0,
+      "entry": 12.13,
+      "stop": 11.92,
+      "target": 12.55,
+      "max_loss": 10.29,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.85,
+          "r": "Gapped up 2% and now it's busting fresh highs going for 3.5%. That's exactly the move you hate to miss."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.5,
+          "r": "A 2.11 percent gap with no stated news is under my 4 percent limit and I can see no pending deal in the record, though I note this company's taste for acquisitions and approve only narrowly."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.65,
+          "r": "Reward to risk is 2.0 and entry is 0.08% past the high; the 3.3% range after a 2.1% gap means a stop somewhat far away, but the 10:10 trigger is still inside the first hour."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.55,
+          "r": "It's an unexplained 2% gap that's breaking out right now on solid volume, and with no offering or buyout headline pinning it, the move looks genuine."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.75,
+          "r": "A 2% gap plus another leg makes roughly 4.5% on the day, and the biggest risk is that we're the last ones in on a gap that fills by lunch."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "TSM",
+      "qty": 1.0,
+      "entry": 325.61,
+      "stop": 323.34,
+      "target": 330.15,
+      "max_loss": 2.27,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.7,
+          "r": "The AI chip king is reversing a red open into fresh highs on monster revenue news. That kind of move feels scary, so I'm buying."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "The monthly revenue figures are already published, the next report is weeks away, and the dollar risk on a single share is small."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.5,
+          "r": "Reward to risk is 2.0 and the 0.94% range is adequate, but entering 0.23% past the high, roughly a third of the 0.7% stop distance, twenty minutes after the 9:50 trigger, leaves only a marginal positive expectation."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Strong November revenue and a 74% foundry share keep the AI-demand story alive, and the stock is reclaiming its range after a gap down, so the catalyst has legs."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.7,
+          "r": "AI chip darling, record-revenue headlines, a share count of one, and everyone is cheering, so the biggest risk is a crowded semis trade unwinding as soon as the sector blinks."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "BSX",
+      "qty": 13.0,
+      "entry": 43.84,
+      "stop": 43.38,
+      "target": 44.76,
+      "max_loss": 5.98,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.7,
+          "r": "It gapped up, broke the range and tagged 44 with a 2% target. Clean, punchy, and the market's green, so approve."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "No news, a 0.74 percent gap and a calm market add up to an unremarkable breakout, which is precisely what I like."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Reward to risk is 2.0, the 1.6% range gives a robust 1.05% stop and the trigger came at 9:50, though the 0.23% chase past the high dilutes the edge."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.5,
+          "r": "There are no headlines, so I'm going on the tape: a 0.74% gap that's pushing through 43.74 with steady volume reads as a clean, believable break."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.5,
+          "r": "It's quiet and has no news, which I like, but it's up about 2.6% already, and the biggest risk is chasing a move that's already stretched past its range."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "STM",
+      "qty": 14.0,
+      "entry": 40.3,
+      "stop": 39.95,
+      "target": 41.0,
+      "max_loss": 4.9,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.7,
+          "r": "It ripped 0.24% through the range and is holding highs with chip money flowing and nearly 2% upside. Give me some of that."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "A product announcement is not event risk, the gap is 0.45 percent, and nothing is scheduled, so I approve."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.5,
+          "r": "Reward to risk is 2.0 and the 1.2% range is serviceable, but it is the most extended of the set at 0.26% past the high, about 30% of the stop distance, so I approve only at the margin."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.5,
+          "r": "A MEMS sensor launch doesn't move a stock, so I'm judging the tape, and a clean 0.26% clear of the range with decent volume holds up."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.55,
+          "r": "It's a semiconductor riding along with the TSM and INTC excitement while a vibration sensor press release passes for a catalyst, and the biggest risk is that the whole chip group rolls over together."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "APG",
+      "qty": 13.0,
+      "entry": 43.45,
+      "stop": 43.17,
+      "target": 44.01,
+      "max_loss": 3.64,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Fourteen thousand shares? Nobody's at this party, and I don't buy breakouts that nobody showed up for."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.6,
+          "r": "There is nothing scheduled and only a 0.5 percent gap, though I would observe that volume is thin this morning."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Reward to risk is 2.0 and the 1% range gives an adequate 0.64% stop, but the 0.16% extension, the 10:10 trigger and thin volume lower my confidence somewhat."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "No headline and only 14k shares traded, so this is a whisper, not a story, and I won't print it."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.65,
+          "r": "A quiet, no-news industrial breaking out modestly on a flat market is about as overlooked as it gets, and the biggest risk is that thin volume of 14k shares means the breakout has no real buyers behind it."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "JNJ",
+      "qty": 2.0,
+      "entry": 259.38,
+      "stop": 258.2,
+      "target": 261.74,
+      "max_loss": 2.36,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.7,
+          "r": "Sweetheart, it's a sleepy pharma whale crawling 0.06% over the range on peanut volume, and a 0.9% target won't even pay for my coffee, FDA news or not."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.6,
+          "r": "The FDA decision is already announced, not pending, and with a 0.18 percent gap and SPY up 0.14 percent I see nothing scheduled that threatens this modest breakout."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.8,
+          "r": "Reward to risk is 2.0, entry is a negligible 0.01% past the range high, the 0.9% opening range gives a 0.45% stop that ordinary noise should not hit, and the 10:00 trigger is in the first hour; the FDA headline is priced"
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.75,
+          "r": "The scoop here is old news: the FDA approval came out last night, and a decision that's already out tends to stall, so a 0.06% poke above the range isn't a story I'd run with."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Everyone read the FDA headline last night, and the breakout clears the range by less than a hundredth of a percent, so the biggest risk is that this is just the news getting priced in and then fading back through the sto"
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-11",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "MOD",
+      "qty": 2.0,
+      "entry": 253.37,
+      "stop": 253.04,
+      "target": 254.03,
+      "max_loss": 0.66,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.9,
+          "r": "A 66-cent target on a $250 stock with a fresh UBS downgrade? That's not a trade, that's a rounding error. Pass."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.55,
+          "r": "With respect, a 33-cent stop on a 253-dollar stock is about 0.13 percent, so a single bad print would take us out, and yesterday's UBS downgrade does not make me any calmer about it."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.75,
+          "r": "The 2.0 ratio means little when the opening range is only 0.23% of price and the 0.13% stop sits inside random tick noise, so the chance of being stopped out is high and the expected value is negative."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "The only headline on the wire is a UBS downgrade to Neutral, nothing explains a move up, and a 0.03% break on a tight range is a non-event."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.55,
+          "r": "UBS downgraded it yesterday and nobody is excited, which is how I like it, though the biggest risk is that a $0.33 stop is so tight that ordinary noise knocks us out before anything happens."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
     {
       "date": "2026-12-10",
       "time_et": "14:31",
