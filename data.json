@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T15:15:52Z",
+  "updated_at": "2026-12-11T15:16:04Z",
   "date": "2026-12-11",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 1000.0,
-      "day_pl": 0,
+      "day_pl": -0.52,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
@@ -20,10 +20,10 @@
     }
   },
   "totals": {
-    "actual_today": 0,
-    "potential_today": 0,
-    "actual_all": -68.92,
-    "potential_all": 0,
+    "actual_today": -0.52,
+    "potential_today": -9.0,
+    "actual_all": -69.44,
+    "potential_all": -9.0,
     "taken_all": 5,
     "passed_all": 10,
     "taken_today": 2,
@@ -77,8 +77,8 @@
   "days": [
     {
       "date": "2026-12-11",
-      "actual": 0.0,
-      "potential": 0.0,
+      "actual": -0.52,
+      "potential": -9.0,
       "taken": 2,
       "passed": 10,
       "wins": 0,
@@ -102,10 +102,10 @@
       "desk": "stocks",
       "symbol": "NU",
       "qty": 47.0,
-      "entry": 12.68,
+      "entry": 12.688511,
       "stop": 12.47,
       "target": 13.1,
-      "max_loss": 9.87,
+      "max_loss": 10.27,
       "approve": 4,
       "votes_n": 5,
       "votes": [
@@ -142,9 +142,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 12.675,
+      "pl": -0.64,
       "pl_kind": "actual"
     },
     {
@@ -193,9 +193,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 10.16,
+      "pl": -0.58,
       "pl_kind": "potential"
     },
     {
@@ -244,9 +244,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 126.1,
+      "pl": -0.44,
       "pl_kind": "potential"
     },
     {
@@ -295,9 +295,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 53.57,
+      "pl": -3.74,
       "pl_kind": "potential"
     },
     {
@@ -346,9 +346,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 14.705,
+      "pl": 0.6,
       "pl_kind": "potential"
     },
     {
@@ -397,9 +397,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 12.05,
+      "pl": -3.92,
       "pl_kind": "potential"
     },
     {
@@ -408,10 +408,10 @@
       "desk": "stocks",
       "symbol": "TSM",
       "qty": 1.0,
-      "entry": 325.61,
+      "entry": 324.45,
       "stop": 323.34,
       "target": 330.15,
-      "max_loss": 2.27,
+      "max_loss": 1.11,
       "approve": 4,
       "votes_n": 5,
       "votes": [
@@ -448,9 +448,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 324.565,
+      "pl": 0.12,
       "pl_kind": "actual"
     },
     {
@@ -499,9 +499,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 43.805,
+      "pl": -0.46,
       "pl_kind": "potential"
     },
     {
@@ -550,9 +550,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 40.175,
+      "pl": -1.75,
       "pl_kind": "potential"
     },
     {
@@ -601,9 +601,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 43.45,
+      "pl": 0.0,
       "pl_kind": "potential"
     },
     {
@@ -652,9 +652,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 260.005,
+      "pl": 1.25,
       "pl_kind": "potential"
     },
     {
@@ -703,9 +703,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 253.39,
+      "pl": 0.04,
       "pl_kind": "potential"
     },
     {
