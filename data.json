@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T20:40:51Z",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-14T15:19:40Z",
+  "date": "2026-12-14",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -0.17,
+      "day_pl": 0,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,14 +27,14 @@
     }
   },
   "totals": {
-    "actual_today": -0.17,
-    "potential_today": 37.42,
+    "actual_today": 0,
+    "potential_today": 2.08,
     "actual_all": -69.09,
-    "potential_all": 37.42,
-    "taken_all": 8,
-    "passed_all": 32,
-    "taken_today": 5,
-    "passed_today": 32,
+    "potential_all": 37.73,
+    "taken_all": 15,
+    "passed_all": 40,
+    "taken_today": 7,
+    "passed_today": 8,
     "wins": 1,
     "losses": 7,
     "since": "2026-12-10",
@@ -49,8 +49,8 @@
       "desk": "stocks",
       "name": "Stocks",
       "budget": 2000.0,
-      "ideas": 40,
-      "taken": 8,
+      "ideas": 52,
+      "taken": 14,
       "closed": 8,
       "wins": 1,
       "losses": 7,
@@ -58,10 +58,10 @@
       "avg_r": 0.08,
       "profit_factor": 0.08,
       "actual_pl": -69.09,
-      "vetoed_pl": 4.03,
-      "vetoed_n": 6,
-      "skipped_pl": 34.45,
-      "skipped_n": 15,
+      "vetoed_pl": 6.0,
+      "vetoed_n": 10,
+      "skipped_pl": 29.65,
+      "skipped_n": 22,
       "since": "2026-12-10",
       "spy_same_budget": -48.85
     },
@@ -89,8 +89,8 @@
       "desk": "options",
       "name": "Options",
       "budget": 1000.0,
-      "ideas": 0,
-      "taken": 0,
+      "ideas": 3,
+      "taken": 1,
       "closed": 0,
       "wins": 0,
       "losses": 0,
@@ -102,7 +102,7 @@
       "vetoed_n": 0,
       "skipped_pl": 0,
       "skipped_n": 0,
-      "since": null,
+      "since": "2026-12-14",
       "spy_same_budget": null
     }
   ],
@@ -111,43 +111,52 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 12,
-      "calls": 26
+      "right": 15,
+      "calls": 37
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
-      "right": 7,
-      "calls": 26
+      "right": 12,
+      "calls": 37
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 8,
-      "calls": 26
+      "right": 11,
+      "calls": 37
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 15,
-      "calls": 26
+      "right": 19,
+      "calls": 37
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 16,
-      "calls": 26
+      "right": 22,
+      "calls": 37
     }
   ],
   "days": [
     {
+      "date": "2026-12-14",
+      "actual": 0.0,
+      "potential": 2.08,
+      "taken": 7,
+      "passed": 8,
+      "wins": 0,
+      "losses": 0
+    },
+    {
       "date": "2026-12-11",
       "actual": -0.17,
-      "potential": 37.42,
+      "potential": 35.65,
       "taken": 5,
       "passed": 32,
       "wins": 1,
@@ -166,6 +175,770 @@
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-14",
+      "time_et": "10:19",
+      "desk": "options",
+      "symbol": "SLV261221P00038000",
+      "label": "SLV Dec 21 2026 38 Put",
+      "side": "put",
+      "qty": 300.0,
+      "entry": null,
+      "stop": 0.87,
+      "target": 1.53,
+      "max_loss": null,
+      "approve": null,
+      "votes_n": 0,
+      "votes": [],
+      "decision": "taken",
+      "source": "no board",
+      "result": "canceled",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "FIS",
+      "label": null,
+      "side": null,
+      "qty": 14.0,
+      "entry": 23.35,
+      "stop": 23.06,
+      "target": 23.93,
+      "max_loss": 4.06,
+      "approve": 5,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.65,
+          "r": "Fresh breakout at 10:10 with a decent 58-cent payoff and a rising tape behind it, so let it run."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.65,
+          "r": "A clean breakout, a small gap, no news, and nothing scheduled that I can see."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.65,
+          "r": "A 2.3% range gives a stop with room to breathe, price is only 0.09% past the high, R:R is 2.0 and the trigger came at 10:10, well within the first hour."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.5,
+          "r": "No headlines, but a 0.24% break over the range high on decent volume at 10:10 looks like a real, clean move."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Quiet, newsless breakout that nobody is discussing; the biggest risk is that it loses the range high right after the 10:10 trigger."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "DOW",
+      "label": null,
+      "side": null,
+      "qty": 13.0,
+      "entry": 25.96,
+      "stop": 25.74,
+      "target": 26.4,
+      "max_loss": 2.86,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.6,
+          "r": "A clean break above the range high in a rising market, and the 44-cent target is big enough to bother with."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.65,
+          "r": "An orderly breakout with a small gap and no news, with the risk well contained."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.65,
+          "r": "Range of 1.5% of price, 0.12% extension, R:R 2.0 and an early trigger: the numbers are sound, ceteris paribus."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.5,
+          "r": "It's a headline-free commodity chemical with a small break and thin 53k volume, so I can't call it real."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.5,
+          "r": "Unloved chemicals name breaking out quietly on a modest gap, and the biggest risk is that it's just riding the green tape and gives it back."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "EOG",
+      "label": null,
+      "side": null,
+      "qty": 2.0,
+      "entry": 141.29,
+      "stop": 140.76,
+      "target": 142.35,
+      "max_loss": 1.06,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.6,
+          "r": "Fresh ORB pop in a green tape, but a $1 target is peanuts, so I'm only in because the breakout is clean."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "A plain energy breakout with a small gap, no news, and a tight but orderly stop; nothing scheduled that I can see."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.6,
+          "r": "Reward-to-risk of 2.0, price only 0.04% past the range high and a first-hour trigger; the range is narrow at about 0.7% of price, so the odds are merely adequate, not generous."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.5,
+          "r": "No headlines in the dossier, and the breakout is a thin 0.03% over the range on only 89k volume, so I can't call it real."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Market is up 0.62% and EOG has already broken out 0.28% on a 2:1 payoff with a stop 53 cents away; everyone's favorite energy breakout on a green tape, and the biggest risk is a pullback into the opening range."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "CRBG",
+      "label": null,
+      "side": null,
+      "qty": 11.0,
+      "entry": 30.98,
+      "stop": 30.75,
+      "target": 31.44,
+      "max_loss": 2.53,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.55,
+          "r": "A 46-cent target on a sleepy insurer and a news item about an exec leaving, so there's not enough juice here."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.65,
+          "r": "A modest gap of 1.4 percent, and the only news is an executive departure, which is not a scheduled event."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.65,
+          "r": "R:R of 2.0, a 1.35% range, 0.06% extension and a first-hour trigger; the headline about an executive departure changes no probabilities."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.65,
+          "r": "The only headline is an executive departure to Guardian, which is no catalyst, and the break is barely 0.06% over the range."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.6,
+          "r": "Quiet insurer, only an executive departure in the news and a modest gap, so nobody is excited; the biggest risk is that the breakout is too thin to hold above 30.96."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "open",
+      "exit": 31.11,
+      "pl": 1.43,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "HMY",
+      "label": null,
+      "side": null,
+      "qty": 24.0,
+      "entry": 14.17,
+      "stop": 13.98,
+      "target": 14.55,
+      "max_loss": 4.56,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.7,
+          "r": "A gold miner reversing off a gap down with strong volume, scary and fast, with a 38-cent payoff."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.8,
+          "r": "A 3.28 percent gap down at the open is nearly at my 4 percent limit, and a volatile gold miner could easily gap through the stop."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.6,
+          "r": "A 2.3% range, 0.14% extension, R:R 2.0 and a first-hour trigger satisfy the criteria; the gap down is not itself disqualifying."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.55,
+          "r": "It gapped down 3.3% on no news, and a bounce back above the range is a weak, unexplained move."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.5,
+          "r": "Gold miner that gapped down 3% and is sneaking above the range on no news, and the biggest risk is that the bounce fails and the downtrend resumes."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "BEKE",
+      "label": null,
+      "side": null,
+      "qty": 18.0,
+      "entry": 18.63,
+      "stop": 18.38,
+      "target": 19.13,
+      "max_loss": 4.5,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Gap-down name reclaiming the range on solid volume, a scary buy with a $0.50 payoff that's thin but worth a swing."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.75,
+          "r": "A 3.0 percent gap down is uncomfortably close to my 4 percent limit, and the breakout is only 0.03 percent over the range, which is too thin for the risk."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.65,
+          "r": "Range of about 2.6% of price is sensible, extension past the high is negligible at 0.05%, R:R is 2.0 and the trigger fell within the first hour."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "It's down 3% on the gap with no headline to explain it, and this is a marginal poke over the range, so it looks like a dead-cat bounce, not a story."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Gap-down name quietly nudging over the range with no news and no crowd, though the biggest risk is that it's just a dead-cat bounce in a downtrend."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "options",
+      "symbol": "SLV261221P00038000",
+      "label": "SLV Dec 21 2026 38 Put",
+      "side": "put",
+      "qty": 300.0,
+      "entry": 1.09,
+      "stop": 0.87,
+      "target": 1.53,
+      "max_loss": 66.0,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.65,
+          "r": "Silver is breaking down hard, well below VWAP and the range low, so the put pays a real 44 cents. I'm taking the swing."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.7,
+          "r": "A one-week put on a volatile metal, entered at the ask with a spread of 7 cents, leaves too little margin before the premium decays or gaps through the stop."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.5,
+          "r": "R:R of 2.0 and a 1.7% underlying range with a sound breakdown below the range low and VWAP; the max loss is bounded by the premium, though the spread and 7-day expiry temper my confidence."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.5,
+          "r": "No headlines, but the underlying is well through the range low and under VWAP, a 0.31% break that looks real, with max loss capped at the premium."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.7,
+          "r": "Betting on a silver breakdown with a one-week put and a wide spread is a crowded, theta-bleeding trade, and the biggest risk is a bounce back toward VWAP that wipes the premium."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "O",
+      "label": null,
+      "side": null,
+      "qty": 5.0,
+      "entry": 59.42,
+      "stop": 59.21,
+      "target": 59.81,
+      "max_loss": 1.05,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.75,
+          "r": "A REIT that crawls like a snail, with a 39-cent target and a sub-2 reward/risk. Boring."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.6,
+          "r": "A boring, low-volatility REIT with no news and a modest gap, though the reward-to-risk of 1.86 is slightly below my preference."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.45,
+          "r": "R:R of 1.86 clears the 1.5 threshold and the extension is small, though a 0.5% range makes the stop somewhat noise-prone; marginal but positive expectancy."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.55,
+          "r": "No news, and the break over the range is a sliver on only 64k volume, so I won't call it real."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.5,
+          "r": "A boring REIT creeping higher with no news is exactly my kind of overlooked, though the biggest risk is that a rate wobble sends it straight back into the range."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "DDOG",
+      "label": null,
+      "side": null,
+      "qty": 1.0,
+      "entry": 180.24,
+      "stop": 172.75,
+      "target": 195.22,
+      "max_loss": 7.49,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.8,
+          "r": "Gapped and ripped through the range with real size behind it, a scary-looking buy in a rising market, and that's exactly the one I want."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.8,
+          "r": "The stop sits $7.49 below entry in a name that has run over 9 percent from the open, so one bad print could blow straight through it, and I cannot be certain of the earnings calendar."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.65,
+          "r": "The opening range is about 8% of price, so the stop sits roughly 4% away and the target needs an 8% move in one session; the 2.0 ratio is nominal, and the base rate for reaching it is poor."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.55,
+          "r": "Not a single headline, but a 9% gap clean through the range high with a real break; the move looks genuine, though volume is thin and the stop is wide."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.85,
+          "r": "Gapped and ran about 9% from the low on a surging tape, so this is the definition of late to the party, and the biggest risk is a fade back through a $7.49 stop."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "open",
+      "exit": 181.11,
+      "pl": 0.87,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "MCD",
+      "label": null,
+      "side": null,
+      "qty": 1.0,
+      "entry": 287.35,
+      "stop": 285.5,
+      "target": 291.05,
+      "max_loss": 1.85,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.6,
+          "r": "A sleepy burger giant that doesn't move, and the breakout is barely over the range high. Nope."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "A steady blue-chip with only a price-target raise in the news and a 0.9 percent gap, which is precisely the sort of boring breakout I favor."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.65,
+          "r": "A 1% range, 0.12% extension, R:R 2.0 and a first-hour trigger; the price-target news does not alter the base rate."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.6,
+          "r": "The news is a Wells Fargo price-target bump, an analyst pop that tends to fade, plus a Big Mac price survey that isn't a catalyst, and volume is thin."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.55,
+          "r": "Analysts are cheering a price-target hike and the stock is a crowd darling on a green day, and the biggest risk is that the opening-range high gets rejected right after everyone piles in."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "open",
+      "exit": 287.38,
+      "pl": 0.03,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "FCX",
+      "label": null,
+      "side": null,
+      "qty": 6.0,
+      "entry": 50.22,
+      "stop": 49.79,
+      "target": 51.08,
+      "max_loss": 2.58,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.7,
+          "r": "Heavy volume, a volatile miner bouncing off a gap down, and a reasonable 86-cent target. The downgrade makes it scary, and that's what I like."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.7,
+          "r": "A 2.4 percent gap down together with a fresh analyst downgrade this morning makes this a fragile setup, and the breakout is barely over the range."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.6,
+          "r": "R:R 2.0, a 1.5% range, extension of 0.12% and a first-hour trigger; the analyst downgrade is a story and not a change in the odds."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.75,
+          "r": "A Wells Fargo downgrade to Equalweight with a $50 target is the story, and the stock is down 2.4% on the gap, so this is a bounce into a downgrade with the target sitting right at the entry."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.65,
+          "r": "Gapped down 2.4% on a Wells Fargo downgrade with a $50 target right at the entry, so this is fighting the tide into a price ceiling, and the biggest risk is that downgrade resistance caps it."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "open",
+      "exit": 50.295,
+      "pl": 0.45,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "GIS",
+      "label": null,
+      "side": null,
+      "qty": 10.0,
+      "entry": 31.89,
+      "stop": 31.63,
+      "target": 32.41,
+      "max_loss": 2.6,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.8,
+          "r": "A snoozy packaged-food name with a fresh price-target cut and a 52-cent target. Pass."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.55,
+          "r": "General Mills usually reports earnings in mid-to-late December, and a fresh price-target cut from BNP Paribas suggests it is imminent, so I prefer to stand aside."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.6,
+          "r": "R:R 2.0, a 1.35% range and 0.13% extension, triggered at 10:10; the target cut is noise relative to the setup statistics."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "BNP just cut the General Mills target to $32 from $36 and the entry is already at $31.89, right under that target, so the headline caps this."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.5,
+          "r": "A price-target cut to $32 from BNP means nobody's cheering, so a quiet breakout into that skepticism is fine by me, but the biggest risk is that the $32 target acts as a ceiling."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "open",
+      "exit": 31.82,
+      "pl": -0.7,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "stocks",
+      "symbol": "BCS",
+      "label": null,
+      "side": null,
+      "qty": 16.0,
+      "entry": 20.77,
+      "stop": 20.71,
+      "target": 20.89,
+      "max_loss": 0.96,
+      "approve": 0,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.9,
+          "r": "A 12-cent target on a bank that barely moves and thin volume. Not worth my time."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.7,
+          "r": "A 6-cent stop is far too tight and a single tick could end the trade, and there is a pending $4 billion Borouge share sale involving the bank, which is event risk."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.7,
+          "r": "A range of 0.4% of price and a six-cent stop is well inside ordinary noise, so the stop is likely to be hit by chance; the headlines are irrelevant to the odds."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.75,
+          "r": "The headlines are a $4B Borouge share sale mandate and luxury-sector downgrades, which are stale one-offs with nothing carrying the stock, and the 20.77 entry sits in a 12-cent range."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.55,
+          "r": "A 6-cent stop on a 5-cent breakout is noise dressed up as a trade, and the biggest risk is getting stopped by the spread alone."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "open",
+      "exit": 20.77,
+      "pl": 0.0,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-14",
+      "time_et": "10:10",
+      "desk": "options",
+      "symbol": "TLT261221P00082000",
+      "label": "TLT Dec 21 2026 82 Put",
+      "side": "put",
+      "qty": 400.0,
+      "entry": 0.76,
+      "stop": 0.67,
+      "target": 0.94,
+      "max_loss": 36.0,
+      "approve": 0,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.8,
+          "r": "An 18-cent target on a bond ETF put, and the breakdown is only 0.05% under the range. Too small to bother with."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.7,
+          "r": "A one-week option with a 9-cent stop on a 76-cent premium can be wiped out by a single print, and the underlying has barely cleared its range, so the whole premium is at risk."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.7,
+          "r": "The underlying range is only 0.33% of price, the put has seven days to expiry with a stop of about 12% of premium and a 5% bid-ask spread, so noise and decay dominate the expected value."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "No headlines, only a 0.05% break below the range with the underlying near VWAP, and a one-week put bleeds time decay, so I can't call this real."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.7,
+          "r": "A one-week put with a spread of 4 cents on a 76-cent premium, fighting a green tape on a breakdown barely 0.05% past the range, and the biggest risk is theta and the spread eating the premium before TLT does anything."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
     {
       "date": "2026-12-11",
       "time_et": "13:10",
@@ -267,9 +1040,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 74.51,
-      "pl": -0.03,
+      "result": "close",
+      "exit": 74.48,
+      "pl": -0.06,
       "pl_kind": "potential"
     },
     {
@@ -320,9 +1093,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 66.03,
-      "pl": -0.19,
+      "result": "close",
+      "exit": 65.935,
+      "pl": -0.28,
       "pl_kind": "potential"
     },
     {
@@ -373,9 +1146,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 43.885,
-      "pl": -0.39,
+      "result": "close",
+      "exit": 43.965,
+      "pl": -0.23,
       "pl_kind": "potential"
     },
     {
@@ -426,9 +1199,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 11.75,
-      "pl": -0.8,
+      "result": "close",
+      "exit": 11.72,
+      "pl": -1.04,
       "pl_kind": "potential"
     },
     {
@@ -479,9 +1252,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 90.16,
-      "pl": 0.41,
+      "result": "close",
+      "exit": 90.085,
+      "pl": 0.33,
       "pl_kind": "potential"
     },
     {
@@ -691,9 +1464,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 77.38,
-      "pl": 0.24,
+      "result": "close",
+      "exit": 77.31,
+      "pl": -0.04,
       "pl_kind": "potential"
     },
     {
@@ -956,9 +1729,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 128.095,
-      "pl": 2.93,
+      "result": "close",
+      "exit": 128.085,
+      "pl": 2.91,
       "pl_kind": "potential"
     },
     {
@@ -1062,9 +1835,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 12.745,
-      "pl": -0.18,
+      "result": "close",
+      "exit": 12.755,
+      "pl": -0.14,
       "pl_kind": "potential"
     },
     {
@@ -1274,9 +2047,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 55.57,
-      "pl": 0.4,
+      "result": "close",
+      "exit": 55.59,
+      "pl": 0.42,
       "pl_kind": "potential"
     },
     {
@@ -1327,9 +2100,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 34.985,
-      "pl": -0.02,
+      "result": "close",
+      "exit": 34.96,
+      "pl": -0.04,
       "pl_kind": "potential"
     },
     {
@@ -1804,9 +2577,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 12.06,
-      "pl": -3.43,
+      "result": "close",
+      "exit": 12.035,
+      "pl": -4.66,
       "pl_kind": "potential"
     },
     {
