@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15T17:16:57Z",
+  "updated_at": "2026-12-15T17:17:08Z",
   "date": "2026-12-15",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -4.91,
+      "day_pl": -5.23,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,10 +27,10 @@
     }
   },
   "totals": {
-    "actual_today": -4.91,
-    "potential_today": -24.04,
-    "actual_all": -172.82,
-    "potential_all": -60.82,
+    "actual_today": -5.23,
+    "potential_today": -13.42,
+    "actual_all": -173.14,
+    "potential_all": -50.2,
     "taken_all": 33,
     "passed_all": 83,
     "taken_today": 10,
@@ -57,7 +57,7 @@
       "win_rate": 5,
       "avg_r": -0.51,
       "profit_factor": 0.05,
-      "actual_pl": -101.82,
+      "actual_pl": -102.14,
       "vetoed_pl": -6.19,
       "vetoed_n": 19,
       "skipped_pl": 27.41,
@@ -146,8 +146,8 @@
   "days": [
     {
       "date": "2026-12-15",
-      "actual": -4.91,
-      "potential": -24.04,
+      "actual": -5.23,
+      "potential": -13.42,
       "taken": 10,
       "passed": 25,
       "wins": 0,
@@ -215,10 +215,10 @@
       "label": null,
       "side": null,
       "qty": 1.0,
-      "entry": 259.09,
+      "entry": 258.74,
       "stop": 256.67,
       "target": 263.9,
-      "max_loss": 2.42,
+      "max_loss": 2.07,
       "approve": 4,
       "votes_n": 5,
       "votes": [
@@ -255,9 +255,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 258.66,
+      "pl": -0.08,
       "pl_kind": "actual"
     },
     {
@@ -308,9 +308,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 164.2,
+      "pl": 0.36,
       "pl_kind": "potential"
     },
     {
@@ -786,8 +786,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 78.15,
-      "pl": 0.76,
+      "exit": 78.18,
+      "pl": 0.88,
       "pl_kind": "actual"
     },
     {
@@ -839,8 +839,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 42.01,
-      "pl": 0.84,
+      "exit": 41.975,
+      "pl": 0.6,
       "pl_kind": "potential"
     },
     {
@@ -892,8 +892,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 103.25,
-      "pl": 0.18,
+      "exit": 103.065,
+      "pl": -0.38,
       "pl_kind": "potential"
     },
     {
@@ -1210,8 +1210,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 22.62,
-      "pl": -4.16,
+      "exit": 22.6,
+      "pl": -4.42,
       "pl_kind": "potential"
     },
     {
@@ -1466,8 +1466,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 71.32,
-      "pl": 2.84,
+      "exit": 71.22,
+      "pl": 2.44,
       "pl_kind": "actual"
     },
     {
@@ -1519,8 +1519,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 324.005,
-      "pl": -1.59,
+      "exit": 323.97,
+      "pl": -1.63,
       "pl_kind": "actual"
     },
     {
@@ -1572,8 +1572,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 1.56,
-      "pl": 9.0,
+      "exit": 1.64,
+      "pl": 17.0,
       "pl_kind": "potential"
     },
     {
@@ -1731,8 +1731,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 43.275,
-      "pl": -1.88,
+      "exit": 43.285,
+      "pl": -1.8,
       "pl_kind": "actual"
     },
     {
@@ -1784,8 +1784,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 2.4,
-      "pl": -19.0,
+      "exit": 2.43,
+      "pl": -16.0,
       "pl_kind": "potential"
     },
     {
@@ -1890,8 +1890,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 21.06,
-      "pl": 0.16,
+      "exit": 21.08,
+      "pl": 0.48,
       "pl_kind": "potential"
     },
     {
