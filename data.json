@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15T20:40:41Z",
+  "updated_at": "2026-12-15T20:40:51Z",
   "date": "2026-12-15",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -5.44,
+      "day_pl": 0.88,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,20 +27,20 @@
     }
   },
   "totals": {
-    "actual_today": 0.56,
+    "actual_today": 6.88,
     "potential_today": -58.52,
-    "actual_all": -167.35,
+    "actual_all": -161.03,
     "potential_all": -95.3,
     "taken_all": 38,
     "passed_all": 96,
     "taken_today": 15,
     "passed_today": 38,
-    "wins": 5,
+    "wins": 7,
     "losses": 24,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": -146.55,
-      "spy": -135.13,
+      "bot": -119.21,
+      "spy": -179.32,
       "since": "2026-12-10"
     }
   },
@@ -51,19 +51,19 @@
       "budget": 2000.0,
       "ideas": 94,
       "taken": 27,
-      "closed": 25,
-      "wins": 3,
+      "closed": 27,
+      "wins": 5,
       "losses": 22,
-      "win_rate": 12,
-      "avg_r": -0.49,
-      "profit_factor": 0.11,
-      "actual_pl": -102.35,
+      "win_rate": 19,
+      "avg_r": -0.42,
+      "profit_factor": 0.17,
+      "actual_pl": -96.03,
       "vetoed_pl": -7.37,
       "vetoed_n": 24,
       "skipped_pl": 22.18,
       "skipped_n": 33,
       "since": "2026-12-10",
-      "spy_same_budget": -67.57
+      "spy_same_budget": -89.68
     },
     {
       "desk": "crypto",
@@ -103,7 +103,7 @@
       "skipped_pl": 19.0,
       "skipped_n": 4,
       "since": "2026-12-14",
-      "spy_same_budget": -9.59
+      "spy_same_budget": -20.92
     }
   ],
   "members": [
@@ -111,47 +111,48 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 42,
-      "calls": 95
+      "right": 43,
+      "calls": 97
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
-      "right": 35,
-      "calls": 95
+      "right": 37,
+      "calls": 97
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 34,
-      "calls": 95
+      "right": 36,
+      "calls": 97
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 55,
-      "calls": 95
+      "right": 56,
+      "calls": 97
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 53,
-      "calls": 95
+      "right": 54,
+      "calls": 97
     }
   ],
   "days": [
     {
       "date": "2026-12-15",
-      "actual": 0.56,
+      "actual": 6.88,
       "potential": -58.52,
       "taken": 15,
       "passed": 38,
-      "wins": 3,
-      "losses": 5
+      "wins": 5,
+      "losses": 5,
+      "account_day_pl": 27.73
     },
     {
       "date": "2026-12-14",
@@ -255,9 +256,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 33.945,
-      "pl": 0.06,
+      "result": "close",
+      "exit": 33.94,
+      "pl": 0.1,
       "pl_kind": "actual"
     },
     {
@@ -2357,9 +2358,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "close",
+      "exit": 72.18,
+      "pl": 6.28,
       "pl_kind": "actual"
     },
     {
