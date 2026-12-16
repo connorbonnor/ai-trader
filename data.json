@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T17:17:35Z",
+  "updated_at": "2026-12-16T17:17:42Z",
   "date": "2026-12-16",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": 20.49,
+      "day_pl": 20.48,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,9 +27,9 @@
     }
   },
   "totals": {
-    "actual_today": 40.49,
+    "actual_today": 40.48,
     "potential_today": -67.46,
-    "actual_all": -120.54,
+    "actual_all": -120.55,
     "potential_all": -129.93,
     "taken_all": 49,
     "passed_all": 120,
@@ -57,7 +57,7 @@
       "win_rate": 18,
       "avg_r": -0.44,
       "profit_factor": 0.17,
-      "actual_pl": -75.54,
+      "actual_pl": -75.55,
       "vetoed_pl": -13.55,
       "vetoed_n": 32,
       "skipped_pl": 18.62,
@@ -146,7 +146,7 @@
   "days": [
     {
       "date": "2026-12-16",
-      "actual": 40.49,
+      "actual": 40.48,
       "potential": -67.46,
       "taken": 11,
       "passed": 24,
@@ -243,9 +243,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 45.445,
+      "pl": 0.01,
       "pl_kind": "actual"
     },
     {
@@ -1189,8 +1189,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 19.28,
-      "pl": 3.96,
+      "exit": 19.285,
+      "pl": 4.05,
       "pl_kind": "actual"
     },
     {
@@ -1295,8 +1295,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 27.45,
-      "pl": 0.48,
+      "exit": 27.445,
+      "pl": 0.42,
       "pl_kind": "actual"
     },
     {
@@ -1348,8 +1348,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 254.115,
-      "pl": -0.83,
+      "exit": 254.07,
+      "pl": -0.88,
       "pl_kind": "actual"
     },
     {
