@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T20:40:38Z",
+  "updated_at": "2026-12-16T20:40:46Z",
   "date": "2026-12-16",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": 23.89,
+      "day_pl": 23.44,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,20 +27,20 @@
     }
   },
   "totals": {
-    "actual_today": 0.89,
+    "actual_today": 0.44,
     "potential_today": -84.43,
-    "actual_all": -160.14,
+    "actual_all": -160.59,
     "potential_all": -146.9,
     "taken_all": 53,
     "passed_all": 128,
     "taken_today": 15,
     "passed_today": 32,
-    "wins": 11,
-    "losses": 27,
+    "wins": 14,
+    "losses": 30,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": -119.21,
-      "spy": -179.32,
+      "bot": -100.11,
+      "spy": -150.76,
       "since": "2026-12-10"
     }
   },
@@ -51,19 +51,19 @@
       "budget": 2000.0,
       "ideas": 124,
       "taken": 37,
-      "closed": 31,
-      "wins": 8,
-      "losses": 23,
-      "win_rate": 26,
-      "avg_r": -0.22,
-      "profit_factor": 0.36,
-      "actual_pl": -72.14,
+      "closed": 37,
+      "wins": 11,
+      "losses": 26,
+      "win_rate": 30,
+      "avg_r": -0.16,
+      "profit_factor": 0.39,
+      "actual_pl": -72.59,
       "vetoed_pl": -15.44,
       "vetoed_n": 36,
       "skipped_pl": 26.65,
       "skipped_n": 45,
       "since": "2026-12-10",
-      "spy_same_budget": -89.68
+      "spy_same_budget": -75.38
     },
     {
       "desk": "crypto",
@@ -103,7 +103,7 @@
       "skipped_pl": -1.0,
       "skipped_n": 13,
       "since": "2026-12-14",
-      "spy_same_budget": -20.92
+      "spy_same_budget": -13.59
     }
   ],
   "members": [
@@ -111,47 +111,48 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 63,
-      "calls": 148
+      "right": 66,
+      "calls": 154
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
-      "right": 70,
-      "calls": 148
+      "right": 73,
+      "calls": 154
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 61,
-      "calls": 148
+      "right": 64,
+      "calls": 154
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 83,
-      "calls": 148
+      "right": 88,
+      "calls": 154
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 87,
-      "calls": 148
+      "right": 88,
+      "calls": 154
     }
   ],
   "days": [
     {
       "date": "2026-12-16",
-      "actual": 0.89,
+      "actual": 0.44,
       "potential": -84.43,
       "taken": 15,
       "passed": 32,
-      "wins": 4,
-      "losses": 3
+      "wins": 7,
+      "losses": 6,
+      "account_day_pl": 19.29
     },
     {
       "date": "2026-12-15",
@@ -243,9 +244,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 40.825,
-      "pl": 0.04,
+      "result": "close",
+      "exit": 40.82125,
+      "pl": 0.01,
       "pl_kind": "actual"
     },
     {
@@ -508,9 +509,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 59.575,
-      "pl": 1.38,
+      "result": "close",
+      "exit": 59.57,
+      "pl": 1.35,
       "pl_kind": "actual"
     },
     {
@@ -1325,9 +1326,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 27.4055,
-      "pl": -0.05,
+      "result": "close",
+      "exit": 27.4,
+      "pl": -0.12,
       "pl_kind": "actual"
     },
     {
@@ -1930,9 +1931,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 27.31,
-      "pl": -1.2,
+      "result": "close",
+      "exit": 27.29,
+      "pl": -1.44,
       "pl_kind": "actual"
     },
     {
@@ -1983,9 +1984,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 254.68,
-      "pl": -0.27,
+      "result": "close",
+      "exit": 254.65,
+      "pl": -0.3,
       "pl_kind": "actual"
     },
     {
@@ -2301,9 +2302,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 59.35,
-      "pl": 3.3,
+      "result": "close",
+      "exit": 59.34,
+      "pl": 3.25,
       "pl_kind": "actual"
     },
     {
