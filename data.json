@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-17T17:21:04Z",
+  "updated_at": "2026-12-17T17:21:12Z",
   "date": "2026-12-17",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -7.33,
+      "day_pl": -7.7,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
     },
     "crypto": {
       "budget": 1000.0,
-      "day_pl": -0.83,
+      "day_pl": 0.94,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
     },
     "options": {
       "budget": 1000.0,
-      "day_pl": -27.0,
+      "day_pl": -90.0,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
     }
   },
   "totals": {
-    "actual_today": -35.16,
+    "actual_today": -96.76,
     "potential_today": -99.6,
-    "actual_all": -195.75,
+    "actual_all": -257.35,
     "potential_all": -301.7,
     "taken_all": 64,
     "passed_all": 148,
@@ -57,7 +57,7 @@
       "win_rate": 28,
       "avg_r": -0.21,
       "profit_factor": 0.36,
-      "actual_pl": -79.92,
+      "actual_pl": -80.29,
       "vetoed_pl": -19.48,
       "vetoed_n": 41,
       "skipped_pl": 23.72,
@@ -77,7 +77,7 @@
       "win_rate": null,
       "avg_r": null,
       "profit_factor": null,
-      "actual_pl": -0.83,
+      "actual_pl": 0.94,
       "vetoed_pl": 0,
       "vetoed_n": 0,
       "skipped_pl": 0,
@@ -97,7 +97,7 @@
       "win_rate": 43,
       "avg_r": -0.47,
       "profit_factor": 0.52,
-      "actual_pl": -115.0,
+      "actual_pl": -178.0,
       "vetoed_pl": -303.0,
       "vetoed_n": 31,
       "skipped_pl": -1.0,
@@ -146,7 +146,7 @@
   "days": [
     {
       "date": "2026-12-17",
-      "actual": -35.16,
+      "actual": -96.76,
       "potential": -99.6,
       "taken": 11,
       "passed": 20,
@@ -254,8 +254,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 0.33,
-      "pl": -27.0,
+      "exit": 0.26,
+      "pl": -90.0,
       "pl_kind": "actual"
     },
     {
@@ -413,8 +413,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 241.0,
-      "pl": -0.33,
+      "exit": 241.135,
+      "pl": -0.2,
       "pl_kind": "actual"
     },
     {
@@ -466,8 +466,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 275.225,
-      "pl": 0.91,
+      "exit": 275.235,
+      "pl": 0.92,
       "pl_kind": "actual"
     },
     {
@@ -572,8 +572,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 190.7,
-      "pl": 0.46,
+      "exit": 190.61,
+      "pl": 0.37,
       "pl_kind": "actual"
     },
     {
@@ -625,8 +625,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 118.885,
-      "pl": 0.03,
+      "exit": 118.81,
+      "pl": -0.12,
       "pl_kind": "actual"
     },
     {
@@ -1049,8 +1049,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 46.05,
-      "pl": -0.14,
+      "exit": 46.04,
+      "pl": -0.21,
       "pl_kind": "actual"
     },
     {
@@ -1102,8 +1102,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 0.7749,
-      "pl": -0.83,
+      "exit": 0.7772,
+      "pl": 0.94,
       "pl_kind": "actual"
     },
     {
@@ -1208,8 +1208,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 83.48,
-      "pl": -0.12,
+      "exit": 83.445,
+      "pl": -0.26,
       "pl_kind": "actual"
     },
     {
@@ -1261,8 +1261,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 109.81,
-      "pl": 0.3,
+      "exit": 109.79,
+      "pl": 0.24,
       "pl_kind": "actual"
     },
     {
