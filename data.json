@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-17T18:16:36Z",
+  "updated_at": "2026-12-17T19:15:43Z",
   "date": "2026-12-17",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -4.07,
+      "day_pl": -10.92,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
     },
     "crypto": {
       "budget": 1000.0,
-      "day_pl": 2.29,
+      "day_pl": 0.78,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
@@ -27,14 +27,14 @@
     }
   },
   "totals": {
-    "actual_today": -100.78,
-    "potential_today": -148.18,
-    "actual_all": -261.37,
-    "potential_all": -350.28,
+    "actual_today": -109.14,
+    "potential_today": -152.82,
+    "actual_all": -269.73,
+    "potential_all": -354.92,
     "taken_all": 65,
-    "passed_all": 152,
+    "passed_all": 156,
     "taken_today": 12,
-    "passed_today": 24,
+    "passed_today": 28,
     "wins": 14,
     "losses": 33,
     "since": "2026-12-10",
@@ -57,7 +57,7 @@
       "win_rate": 28,
       "avg_r": -0.21,
       "profit_factor": 0.36,
-      "actual_pl": -76.66,
+      "actual_pl": -83.51,
       "vetoed_pl": -16.63,
       "vetoed_n": 42,
       "skipped_pl": 23.72,
@@ -77,7 +77,7 @@
       "win_rate": null,
       "avg_r": null,
       "profit_factor": null,
-      "actual_pl": 2.29,
+      "actual_pl": 0.78,
       "vetoed_pl": 0,
       "vetoed_n": 0,
       "skipped_pl": 0,
@@ -89,7 +89,7 @@
       "desk": "options",
       "name": "Options",
       "budget": 1000.0,
-      "ideas": 70,
+      "ideas": 74,
       "taken": 17,
       "closed": 8,
       "wins": 3,
@@ -146,10 +146,10 @@
   "days": [
     {
       "date": "2026-12-17",
-      "actual": -100.78,
-      "potential": -148.18,
+      "actual": -109.14,
+      "potential": -152.82,
       "taken": 12,
-      "passed": 24,
+      "passed": 28,
       "wins": 0,
       "losses": 3
     },
@@ -207,6 +207,218 @@
   "trades": [
     {
       "date": "2026-12-17",
+      "time_et": "14:10",
+      "desk": "options",
+      "symbol": "WFC261224C00077000",
+      "label": "WFC Dec 24 2026 77 Call",
+      "side": "call",
+      "qty": 200.0,
+      "entry": 1.03,
+      "stop": 0.58,
+      "target": 1.92,
+      "max_loss": 90.0,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.75,
+          "r": "JPMorgan upgrade, a clean 0.4% push over the range and SPY ripping almost 3%: scary-good breakout, ring the bell."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.9,
+          "r": "The planned $89 loss is larger than the $51 the options desk has left before its day stop."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.8,
+          "r": "Sound 2.0 reward to risk, but the $89 stop loss exceeds remaining headroom and the trigger is late; an upgrade is a story, not a base rate."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.8,
+          "r": "The scoop: WFC is moving on JPMorgan's upgrade, a classic one-day pop that usually fades."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.9,
+          "r": "Upgrade on the tape plus a ripping market is the definition of crowded; biggest risk is sell-the-news."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-17",
+      "time_et": "14:10",
+      "desk": "options",
+      "symbol": "XLF261223C00054000",
+      "label": "XLF Dec 23 2026 54 Call",
+      "side": "call",
+      "qty": 300.0,
+      "entry": 0.43,
+      "stop": 0.21,
+      "target": 0.86,
+      "max_loss": 66.0,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.65,
+          "r": "Financials ETF punching 0.68% through its range on a monster up day with a double on the table; I'm not missing this move."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.75,
+          "r": "Nothing is scheduled, but its $64.50 planned loss still exceeds the desk's remaining $51, so I must respectfully decline."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.85,
+          "r": "Price is already 0.68% past the range high, more than the whole range's width; chasing a late move is an error of commission."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.6,
+          "r": "No headlines; the break looks clean but there's no volume to confirm it and a stop-out would push the desk past its day stop."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.85,
+          "r": "Same financials trade as KRE and WFC in a different wrapper; biggest risk is one sector pullback stopping all three."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-17",
+      "time_et": "14:10",
+      "desk": "options",
+      "symbol": "KRE261224C00061000",
+      "label": "KRE Dec 24 2026 61 Call",
+      "side": "call",
+      "qty": 300.0,
+      "entry": 1.05,
+      "stop": 0.87,
+      "target": 1.41,
+      "max_loss": 54.0,
+      "approve": 0,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.6,
+          "r": "KRE is only 0.12% over its range, a sleepy regional-bank basket barely clearing the bar; I need real follow-through before I swing."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.85,
+          "r": "With only $51 left before the options desk's day stop, I cannot approve a trade whose $54.75 planned loss alone would breach it."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.65,
+          "r": "Best structure of the four, but a 14:10 trigger has poor base rates and the $54.75 stop-out alone exceeds the desk's $51 of headroom."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.75,
+          "r": "No headlines and only 0.12% over the range: barely a break to report."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.85,
+          "r": "Regional-bank calls on a +2.95% SPY day is arriving after the party; biggest risk is a fade into the close."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-17",
+      "time_et": "14:10",
+      "desk": "options",
+      "symbol": "CCL261224C00029000",
+      "label": "CCL Dec 24 2026 29 Call",
+      "side": "call",
+      "qty": 300.0,
+      "entry": 1.08,
+      "stop": 0.98,
+      "target": 1.29,
+      "max_loss": 30.0,
+      "approve": 0,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.75,
+          "r": "Target $1.29 on a $1.08 entry is twenty-one cents of upside, sweetheart; that's lunch money, not a trade."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.85,
+          "r": "Carnival customarily reports fiscal fourth-quarter results this week, before expiry, and I will not hold premium through an earnings print."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.8,
+          "r": "A 0.10 stop barely wider than the 0.08 spread makes noise the most likely way this trade ends."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.8,
+          "r": "The only news is a $1 Barclays target nudge, and Carnival usually reports fiscal Q4 around this week."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.7,
+          "r": "High-beta cruise line riding the tide; biggest risk is a reversal drowning the $0.10 stop in the spread."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-17",
       "time_et": "13:10",
       "desk": "crypto",
       "symbol": "ETH/USD",
@@ -254,8 +466,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 1489.9,
-      "pl": -0.43,
+      "exit": 1485.38,
+      "pl": -1.63,
       "pl_kind": "actual"
     },
     {
@@ -306,9 +518,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 0.87,
+      "pl": -3.0,
       "pl_kind": "potential"
     },
     {
@@ -359,9 +571,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 28.89,
+      "pl": -0.04,
       "pl_kind": "potential"
     },
     {
@@ -412,9 +624,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 1.47,
+      "pl": -26.0,
       "pl_kind": "potential"
     },
     {
@@ -465,9 +677,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 1.02,
+      "pl": -3.0,
       "pl_kind": "potential"
     },
     {
@@ -572,8 +784,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 0.32,
-      "pl": -54.0,
+      "exit": 0.36,
+      "pl": -18.0,
       "pl_kind": "potential"
     },
     {
@@ -625,8 +837,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 1.03,
-      "pl": -3.0,
+      "exit": 0.98,
+      "pl": -18.0,
       "pl_kind": "potential"
     },
     {
@@ -678,8 +890,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 240.74,
-      "pl": -0.59,
+      "exit": 240.79,
+      "pl": -0.54,
       "pl_kind": "actual"
     },
     {
@@ -731,8 +943,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 275.71,
-      "pl": 1.39,
+      "exit": 273.87,
+      "pl": -0.45,
       "pl_kind": "actual"
     },
     {
@@ -784,8 +996,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 0.21,
-      "pl": -2.0,
+      "exit": 0.24,
+      "pl": 1.0,
       "pl_kind": "potential"
     },
     {
@@ -837,8 +1049,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 190.385,
-      "pl": 0.14,
+      "exit": 188.845,
+      "pl": -1.4,
       "pl_kind": "actual"
     },
     {
@@ -890,8 +1102,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 120.44,
-      "pl": 3.14,
+      "exit": 120.8171,
+      "pl": 3.89,
       "pl_kind": "actual"
     },
     {
@@ -943,8 +1155,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 64.6,
-      "pl": -0.15,
+      "exit": 65.14,
+      "pl": 2.55,
       "pl_kind": "potential"
     },
     {
@@ -996,8 +1208,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 47.97,
-      "pl": 0.63,
+      "exit": 48.075,
+      "pl": 1.37,
       "pl_kind": "potential"
     },
     {
@@ -1049,8 +1261,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 25.375,
-      "pl": 0.59,
+      "exit": 25.435,
+      "pl": 1.37,
       "pl_kind": "potential"
     },
     {
@@ -1314,8 +1526,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 45.9701,
-      "pl": -0.7,
+      "exit": 45.815,
+      "pl": -1.78,
       "pl_kind": "actual"
     },
     {
@@ -1367,8 +1579,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 0.7795,
-      "pl": 2.72,
+      "exit": 0.7791,
+      "pl": 2.41,
       "pl_kind": "actual"
     },
     {
@@ -1473,8 +1685,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 83.51,
-      "pl": 0.0,
+      "exit": 83.3,
+      "pl": -0.84,
       "pl_kind": "actual"
     },
     {
@@ -1526,8 +1738,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 110.04,
-      "pl": 0.99,
+      "exit": 109.255,
+      "pl": -1.36,
       "pl_kind": "actual"
     },
     {
@@ -1579,8 +1791,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 79.925,
-      "pl": 1.86,
+      "exit": 79.69,
+      "pl": 0.92,
       "pl_kind": "potential"
     },
     {
@@ -1685,8 +1897,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 111.38,
-      "pl": 0.27,
+      "exit": 111.145,
+      "pl": -0.44,
       "pl_kind": "potential"
     },
     {
@@ -1738,8 +1950,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 150.175,
-      "pl": -0.71,
+      "exit": 151.03,
+      "pl": 1.0,
       "pl_kind": "potential"
     },
     {
@@ -1844,8 +2056,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 196.605,
-      "pl": 0.66,
+      "exit": 196.87,
+      "pl": 0.92,
       "pl_kind": "potential"
     },
     {
@@ -1950,8 +2162,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 94.147,
-      "pl": 2.48,
+      "exit": 93.8812,
+      "pl": 1.34,
       "pl_kind": "potential"
     },
     {
