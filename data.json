@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T15:17:11Z",
+  "updated_at": "2026-12-17T15:17:19Z",
   "date": "2026-12-17",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -0.21,
+      "day_pl": -0.46,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,9 +27,9 @@
     }
   },
   "totals": {
-    "actual_today": -1.35,
+    "actual_today": -1.6,
     "potential_today": -2.37,
-    "actual_all": -161.94,
+    "actual_all": -162.19,
     "potential_all": -204.47,
     "taken_all": 59,
     "passed_all": 139,
@@ -57,7 +57,7 @@
       "win_rate": 30,
       "avg_r": -0.16,
       "profit_factor": 0.39,
-      "actual_pl": -72.8,
+      "actual_pl": -73.05,
       "vetoed_pl": -17.68,
       "vetoed_n": 40,
       "skipped_pl": 25.58,
@@ -146,7 +146,7 @@
   "days": [
     {
       "date": "2026-12-17",
-      "actual": -1.35,
+      "actual": -1.6,
       "potential": -2.37,
       "taken": 6,
       "passed": 11,
@@ -372,10 +372,10 @@
       "label": null,
       "side": null,
       "qty": 9.0,
-      "entry": 37.97,
+      "entry": 37.98,
       "stop": 37.63,
       "target": 38.65,
-      "max_loss": 3.06,
+      "max_loss": 3.15,
       "approve": 3,
       "votes_n": 5,
       "votes": [
@@ -412,9 +412,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 37.97,
+      "pl": -0.09,
       "pl_kind": "actual"
     },
     {
@@ -425,10 +425,10 @@
       "label": null,
       "side": null,
       "qty": 4.0,
-      "entry": 83.32,
+      "entry": 83.51,
       "stop": 82.49,
       "target": 84.98,
-      "max_loss": 3.32,
+      "max_loss": 4.08,
       "approve": 3,
       "votes_n": 5,
       "votes": [
@@ -465,9 +465,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 83.47,
+      "pl": -0.16,
       "pl_kind": "actual"
     },
     {
@@ -478,10 +478,10 @@
       "label": null,
       "side": null,
       "qty": 3.0,
-      "entry": 109.86,
+      "entry": 109.71,
       "stop": 108.82,
       "target": 111.94,
-      "max_loss": 3.12,
+      "max_loss": 2.67,
       "approve": 3,
       "votes_n": 5,
       "votes": [
@@ -518,9 +518,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 109.71,
+      "pl": 0.0,
       "pl_kind": "actual"
     },
     {
