@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-18T17:17:20Z",
+  "updated_at": "2026-12-18T18:11:45Z",
   "date": "2026-12-18",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": 17.67,
+      "day_pl": 9.14,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
     },
     "crypto": {
       "budget": 1000.0,
-      "day_pl": -1.71,
+      "day_pl": -2.24,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
     },
     "options": {
       "budget": 1000.0,
-      "day_pl": 83.0,
+      "day_pl": -28.0,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
     }
   },
   "totals": {
-    "actual_today": 98.96,
-    "potential_today": -34.42,
-    "actual_all": -167.17,
-    "potential_all": -419.93,
-    "taken_all": 80,
-    "passed_all": 172,
-    "taken_today": 15,
-    "passed_today": 16,
+    "actual_today": -21.1,
+    "potential_today": -39.5,
+    "actual_all": -287.23,
+    "potential_all": -425.01,
+    "taken_all": 81,
+    "passed_all": 173,
+    "taken_today": 16,
+    "passed_today": 17,
     "wins": 20,
     "losses": 40,
     "since": "2026-12-10",
@@ -57,7 +57,7 @@
       "win_rate": 32,
       "avg_r": -0.08,
       "profit_factor": 0.44,
-      "actual_pl": -66.16,
+      "actual_pl": -74.69,
       "vetoed_pl": -10.25,
       "vetoed_n": 47,
       "skipped_pl": 42.41,
@@ -77,7 +77,7 @@
       "win_rate": 50,
       "avg_r": 0.18,
       "profit_factor": 3.21,
-      "actual_pl": 2.99,
+      "actual_pl": 2.46,
       "vetoed_pl": 2.05,
       "vetoed_n": 1,
       "skipped_pl": 0,
@@ -89,15 +89,15 @@
       "desk": "options",
       "name": "Options",
       "budget": 1000.0,
-      "ideas": 84,
-      "taken": 21,
+      "ideas": 86,
+      "taken": 22,
       "closed": 8,
       "wins": 3,
       "losses": 5,
       "win_rate": 38,
       "avg_r": -0.59,
       "profit_factor": 0.33,
-      "actual_pl": -104.0,
+      "actual_pl": -215.0,
       "vetoed_pl": -423.0,
       "vetoed_n": 42,
       "skipped_pl": -36.0,
@@ -146,10 +146,10 @@
   "days": [
     {
       "date": "2026-12-18",
-      "actual": 98.96,
-      "potential": -34.42,
-      "taken": 15,
-      "passed": 16,
+      "actual": -21.1,
+      "potential": -39.5,
+      "taken": 16,
+      "passed": 17,
       "wins": 3,
       "losses": 1
     },
@@ -215,6 +215,112 @@
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-18",
+      "time_et": "13:10",
+      "desk": "options",
+      "symbol": "C261224C00111000",
+      "label": "C Dec 24 2026 111 Call",
+      "side": "call",
+      "qty": 200.0,
+      "entry": 1.4,
+      "stop": 0.82,
+      "target": 2.27,
+      "max_loss": 116.0,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.72,
+          "r": "Citi is punching through its opening range high with the underlying sitting above VWAP in a market that's up 0.93%, and a 2.0 reward-to-risk with a 2.27 target is real meat on the bone, so I'm buying this scary-looking b"
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "A plain opening-range breakout on Citigroup with no scheduled earnings or deal in the next two days, the DBS downgrade concerns another bank, and the stop at 0.82 sits well clear of the 1.20 bid, so I am content to let i"
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.6,
+          "r": "Reward-to-risk of 2.0 clears the 1.5 floor, price is only 0.37% past the opening-range high, and the range is about 1.0% of price; the 13:10 ET trigger and the 8% spread cost some confidence."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Citi's headlines are a DBS downgrade and some Asia banking hires, so there's no real Citigroup catalyst to carry a breakout only 0.37% over the opening range."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.7,
+          "r": "A call breakout on a day SPY is up 0.93% is the market's party, and you've arrived with a 1.30 premium, staffing-reshuffle news and six days of theta to pay for the privilege."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "open",
+      "exit": 1.3,
+      "pl": -20.0,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-18",
+      "time_et": "13:10",
+      "desk": "options",
+      "symbol": "XLF261223C00055000",
+      "label": "XLF Dec 23 2026 55 Call",
+      "side": "call",
+      "qty": 1000.0,
+      "entry": 0.2,
+      "stop": 0.1,
+      "target": 0.4,
+      "max_loss": 100.0,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.6,
+          "r": "It's a sleepy broad financial ETF, and the 0.40 target only pays about $100 on a $200 ticket, which is not worth my time."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.6,
+          "r": "With a 0.20 premium and a 0.10 stop, one bad print could carry the position through its stop, and I do not accept a stop that thin on a contract expiring in five days."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.55,
+          "r": "A 0.20 premium with a 0.10 stop means one cent of tick noise consumes 10% of the risk, the opening range is only about 0.7% of price, and the trigger is after the first hour."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.5,
+          "r": "No headlines at all, but the move looks real: a clean break above 54.77 with price holding above VWAP, so I'll let it run on the tape alone."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.5,
+          "r": "Still a call up 0.42% into a green tape, and the biggest risk is that a 0.20 lottery ticket expiring in five days decays to nothing."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
     {
       "date": "2026-12-18",
       "time_et": "12:16",
@@ -286,8 +392,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 191.19,
-      "pl": 0.39,
+      "exit": 188.49,
+      "pl": -2.31,
       "pl_kind": "actual"
     },
     {
@@ -339,8 +445,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 94.97,
-      "pl": -1.71,
+      "exit": 94.8858,
+      "pl": -2.24,
       "pl_kind": "actual"
     },
     {
@@ -392,8 +498,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 286.6,
-      "pl": 0.01,
+      "exit": 285.59,
+      "pl": -1.0,
       "pl_kind": "potential"
     },
     {
@@ -445,8 +551,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 25.585,
-      "pl": -0.06,
+      "exit": 25.605,
+      "pl": 0.2,
       "pl_kind": "potential"
     },
     {
@@ -497,9 +603,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 0.71,
+      "pl": -4.0,
       "pl_kind": "potential"
     },
     {
@@ -550,9 +656,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 0.35,
+      "pl": 0.0,
       "pl_kind": "potential"
     },
     {
@@ -626,8 +732,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 73.605,
-      "pl": 3.62,
+      "exit": 73.27,
+      "pl": 2.28,
       "pl_kind": "actual"
     },
     {
@@ -679,8 +785,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 12.48,
-      "pl": 0.84,
+      "exit": 12.58,
+      "pl": 3.64,
       "pl_kind": "potential"
     },
     {
@@ -732,8 +838,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 311.32,
-      "pl": -0.68,
+      "exit": 310.62,
+      "pl": -1.38,
       "pl_kind": "actual"
     },
     {
@@ -785,8 +891,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 174.4,
-      "pl": -0.36,
+      "exit": 173.97,
+      "pl": -1.22,
       "pl_kind": "potential"
     },
     {
@@ -891,8 +997,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 31.33,
-      "pl": 0.99,
+      "exit": 31.415,
+      "pl": 1.93,
       "pl_kind": "potential"
     },
     {
@@ -997,8 +1103,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 46.015,
-      "pl": 1.43,
+      "exit": 45.77,
+      "pl": -0.28,
       "pl_kind": "potential"
     },
     {
@@ -1156,8 +1262,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 105.61,
-      "pl": 3.8,
+      "exit": 105.12,
+      "pl": 2.33,
       "pl_kind": "actual"
     },
     {
@@ -1209,8 +1315,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 2.85,
-      "pl": 74.0,
+      "exit": 2.27,
+      "pl": 16.0,
       "pl_kind": "actual"
     },
     {
@@ -1315,8 +1421,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 185.31,
-      "pl": 1.36,
+      "exit": 183.73,
+      "pl": -0.22,
       "pl_kind": "actual"
     },
     {
@@ -1527,8 +1633,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 0.85,
-      "pl": 9.0,
+      "exit": 0.74,
+      "pl": -24.0,
       "pl_kind": "actual"
     },
     {
@@ -1580,8 +1686,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 227.96,
-      "pl": 0.23,
+      "exit": 227.22,
+      "pl": -0.51,
       "pl_kind": "actual"
     },
     {
@@ -1633,8 +1739,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 52.725,
-      "pl": 2.01,
+      "exit": 52.475,
+      "pl": 0.51,
       "pl_kind": "potential"
     },
     {
