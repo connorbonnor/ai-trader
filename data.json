@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T15:17:27Z",
+  "updated_at": "2026-12-21T15:17:38Z",
   "date": "2026-12-21",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -0.41,
+      "day_pl": -0.47,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -27,9 +27,9 @@
     }
   },
   "totals": {
-    "actual_today": -0.41,
+    "actual_today": -0.47,
     "potential_today": -0.4,
-    "actual_all": -290.91,
+    "actual_all": -290.97,
     "potential_all": -213.53,
     "taken_all": 86,
     "passed_all": 183,
@@ -57,7 +57,7 @@
       "win_rate": 32,
       "avg_r": -0.08,
       "profit_factor": 0.47,
-      "actual_pl": -75.05,
+      "actual_pl": -75.11,
       "vetoed_pl": -5.27,
       "vetoed_n": 49,
       "skipped_pl": 45.09,
@@ -146,7 +146,7 @@
   "days": [
     {
       "date": "2026-12-21",
-      "actual": -0.41,
+      "actual": -0.47,
       "potential": -0.4,
       "taken": 5,
       "passed": 10,
@@ -232,11 +232,11 @@
       "symbol": "SONY",
       "label": null,
       "side": null,
-      "qty": 3.0,
+      "qty": 13.0,
       "entry": 26.07,
       "stop": 25.93,
       "target": 26.41,
-      "max_loss": 0.42,
+      "max_loss": 1.82,
       "approve": 5,
       "votes_n": 5,
       "votes": [
@@ -275,7 +275,7 @@
       "source": "board",
       "result": "open",
       "exit": 26.065,
-      "pl": -0.01,
+      "pl": -0.07,
       "pl_kind": "actual"
     },
     {
@@ -285,11 +285,11 @@
       "symbol": "BP",
       "label": null,
       "side": null,
-      "qty": 6.0,
-      "entry": 42.69,
+      "qty": 8.0,
+      "entry": 42.6875,
       "stop": 42.36,
       "target": 43.38,
-      "max_loss": 1.98,
+      "max_loss": 2.62,
       "approve": 4,
       "votes_n": 5,
       "votes": [
@@ -327,8 +327,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 42.685,
-      "pl": -0.03,
+      "exit": 42.675,
+      "pl": -0.1,
       "pl_kind": "actual"
     },
     {
@@ -338,11 +338,11 @@
       "symbol": "CVE",
       "label": null,
       "side": null,
-      "qty": 5.0,
+      "qty": 13.0,
       "entry": 26.33,
       "stop": 26.12,
       "target": 26.75,
-      "max_loss": 1.05,
+      "max_loss": 2.73,
       "approve": 4,
       "votes_n": 5,
       "votes": [
@@ -380,8 +380,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 26.325,
-      "pl": -0.03,
+      "exit": 26.32,
+      "pl": -0.13,
       "pl_kind": "actual"
     },
     {
@@ -433,8 +433,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 10.08,
-      "pl": -0.34,
+      "exit": 10.085,
+      "pl": -0.17,
       "pl_kind": "actual"
     },
     {
