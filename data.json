@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:40:54Z",
+  "updated_at": "2026-12-22T20:41:10Z",
   "date": "2026-12-22",
   "paper": true,
   "market_open": true,
@@ -30,12 +30,12 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 2999.73,
-    "pl": -0.27,
+    "value": 3000.63,
+    "pl": 0.63,
     "peak": 3000.0,
-    "spy_pl": 0.25,
+    "spy_pl": 0.68,
     "tqqq_pl": -0.29,
-    "day_pl": -0.27,
+    "day_pl": 0.63,
     "sleeves": [
       {
         "id": "soxl",
@@ -56,8 +56,8 @@
         "id": "grail",
         "name": "The Holy Grail",
         "budget": 1000.0,
-        "value": 1000.1,
-        "pl": 0.1,
+        "value": 1000.65,
+        "pl": 0.65,
         "holds": [
           {
             "symbol": "TQQQ",
@@ -65,14 +65,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": 0.1
+        "day_pl": 0.65
       },
       {
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 999.81,
-        "pl": -0.19,
+        "value": 1000.16,
+        "pl": 0.16,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,15 +84,15 @@
           }
         ],
         "at_close": null,
-        "day_pl": -0.19
+        "day_pl": 0.16
       }
     ]
   },
   "totals": {
     "actual_today": 6.96,
-    "potential_today": -315.94,
+    "potential_today": -353.03,
     "actual_all": -456.19,
-    "potential_all": -523.0,
+    "potential_all": -560.09,
     "taken_all": 103,
     "passed_all": 238,
     "taken_today": 12,
@@ -101,8 +101,8 @@
     "losses": 58,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": -250.65,
-      "spy": 37.92,
+      "bot": -237.56,
+      "spy": 19.03,
       "since": "2026-12-10"
     }
   },
@@ -125,7 +125,7 @@
       "skipped_pl": 52.57,
       "skipped_n": 74,
       "since": "2026-12-10",
-      "spy_same_budget": 18.96
+      "spy_same_budget": 9.16
     },
     {
       "desk": "crypto",
@@ -145,7 +145,7 @@
       "skipped_pl": 0,
       "skipped_n": 0,
       "since": "2026-12-17",
-      "spy_same_budget": 49.02
+      "spy_same_budget": 43.93
     },
     {
       "desk": "options",
@@ -165,7 +165,7 @@
       "skipped_pl": 85.0,
       "skipped_n": 20,
       "since": "2026-12-14",
-      "spy_same_budget": 34.76
+      "spy_same_budget": 29.74
     }
   ],
   "members": [
@@ -209,11 +209,12 @@
     {
       "date": "2026-12-22",
       "actual": 6.96,
-      "potential": -315.94,
+      "potential": -353.03,
       "taken": 12,
       "passed": 37,
       "wins": 4,
-      "losses": 5
+      "losses": 5,
+      "account_day_pl": 13.36
     },
     {
       "date": "2026-12-21",
@@ -346,8 +347,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 17.095,
-      "pl": -0.13,
+      "exit": 17.105,
+      "pl": -0.11,
       "pl_kind": "potential"
     },
     {
@@ -399,8 +400,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 12.025,
-      "pl": -0.04,
+      "exit": 12.03,
+      "pl": -0.03,
       "pl_kind": "potential"
     },
     {
@@ -505,8 +506,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 25.845,
-      "pl": -0.05,
+      "exit": 25.89,
+      "pl": 0.0,
       "pl_kind": "potential"
     },
     {
@@ -876,8 +877,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 77.26,
-      "pl": 0.14,
+      "exit": 77.27,
+      "pl": 0.15,
       "pl_kind": "potential"
     },
     {
@@ -1057,8 +1058,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 0.65,
-      "pl": 20.0,
+      "exit": 0.62,
+      "pl": 8.0,
       "pl_kind": "potential"
     },
     {
@@ -1110,8 +1111,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 1.36,
-      "pl": -25.0,
+      "exit": 1.29,
+      "pl": -32.0,
       "pl_kind": "potential"
     },
     {
@@ -1216,8 +1217,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 146.54,
-      "pl": -0.3,
+      "exit": 146.52,
+      "pl": -0.34,
       "pl_kind": "potential"
     },
     {
@@ -1269,8 +1270,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 83.04,
-      "pl": 0.24,
+      "exit": 83.03,
+      "pl": 0.2,
       "pl_kind": "potential"
     },
     {
@@ -1322,8 +1323,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 175.315,
-      "pl": 0.03,
+      "exit": 175.27,
+      "pl": -0.02,
       "pl_kind": "potential"
     },
     {
@@ -1693,8 +1694,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 33.905,
-      "pl": -0.55,
+      "exit": 33.895,
+      "pl": -0.65,
       "pl_kind": "potential"
     },
     {
@@ -1746,8 +1747,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 0.65,
-      "pl": 54.0,
+      "exit": 0.62,
+      "pl": 36.0,
       "pl_kind": "potential"
     },
     {
@@ -1852,8 +1853,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 36.775,
-      "pl": 1.3,
+      "exit": 36.78,
+      "pl": 1.35,
       "pl_kind": "potential"
     },
     {
@@ -17869,12 +17870,12 @@
       "symbol": "TQQQ",
       "qty": 19.290615,
       "entry": 51.74,
-      "exit": 51.744,
+      "exit": 51.7772,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 0.08,
+      "pl": 0.72,
       "pl_kind": "actual"
     },
     {
@@ -17885,12 +17886,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 37.6392,
+      "exit": 37.695,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 0.22,
+      "pl": 0.97,
       "pl_kind": "actual"
     },
     {
@@ -17901,12 +17902,12 @@
       "symbol": "SPXS",
       "qty": 36.644024,
       "entry": 27.24,
-      "exit": 27.235,
+      "exit": 27.21,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -0.18,
+      "pl": -1.1,
       "pl_kind": "actual"
     }
   ]
