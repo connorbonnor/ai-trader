@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T19:17:02Z",
+  "updated_at": "2026-12-22T19:17:12Z",
   "date": "2026-12-22",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -1.04,
+      "day_pl": -1.23,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -28,9 +28,9 @@
   },
   "rotation": null,
   "totals": {
-    "actual_today": 0.96,
+    "actual_today": 0.77,
     "potential_today": -279.99,
-    "actual_all": -462.19,
+    "actual_all": -462.38,
     "potential_all": -487.05,
     "taken_all": 103,
     "passed_all": 238,
@@ -58,7 +58,7 @@
       "win_rate": 32,
       "avg_r": -0.13,
       "profit_factor": 0.45,
-      "actual_pl": -80.33,
+      "actual_pl": -80.52,
       "vetoed_pl": -41.28,
       "vetoed_n": 67,
       "skipped_pl": 52.57,
@@ -147,7 +147,7 @@
   "days": [
     {
       "date": "2026-12-22",
-      "actual": 0.96,
+      "actual": 0.77,
       "potential": -279.99,
       "taken": 12,
       "passed": 37,
@@ -603,8 +603,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 58.895,
-      "pl": -0.03,
+      "exit": 58.885,
+      "pl": -0.04,
       "pl_kind": "actual"
     },
     {
@@ -1102,8 +1102,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 57.82,
-      "pl": 0.84,
+      "exit": 57.79,
+      "pl": 0.66,
       "pl_kind": "actual"
     },
     {
@@ -1420,8 +1420,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 208.195,
-      "pl": -0.51,
+      "exit": 208.18,
+      "pl": -0.52,
       "pl_kind": "actual"
     },
     {
@@ -1473,8 +1473,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 65.68,
-      "pl": 5.35,
+      "exit": 65.69,
+      "pl": 5.4,
       "pl_kind": "actual"
     },
     {
@@ -2078,8 +2078,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 158.68,
-      "pl": -0.78,
+      "exit": 158.67,
+      "pl": -0.8,
       "pl_kind": "actual"
     },
     {
@@ -2237,8 +2237,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 173.77,
-      "pl": -2.24,
+      "exit": 173.76,
+      "pl": -2.26,
       "pl_kind": "actual"
     },
     {
