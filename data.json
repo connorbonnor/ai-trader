@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T19:17:12Z",
+  "updated_at": "2026-12-22T20:40:54Z",
   "date": "2026-12-22",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -1.23,
+      "day_pl": 0.96,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -20,24 +20,85 @@
     },
     "options": {
       "budget": 1000.0,
-      "day_pl": 2.0,
+      "day_pl": 6.0,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
     }
   },
-  "rotation": null,
+  "rotation": {
+    "since": "2026-12-22",
+    "paused": null,
+    "budget": 3000.0,
+    "value": 2999.73,
+    "pl": -0.27,
+    "peak": 3000.0,
+    "spy_pl": 0.25,
+    "tqqq_pl": -0.29,
+    "day_pl": -0.27,
+    "sleeves": [
+      {
+        "id": "soxl",
+        "name": "SOXL Growth v2.4.5 RL",
+        "budget": 1000.0,
+        "value": 999.82,
+        "pl": -0.18,
+        "holds": [
+          {
+            "symbol": "SPXS",
+            "pct": 100
+          }
+        ],
+        "at_close": null,
+        "day_pl": -0.18
+      },
+      {
+        "id": "grail",
+        "name": "The Holy Grail",
+        "budget": 1000.0,
+        "value": 1000.1,
+        "pl": 0.1,
+        "holds": [
+          {
+            "symbol": "TQQQ",
+            "pct": 100
+          }
+        ],
+        "at_close": null,
+        "day_pl": 0.1
+      },
+      {
+        "id": "kmlm",
+        "name": "Simons KMLM switcher V2",
+        "budget": 1000.0,
+        "value": 999.81,
+        "pl": -0.19,
+        "holds": [
+          {
+            "symbol": "SOXL",
+            "pct": 50
+          },
+          {
+            "symbol": "TECL",
+            "pct": 50
+          }
+        ],
+        "at_close": null,
+        "day_pl": -0.19
+      }
+    ]
+  },
   "totals": {
-    "actual_today": 0.77,
-    "potential_today": -279.99,
-    "actual_all": -462.38,
-    "potential_all": -487.05,
+    "actual_today": 6.96,
+    "potential_today": -315.94,
+    "actual_all": -456.19,
+    "potential_all": -523.0,
     "taken_all": 103,
     "passed_all": 238,
     "taken_today": 12,
     "passed_today": 37,
-    "wins": 26,
-    "losses": 55,
+    "wins": 30,
+    "losses": 58,
     "since": "2026-12-10",
     "bot_vs_spy": {
       "bot": -250.65,
@@ -52,15 +113,15 @@
       "budget": 2000.0,
       "ideas": 225,
       "taken": 73,
-      "closed": 66,
-      "wins": 21,
-      "losses": 45,
-      "win_rate": 32,
-      "avg_r": -0.13,
-      "profit_factor": 0.45,
-      "actual_pl": -80.52,
-      "vetoed_pl": -41.28,
-      "vetoed_n": 67,
+      "closed": 73,
+      "wins": 24,
+      "losses": 48,
+      "win_rate": 33,
+      "avg_r": -0.1,
+      "profit_factor": 0.49,
+      "actual_pl": -78.33,
+      "vetoed_pl": -41.26,
+      "vetoed_n": 69,
       "skipped_pl": 52.57,
       "skipped_n": 74,
       "since": "2026-12-10",
@@ -92,15 +153,15 @@
       "budget": 1000.0,
       "ideas": 112,
       "taken": 27,
-      "closed": 12,
-      "wins": 4,
+      "closed": 13,
+      "wins": 5,
       "losses": 8,
-      "win_rate": 33,
-      "avg_r": -0.53,
-      "profit_factor": 0.22,
-      "actual_pl": -379.0,
-      "vetoed_pl": -608.0,
-      "vetoed_n": 54,
+      "win_rate": 38,
+      "avg_r": -0.47,
+      "profit_factor": 0.24,
+      "actual_pl": -375.0,
+      "vetoed_pl": -683.0,
+      "vetoed_n": 56,
       "skipped_pl": 85.0,
       "skipped_n": 20,
       "since": "2026-12-14",
@@ -112,47 +173,47 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 141,
-      "calls": 291
+      "right": 147,
+      "calls": 302
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
-      "right": 149,
-      "calls": 291
+      "right": 157,
+      "calls": 302
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 130,
-      "calls": 291
+      "right": 136,
+      "calls": 302
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 168,
-      "calls": 291
+      "right": 174,
+      "calls": 302
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 164,
-      "calls": 291
+      "right": 171,
+      "calls": 302
     }
   ],
   "days": [
     {
       "date": "2026-12-22",
-      "actual": 0.77,
-      "potential": -279.99,
+      "actual": 6.96,
+      "potential": -315.94,
       "taken": 12,
       "passed": 37,
-      "wins": 0,
-      "losses": 2
+      "wins": 4,
+      "losses": 5
     },
     {
       "date": "2026-12-21",
@@ -285,8 +346,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 17.185,
-      "pl": 0.05,
+      "exit": 17.095,
+      "pl": -0.13,
       "pl_kind": "potential"
     },
     {
@@ -338,8 +399,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 12.035,
-      "pl": -0.01,
+      "exit": 12.025,
+      "pl": -0.04,
       "pl_kind": "potential"
     },
     {
@@ -390,9 +451,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "stop",
+      "exit": 0.89,
+      "pl": -33.0,
       "pl_kind": "potential"
     },
     {
@@ -444,8 +505,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 25.88,
-      "pl": -0.01,
+      "exit": 25.845,
+      "pl": -0.05,
       "pl_kind": "potential"
     },
     {
@@ -602,9 +663,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 58.885,
-      "pl": -0.04,
+      "result": "close",
+      "exit": 58.92,
+      "pl": 0.0,
       "pl_kind": "actual"
     },
     {
@@ -708,9 +769,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 34.79,
-      "pl": 0.94,
+      "result": "target",
+      "exit": 35.2,
+      "pl": 1.76,
       "pl_kind": "potential"
     },
     {
@@ -815,8 +876,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 77.18,
-      "pl": 0.06,
+      "exit": 77.26,
+      "pl": 0.14,
       "pl_kind": "potential"
     },
     {
@@ -867,9 +928,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 1.34,
-      "pl": -30.0,
+      "result": "stop",
+      "exit": 1.28,
+      "pl": -42.0,
       "pl_kind": "potential"
     },
     {
@@ -996,8 +1057,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 0.66,
-      "pl": 24.0,
+      "exit": 0.65,
+      "pl": 20.0,
       "pl_kind": "potential"
     },
     {
@@ -1049,8 +1110,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 1.15,
-      "pl": -46.0,
+      "exit": 1.36,
+      "pl": -25.0,
       "pl_kind": "potential"
     },
     {
@@ -1101,9 +1162,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 57.79,
-      "pl": 0.66,
+      "result": "close",
+      "exit": 57.83,
+      "pl": 0.9,
       "pl_kind": "actual"
     },
     {
@@ -1155,8 +1216,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 146.81,
-      "pl": 0.24,
+      "exit": 146.54,
+      "pl": -0.3,
       "pl_kind": "potential"
     },
     {
@@ -1208,8 +1269,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 82.82,
-      "pl": -0.64,
+      "exit": 83.04,
+      "pl": 0.24,
       "pl_kind": "potential"
     },
     {
@@ -1261,8 +1322,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 174.99,
-      "pl": -0.3,
+      "exit": 175.315,
+      "pl": 0.03,
       "pl_kind": "potential"
     },
     {
@@ -1313,9 +1374,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 119.18,
-      "pl": 0.02,
+      "result": "stop",
+      "exit": 118.3,
+      "pl": -1.74,
       "pl_kind": "potential"
     },
     {
@@ -1419,9 +1480,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 208.18,
-      "pl": -0.52,
+      "result": "close",
+      "exit": 208.39,
+      "pl": -0.31,
       "pl_kind": "actual"
     },
     {
@@ -1472,9 +1533,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 65.69,
-      "pl": 5.4,
+      "result": "close",
+      "exit": 65.646,
+      "pl": 5.18,
       "pl_kind": "actual"
     },
     {
@@ -1525,9 +1586,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 0.58,
-      "pl": 2.0,
+      "result": "close",
+      "exit": 0.62,
+      "pl": 6.0,
       "pl_kind": "actual"
     },
     {
@@ -1632,8 +1693,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 34.06,
-      "pl": 1.0,
+      "exit": 33.905,
+      "pl": -0.55,
       "pl_kind": "potential"
     },
     {
@@ -1685,8 +1746,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 0.66,
-      "pl": 60.0,
+      "exit": 0.65,
+      "pl": 54.0,
       "pl_kind": "potential"
     },
     {
@@ -1791,8 +1852,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 36.77,
-      "pl": 1.26,
+      "exit": 36.775,
+      "pl": 1.3,
       "pl_kind": "potential"
     },
     {
@@ -2077,9 +2138,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 158.67,
-      "pl": -0.8,
+      "result": "close",
+      "exit": 158.96,
+      "pl": -0.22,
       "pl_kind": "actual"
     },
     {
@@ -2130,9 +2191,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 52.43,
-      "pl": 0.84,
+      "result": "close",
+      "exit": 52.41,
+      "pl": 0.72,
       "pl_kind": "actual"
     },
     {
@@ -2236,9 +2297,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 173.76,
-      "pl": -2.26,
+      "result": "close",
+      "exit": 174.49,
+      "pl": -0.8,
       "pl_kind": "actual"
     },
     {
@@ -17783,5 +17844,70 @@
       "pl_kind": "actual"
     }
   ],
-  "overnight_trades": []
+  "overnight_trades": [
+    {
+      "date": "2026-12-22",
+      "time_et": "15:40",
+      "desk": "overnight",
+      "strategy": "Simons KMLM switcher V2",
+      "symbol": "TECL",
+      "qty": 5.360403,
+      "entry": 93.17,
+      "exit": 93.09,
+      "closed": null,
+      "decision": "taken",
+      "source": "rules",
+      "result": "open",
+      "pl": -0.43,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "15:40",
+      "desk": "overnight",
+      "strategy": "The Holy Grail",
+      "symbol": "TQQQ",
+      "qty": 19.290615,
+      "entry": 51.74,
+      "exit": 51.744,
+      "closed": null,
+      "decision": "taken",
+      "source": "rules",
+      "result": "open",
+      "pl": 0.08,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "15:40",
+      "desk": "overnight",
+      "strategy": "Simons KMLM switcher V2",
+      "symbol": "SOXL",
+      "qty": 13.269512,
+      "entry": 37.622261,
+      "exit": 37.6392,
+      "closed": null,
+      "decision": "taken",
+      "source": "rules",
+      "result": "open",
+      "pl": 0.22,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "15:40",
+      "desk": "overnight",
+      "strategy": "SOXL Growth v2.4.5 RL",
+      "symbol": "SPXS",
+      "qty": 36.644024,
+      "entry": 27.24,
+      "exit": 27.235,
+      "closed": null,
+      "decision": "taken",
+      "source": "rules",
+      "result": "open",
+      "pl": -0.18,
+      "pl_kind": "actual"
+    }
+  ]
 }
