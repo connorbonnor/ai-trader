@@ -41,7 +41,7 @@ h1{margin:0;font:400 clamp(18px,2.6vw,28px)/1.35 "Press Start 2P",monospace}
 .ov .wb{left:calc(var(--u)*344.5);top:calc(var(--u)*72);display:grid;gap:.3em;color:#3a3f55;font-size:max(3px,calc(var(--u) * 3.8))}
 .ov .bub{transform:translate(-50%,-100%);background:#fff;color:#1b1420;border:2px solid #1b1420;padding:.35em .5em}
 .ov .halt{transform:translateX(-50%);background:#ffcf5a;color:#1b1420;border:2px solid #1b1420;padding:.3em .5em}
-.g{color:#3ddc84}.r{color:#ff6b6b}.w{color:#eef1f8}
+:is(.ov,.sbar) .g{color:#3ddc84}:is(.ov,.sbar) .r{color:#ff6b6b}:is(.ov,.sbar) .w{color:#eef1f8}
 .sbar{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;background:#0c1020;border-top:2px solid #28315a;padding:10px 12px;font:400 11px/1.4 "Press Start 2P",monospace;color:#9aa4c0}
 .sbar span b{font-weight:400}
 .stage .cap{position:absolute;right:8px;bottom:8px;font-size:12px;color:#cfd6ea;background:rgba(5,7,15,.72);padding:4px 8px;border-radius:3px}
@@ -116,6 +116,10 @@ footer p{margin:6px 0;max-width:80ch}
 @media(max-width:980px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
 @media(max-width:720px){
   .desks{grid-template-columns:minmax(0,1fr)}
+  #rotation tr.row{grid-template-columns:minmax(0,1fr)}
+  #rotation tr.row td,#rotation tr.row td.r{text-align:left;white-space:normal}
+  #rotation td:empty{display:none}
+  .seg button{padding:0 9px}.seg span{padding:0 8px}
   table.trades thead{display:none}
   table.trades,table.trades tbody,table.trades tr,table.trades td,table.trades tfoot{display:block;width:100%}
   table.trades tr.row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px;border-bottom:1px solid #1f2747}
@@ -134,7 +138,7 @@ footer p{margin:6px 0;max-width:80ch}
 <header>
   <div>
     <h1>The Paper Desk</h1>
-    <p class="lede">One desk trades stocks, one trades crypto, one trades options both ways (calls when a stock breaks out, puts when it breaks down), and a board of five votes on every trade before it happens. All with fake money on a paper account.</p>
+    <p class="lede">One desk trades stocks, one trades crypto, one trades options both ways (calls when a stock breaks out, puts when it breaks down), and a board of five votes on each of those trades before it happens. A fourth desk follows fixed rules and holds funds overnight. All with fake money on a paper account.</p>
   </div>
   <div class="chips" aria-live="polite">
     <span class="chip">Paper money only</span>
@@ -143,15 +147,15 @@ footer p{margin:6px 0;max-width:80ch}
   </div>
 </header>
 <div id="banner"></div>
-<div class="stage"><canvas id="scene" width="384" height="216" role="img" aria-label="Pixel office: the board on the couch, the stocks desk and the crypto desk"></canvas>
+<div class="stage"><canvas id="scene" width="384" height="216" role="img" aria-label="Pixel office: the board on the couch, the stocks desk, the crypto desk and the overnight desk"></canvas>
 <div class="ov" aria-hidden="true"><div class="hud"><b>PAPER DESK</b><span id="o-today"></span><span id="o-count"></span></div>
-<div class="tag" id="o-stocks"></div><div class="tag" id="o-crypto"></div><div class="vote" id="o-vote"></div><div class="wb" id="o-wb"></div>
-<div class="bub" id="o-bub"></div><div class="halt" id="o-hs"></div><div class="halt" id="o-hc"></div></div>
+<div class="tag" id="o-stocks"></div><div class="tag" id="o-crypto"></div><div class="tag" id="o-night"></div><div class="vote" id="o-vote"></div><div class="wb" id="o-wb"></div>
+<div class="bub" id="o-bub"></div><div class="halt" id="o-hs"></div><div class="halt" id="o-hc"></div><div class="halt" id="o-hn"></div></div>
 <div class="sbar" id="sbar"></div></div>
 
 <section aria-labelledby="h-score">
   <h2 id="h-score">Scoreboard</h2>
-  <p class="hint"><b>Actual P&amp;L</b> is real paper-account money from trades the board approved. <b>Potential P&amp;L</b> is what the trades the board turned down would have made, played forward with real prices.</p>
+  <p class="hint"><b>Actual P&amp;L</b> is real paper-account money from trades the board approved. The overnight desk is counted in its own section. <b>Potential P&amp;L</b> is what the trades the board turned down would have made, played forward with real prices.</p>
   <div class="tiles" id="tiles"></div>
 </section>
 
@@ -163,16 +167,23 @@ footer p{margin:6px 0;max-width:80ch}
 
 <section aria-labelledby="h-desks">
   <h2 id="h-desks">Today's desks</h2>
-  <p class="hint" id="desk-hint">Each desk risks at most $100 per trade, and stops for the day if it is down 15% or up 20% of its budget.</p>
+  <p class="hint" id="desk-hint">Each of these desks risks at most $100 per trade, and stops for the day if it is down 15% or up 20% of its budget.</p>
   <div class="desks" id="desks"></div>
+</section>
+
+<section aria-labelledby="h-rot" id="rot-sec" hidden>
+  <h2 id="h-rot">The overnight desk</h2>
+  <p class="hint">Three public strategies copied from Composer, with $1,000 of paper money in each. Fixed rules pick the funds once a day at about 3:40 PM ET. There is no board vote, and the desk holds overnight.</p>
+  <p class="hint" id="rot-pause" hidden></p>
+  <div class="tablewrap"><table class="trades sc" id="rotation"></table></div>
 </section>
 
 <section aria-labelledby="h-trades">
   <h2 id="h-trades">Every trade idea</h2>
-  <p class="hint">Every idea the board voted on, taken or not. Open a row to see each member's vote and reason.</p>
+  <p class="hint">Every idea the board voted on, taken or not, plus every fund the overnight desk has held. Use the Desk buttons to see one desk at a time. Open a row for the details.</p>
   <div class="filters">
     <div class="seg" role="group" aria-label="Show"><span>Show</span><button data-f="show" data-v="all">All</button><button data-f="show" data-v="taken">Taken</button><button data-f="show" data-v="passed">Vetoed</button></div>
-    <div class="seg" role="group" aria-label="Desk"><span>Desk</span><button data-f="desk" data-v="all">All</button><button data-f="desk" data-v="stocks">Stocks</button><button data-f="desk" data-v="crypto">Crypto</button><button data-f="desk" data-v="options">Options</button></div>
+    <div class="seg" role="group" aria-label="Desk"><span>Desk</span><button data-f="desk" data-v="all">All</button><button data-f="desk" data-v="stocks">Stocks</button><button data-f="desk" data-v="crypto">Crypto</button><button data-f="desk" data-v="options">Options</button><button data-f="desk" data-v="overnight">Overnight</button></div>
     <div class="seg" role="group" aria-label="When"><span>When</span><button data-f="range" data-v="today">Today</button><button data-f="range" data-v="7">7 days</button><button data-f="range" data-v="all">All</button></div>
   </div>
   <div class="tablewrap"><table class="trades" id="trades"></table></div>
@@ -217,7 +228,7 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&": "&am
 const qtyf = q => q == null ? "" : (Math.abs(q - Math.round(q)) < 1e-9 ? String(Math.round(q)) : (+q).toPrecision(4).replace(/\.?0+$/, ""));
 const t12 = hhmm => { if (!hhmm) return ""; const [h, m] = hhmm.split(":").map(Number); return ((h + 11) % 12 + 1) + ":" + String(m).padStart(2, "0") + (h < 12 ? " AM" : " PM"); };
 const dayName = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", {weekday: "short", month: "short", day: "numeric", timeZone: "UTC"});
-const RESULT = {target: "Hit target", stop: "Stopped out", close: "Closed at end of day", open: "Still open", pending: "Waiting to fill", canceled: "Never filled"};
+const RESULT = {rotated: "Sold, rules moved on", target: "Hit target", stop: "Stopped out", close: "Closed at end of day", open: "Still open", pending: "Waiting to fill", canceled: "Never filled"};
 const DECISION = {taken: ["Taken", "b-taken"], vetoed: ["Vetoed", "b-vetoed"], skipped: ["Approved, not placed", "b-skipped"]};
 
 async function load() {
@@ -271,6 +282,7 @@ function render() {
   }).join("");
 
   renderScorecard();
+  renderRotation();
   renderTrades();
   renderBoard();
   renderDays();
@@ -278,48 +290,53 @@ function render() {
 }
 
 function filtered() {
-  const all = D.trades || [];
+  const all = [...(D.trades || []), ...(D.overnight_trades || [])].sort((a, b) => a.date === b.date ? (b.time_et || "").localeCompare(a.time_et || "") : a.date < b.date ? 1 : -1);
   const dates = [...new Set(all.map(t => t.date))].sort().reverse();
   let cut = null;
   if (state.range === "today") cut = D.date;
   else if (state.range === "7") { const c = new Date(D.date + "T12:00:00Z"); c.setUTCDate(c.getUTCDate() - 6); cut = c.toISOString().slice(0, 10); }
   return all.filter(t => (state.show === "all" || (state.show === "taken" ? t.decision === "taken" : t.decision !== "taken"))
-    && (state.desk === "all" || t.desk === state.desk) && (!cut || (state.range === "today" ? t.date === cut : t.date >= cut)));
+    && (state.desk === "all" || t.desk === state.desk) && (!cut || (t.desk === "overnight" && (t.result === "open" || t.closed >= cut)) || (state.range === "today" ? t.date === cut : t.date >= cut)));
 }
 function voteDots(t) {
+  if (t.source === "rules") return `<span class="sub">Fixed rules, no vote</span>`;
   if (t.source === "no board") return `<span class="badge b-test">No vote (early test)</span>`;
   const by = {}; (t.votes || []).forEach(v => by[v.m] = v.v);
   const dots = ORDER.map(m => by[m] ? `<i class="${by[m] === "approve" ? "y" : "n"}" title="${esc(MEMBERS[m].name)}: ${by[m] === "approve" ? "yes" : "no"}">${MEMBERS[m].short}</i>` : "").join("");
   const yes = t.approve != null ? t.approve : (t.votes || []).filter(v => v.v === "approve").length, n = t.votes_n || (t.votes || []).length;
   return `<span class="votes" aria-hidden="true">${dots}</span><span>${yes}–${n - yes}</span>`;
 }
+const night = (label, ts) => { const v = ts.reduce((s, x) => s + (x.pl || 0), 0); return `${label} <b class="${cls(v)}">${money(v)}</b>`; };
 function renderTrades() {
   document.querySelectorAll(".filters button").forEach(b => b.setAttribute("aria-pressed", String(state[b.dataset.f] === b.dataset.v)));
   const rows = filtered();
   const el = document.getElementById("trades");
-  if (!rows.length) { el.innerHTML = `<tbody><tr><td class="empty">${(D.trades || []).length ? "No trade ideas match these filters." : "No trade ideas yet. The first ones arrive at the next hourly run during market hours."}</td></tr></tbody>`; return; }
+  if (!rows.length) { el.innerHTML = `<tbody><tr><td class="empty">${state.desk === "overnight" && !(D.overnight_trades || []).length ? "The overnight desk hasn't traded yet. Its first funds appear after its first run, at about 3:40 PM ET on a market day." : (D.trades || []).length ? "No trade ideas match these filters." : "No trade ideas yet. The first ones arrive at the next hourly run during market hours."}</td></tr></tbody>`; return; }
   let html = `<thead><tr><th>Time</th><th>Trade</th><th>Board vote</th><th>Decision</th><th>Result</th><th class="r">P&amp;L</th><th><span class="sr" style="position:absolute;left:-9999px">Details</span></th></tr></thead><tbody>`;
   let day = null;
   rows.forEach((t, i) => {
     if (t.date !== day) {
       day = t.date;
       const ds = rows.filter(x => x.date === day);
-      const a = ds.filter(x => x.pl_kind === "actual").reduce((s, x) => s + (x.pl || 0), 0), p = ds.filter(x => x.pl_kind === "potential").reduce((s, x) => s + (x.pl || 0), 0);
-      html += `<tr class="day"><td colspan="7">${dayName(day)}${day === D.date ? " (today)" : ""} · Actual <b class="${cls(a)}">${money(a)}</b> · Potential <b class="${cls(p)}">${money(p)}</b></td></tr>`;
+      const a = ds.filter(x => x.pl_kind === "actual" && x.desk !== "overnight").reduce((s, x) => s + (x.pl || 0), 0), n = ds.filter(x => x.desk === "overnight"), nb = n.length < ds.length, p = ds.filter(x => x.pl_kind === "potential").reduce((s, x) => s + (x.pl || 0), 0);
+      html += `<tr class="day"><td colspan="7">${dayName(day)}${day === D.date ? " (today)" : ""}${nb ? ` · Actual <b class="${cls(a)}">${money(a)}</b> · Potential <b class="${cls(p)}">${money(p)}</b>` : ""}${n.length ? night(" · Overnight", n) : ""}</td></tr>`;
     }
     const id = t.date + "|" + t.time_et + "|" + t.symbol + "|" + i;
     const open = state.open.has(id);
     const [dl, dc] = DECISION[t.decision] || ["", ""];
-    const deskc = t.desk === "crypto" ? "Crypto" : t.desk === "options" ? (t.side === "put" ? "Options · put" : t.side === "call" ? "Options · call" : "Options") : "Stocks";
+    const deskc = t.desk === "overnight" ? "Overnight" : t.desk === "crypto" ? "Crypto" : t.desk === "options" ? (t.side === "put" ? "Options · put" : t.side === "call" ? "Options · call" : "Options") : "Stocks";
     html += `<tr class="row">
       <td class="time">${esc(t12(t.time_et))}<span class="sub" style="display:block">${deskc}</span></td>
-      <td data-l="Trade"><span class="sym">${esc(t.label || t.symbol)}</span> <span class="sub">${t.desk === "options" ? qtyf(t.qty / 100) + " contract" + (t.qty === 100 ? "" : "s") : qtyf(t.qty)} @ ${price(t.entry)}</span></td>
+      <td data-l="Trade"><span class="sym">${esc(t.label || t.symbol)}</span> <span class="sub">${t.desk === "options" ? qtyf(t.qty / 100) + " contract" + (t.qty === 100 ? "" : "s") : qtyf(t.qty)} @ ${price(t.entry)}</span>${t.strategy ? `<span class="sub" style="display:block">${esc(t.strategy)}</span>` : ""}</td>
       <td data-l="Board">${voteDots(t)}</td>
       <td data-l="Decision"><span class="badge ${dc}">${dl}</span></td>
       <td data-l="Result">${esc(RESULT[t.result] || t.result || "Waiting")}${t.exit != null && t.result !== "pending" ? ` <span class="sub">${t.result === "open" ? "now" : "at"} ${price(t.exit)}</span>` : ""}</td>
       <td class="r plc"><b class="${cls(t.pl)}">${money(t.pl)}</b><span class="kind">${t.pl_kind === "potential" ? "Potential" : "Actual"}</span></td>
-      <td class="r"><button class="more" data-id="${esc(id)}" aria-expanded="${open}">${open ? "Hide" : "Votes"}</button></td></tr>`;
-    if (open) {
+      <td class="r"><button class="more" data-id="${esc(id)}" aria-expanded="${open}">${open ? "Hide" : t.source === "rules" ? "Details" : "Votes"}</button></td></tr>`;
+    if (open && t.source === "rules") {
+      html += `<tr class="detail"><td colspan="7"><div class="dgrid"><div>Strategy<b>${esc(t.strategy)}</b></div><div>Bought<b>${dayName(t.date)} at ${price(t.entry)}</b></div>
+        <div>${t.closed ? "Sold" : "Price now"}<b>${t.closed ? dayName(t.closed) + " at " : ""}${price(t.exit)}</b></div><div>Actual P&amp;L<b class="${cls(t.pl)}">${money(t.pl)}</b></div></div></td></tr>`;
+    } else if (open) {
       const vl = (t.votes || []).length ? (t.votes || []).slice().sort((a, b) => ORDER.indexOf(a.m) - ORDER.indexOf(b.m)).map(v => `<li><b>${esc((MEMBERS[v.m] || {name: v.m}).name)}: ${v.v === "approve" ? "Yes" : "No"}.</b> ${esc(v.r)}</li>`).join("") : `<li>${t.source === "no board" ? "Placed during an early test, before the board existed." : "Vote details weren't recorded for this one."}</li>`;
       html += `<tr class="detail"><td colspan="7"><div class="dgrid">
         <div>Entry<b>${price(t.entry)}</b></div><div>Stop<b>${price(t.stop)}</b></div><div>Target<b>${price(t.target)}</b></div>
@@ -327,9 +344,10 @@ function renderTrades() {
         <div>${t.pl_kind === "potential" ? "Potential P&amp;L" : "Actual P&amp;L"}<b class="${cls(t.pl)}">${money(t.pl)}</b></div></div><ul class="vlist">${vl}</ul></td></tr>`;
     }
   });
-  const a = rows.filter(x => x.pl_kind === "actual"), p = rows.filter(x => x.pl_kind === "potential");
+  const on = rows.filter(x => x.desk === "overnight"), board = rows.length - on.length;
+  const a = rows.filter(x => x.pl_kind === "actual" && x.desk !== "overnight"), p = rows.filter(x => x.pl_kind === "potential");
   const sa = a.reduce((s, x) => s + (x.pl || 0), 0), sp = p.reduce((s, x) => s + (x.pl || 0), 0);
-  html += `</tbody><tfoot><tr><td colspan="7">Shown: Actual <b class="${cls(sa)}">${money(sa)}</b> from ${rows.filter(x => x.decision === "taken").length} taken · Potential <b class="${cls(sp)}">${money(sp)}</b> from ${rows.filter(x => x.decision !== "taken").length} vetoed or not placed</td></tr></tfoot>`;
+  html += `</tbody><tfoot><tr><td colspan="7">Shown: ${board ? `Actual <b class="${cls(sa)}">${money(sa)}</b> from ${rows.filter(x => x.decision === "taken" && x.desk !== "overnight").length} taken · Potential <b class="${cls(sp)}">${money(sp)}</b> from ${rows.filter(x => x.decision !== "taken").length} vetoed or not placed` : ""}${on.length ? night(board ? " · Overnight" : "Overnight", on) + ` from ${on.length} fund${on.length === 1 ? "" : "s"} held` : ""}</td></tr></tfoot>`;
   el.innerHTML = html;
 }
 function renderScorecard() {
@@ -346,6 +364,24 @@ function renderScorecard() {
       <td class="r" data-l="Actual P&amp;L"><b class="${cls(d.actual_pl)}">${money(d.actual_pl)}</b></td>
       <td class="r" data-l="SPY, same budget"><span class="${cls(d.spy_same_budget)}">${money(d.spy_same_budget)}</span></td>
       <td class="r" data-l="Board effect"><span class="${cls(d.vetoed_pl)}">${money(d.vetoed_pl)}</span> <span class="sub">${d.vetoed_n} vetoed</span></td></tr>`).join("") + `</tbody>`;
+}
+function renderRotation() {
+  const T = D.rotation;
+  document.getElementById("rot-sec").hidden = !T;
+  if (!T) return;
+  const pause = document.getElementById("rot-pause");
+  pause.hidden = !T.paused;
+  pause.innerHTML = T.paused ? `<b class="neg">Paused, holding cash.</b> The desk fell too far below its best value (${esc(T.paused)}).` : "";
+  const usd = v => "$" + fmt.format(v);
+  const holds = h => h.length ? h.map(x => `${esc(x.symbol)} ${x.pct}%`).join(", ") : "Cash";
+  const bench = (name, v) => `<tr class="row"><td><span class="sub">${name}, same budget</span></td><td data-l="Holding"></td><td class="r" data-l="Value">${v == null ? "—" : usd(T.budget + v)}</td><td class="r" data-l="Today"></td><td class="r" data-l="P&amp;L"><span class="${cls(v)}">${v == null ? "—" : money(v)}</span></td></tr>`;
+  document.getElementById("rotation").innerHTML = `<thead><tr><th>Strategy</th><th>Holding</th><th class="r">Value</th><th class="r">Today</th><th class="r">P&amp;L since ${dayName(T.since)}</th></tr></thead><tbody>` +
+    [...T.sleeves, {name: "All three", holds: null, value: T.value, day_pl: T.day_pl, pl: T.pl}].map(s => `<tr class="row"><td><b>${esc(s.name)}</b></td>
+      <td data-l="Holding">${s.holds ? holds(s.holds) : ""}</td>
+      <td class="r" data-l="Value">${usd(s.value)}</td>
+      <td class="r" data-l="Today"><span class="${cls(s.day_pl)}">${money(s.day_pl)}</span></td>
+      <td class="r" data-l="P&amp;L"><b class="${cls(s.pl)}">${money(s.pl)}</b></td></tr>`).join("") +
+    bench("SPY", T.spy_pl) + bench("TQQQ", T.tqqq_pl) + `</tbody>`;
 }
 function renderBoard() {
   const by = {}; (D.members || []).forEach(m => by[m.id] = m);
@@ -581,6 +617,28 @@ const scene = (() => {
     const pose = pickPose("crypto", d, t, 1.3);
     seatedBack(g, cx - 8, 127, {skin: "#c98e6a", hair: "#f2c94c", shirt: "#8f5ad6", shirtD: "#6b3fa0", style: "messy", hood: true, phones: true, pose, phase: .8}, t);
   }
+  // the overnight desk follows fixed rules, so a robot runs it
+  function otto(t, d) {
+    const cx = 263, off = !d || d.paused;
+    g.save(); g.translate(0, 58);
+    desk(cx, d, t);
+    if (off) { R(g, cx - 14, 98, 28, 16, "#10172e"); }
+    // a moon on a stand, and a stack of punch cards
+    R(g, cx - 23, 113, 1, 6, "#2b2f45"); R(g, cx - 25, 118, 5, 1, "#2b2f45");
+    [[1, 0, 4], [0, 1, 3], [0, 2, 2], [0, 3, 2], [0, 4, 3], [1, 5, 4]].forEach(([a, b, w]) => R(g, cx - 26 + a, 107 + b, w, 1, "#ffe08a"));
+    box(g, cx + 17, 124, 9, 5, "#f4e3b8"); R(g, cx + 19, 126, 5, 1, "#b09a62");
+    R(g, cx - 10, 128, 20, 3, "#2b2f45");
+    const x = cx - 8, y = 127, bob = Math.floor(t * .9 + .5) % 2, hy = y + bob, k = off ? 0 : Math.floor(t * 4) % 2;
+    box(g, x, y + 5, 4, 8, "#8fa3bd"); box(g, x + 12, y + 5, 4, 8, "#8fa3bd");
+    box(g, x + 1, y + 3 - k, 3, 3, "#d7e0ec"); box(g, x + 12, y + 2 + k, 3, 3, "#d7e0ec");
+    box(g, x + 1, y + 10, 14, 12, "#a9bad0"); R(g, x + 2, y + 11, 12, 1, "#7e92ad");
+    box(g, x + 3, hy, 10, 9, "#c3d0e0"); R(g, x + 4, hy + 1, 8, 1, "#eaf1f8"); R(g, x + 5, hy + 4, 6, 1, "#7e92ad"); R(g, x + 5, hy + 6, 6, 1, "#7e92ad");
+    R(g, x + 2, hy + 3, 1, 3, "#ffcf5a"); R(g, x + 13, hy + 3, 1, 3, "#ffcf5a");
+    R(g, x + 7, hy - 4, 2, 4, OL); R(g, x + 6, hy - 6, 4, 3, OL); R(g, x + 7, hy - 5, 2, 1, off ? "#5d6680" : Math.floor(t * 1.5) % 2 ? "#ffcf5a" : "#ff8a3c");
+    box(g, x + 2, y + 17, 12, 9, "#3a3f55", "#171a26"); R(g, x + 3, y + 18, 10, 1, "#4e5572");
+    R(g, x + 7, y + 26, 2, 3, "#171a26"); R(g, x + 3, y + 29, 10, 1, "#171a26");
+    g.restore();
+  }
   function pickPose(desk, d, t, off) {
     const pl = (d && d.day_pl) || 0;
     if (pl < -0.005) return "slump";
@@ -620,6 +678,9 @@ const scene = (() => {
       const hl = d[k] && d[k].halted;
       put(hid, hl ? (/profit/.test(hl) ? "LOCKED" : "STOPPED") : "", hl ? pct(cx, 104) : "display:none");
     });
+    const ro = data && data.rotation, rv = (ro && ro.day_pl) || 0;
+    put("o-night", "NIGHT " + (ro ? esc(pxMoney(rv)) : "SOON"), pct(263, 139) + ";color:" + (!ro ? "#ffcf5a" : rv >= 0 ? "#3ddc84" : "#ff6b6b"));
+    put("o-hn", ro && ro.paused ? "PAUSED" : "", ro && ro.paused ? pct(263, 162) : "display:none");
     const last = latestDecision();
     if (last) {
       const yes = last.approve != null ? last.approve : 0, n = last.votes_n || 5, tak = last.decision === "taken";
@@ -631,7 +692,7 @@ const scene = (() => {
       put("o-bub", v.v === "approve" ? "YES" : "NO", i < 0 ? "display:none" : pct(22 + i * 24 + 7, 88) + ";color:" + (v.v === "approve" ? "#1f8a4c" : "#c0392b"));
     } else put("o-bub", "", "display:none");
     const up = data ? new Date(data.updated_at).toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"}) : "";
-    put("sbar", `<span>STOCKS ${pm(d.stocks && d.stocks.day_pl)}</span><span>CRYPTO ${pm(d.crypto && d.crypto.day_pl)}</span><span>OPTIONS ${pm(d.options && d.options.day_pl)}</span><span>POTENTIAL ${pm(T.potential_today)}</span><span>UPDATED ${esc(up)} ET</span>`);
+    put("sbar", `<span>STOCKS ${pm(d.stocks && d.stocks.day_pl)}</span><span>CRYPTO ${pm(d.crypto && d.crypto.day_pl)}</span><span>OPTIONS ${pm(d.options && d.options.day_pl)}</span>${ro ? `<span>OVERNIGHT ${pm(rv)}</span>` : ""}<span>POTENTIAL ${pm(T.potential_today)}</span><span>UPDATED ${esc(up)} ET</span>`);
   }
   function latestDecision() {
     const ts = (data && data.trades || []).filter(t => t.source !== "no board");
@@ -652,7 +713,7 @@ const scene = (() => {
     windows(day); floor(); clock();
     decor(t); lounge(t);
     const d = (data && data.desks) || {};
-    benny(t, d.stocks); ziggy(t, d.crypto);
+    benny(t, d.stocks); ziggy(t, d.crypto); otto(t, data && data.rotation);
     overlay(t);
   }
   function loop(ts) {
