@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T17:17:21Z",
+  "updated_at": "2026-12-22T18:17:07Z",
   "date": "2026-12-22",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -10.18,
+      "day_pl": -4.74,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -20,7 +20,7 @@
     },
     "options": {
       "budget": 1000.0,
-      "day_pl": -17.0,
+      "day_pl": -7.0,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
@@ -28,14 +28,14 @@
   },
   "rotation": null,
   "totals": {
-    "actual_today": -27.18,
-    "potential_today": -210.08,
-    "actual_all": -490.33,
-    "potential_all": -417.14,
-    "taken_all": 102,
-    "passed_all": 226,
-    "taken_today": 11,
-    "passed_today": 25,
+    "actual_today": -11.74,
+    "potential_today": -97.32,
+    "actual_all": -474.89,
+    "potential_all": -304.38,
+    "taken_all": 103,
+    "passed_all": 232,
+    "taken_today": 12,
+    "passed_today": 31,
     "wins": 26,
     "losses": 55,
     "since": "2026-12-10",
@@ -50,19 +50,19 @@
       "desk": "stocks",
       "name": "Stocks",
       "budget": 2000.0,
-      "ideas": 218,
-      "taken": 72,
+      "ideas": 222,
+      "taken": 73,
       "closed": 66,
       "wins": 21,
       "losses": 45,
       "win_rate": 32,
       "avg_r": -0.13,
       "profit_factor": 0.45,
-      "actual_pl": -89.47,
+      "actual_pl": -84.03,
       "vetoed_pl": -40.83,
       "vetoed_n": 66,
-      "skipped_pl": 54.01,
-      "skipped_n": 71,
+      "skipped_pl": 54.49,
+      "skipped_n": 73,
       "since": "2026-12-10",
       "spy_same_budget": 18.96
     },
@@ -90,7 +90,7 @@
       "desk": "options",
       "name": "Options",
       "budget": 1000.0,
-      "ideas": 106,
+      "ideas": 109,
       "taken": 27,
       "closed": 12,
       "wins": 4,
@@ -98,7 +98,7 @@
       "win_rate": 33,
       "avg_r": -0.53,
       "profit_factor": 0.22,
-      "actual_pl": -398.0,
+      "actual_pl": -388.0,
       "vetoed_pl": -524.0,
       "vetoed_n": 51,
       "skipped_pl": 85.0,
@@ -112,45 +112,45 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 138,
-      "calls": 284
+      "right": 139,
+      "calls": 286
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
-      "right": 144,
-      "calls": 284
+      "right": 146,
+      "calls": 286
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 127,
-      "calls": 284
+      "right": 128,
+      "calls": 286
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 162,
-      "calls": 284
+      "right": 163,
+      "calls": 286
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 157,
-      "calls": 284
+      "right": 159,
+      "calls": 286
     }
   ],
   "days": [
     {
       "date": "2026-12-22",
-      "actual": -27.18,
-      "potential": -210.08,
-      "taken": 11,
-      "passed": 25,
+      "actual": -11.74,
+      "potential": -97.32,
+      "taken": 12,
+      "passed": 31,
       "wins": 0,
       "losses": 2
     },
@@ -238,6 +238,377 @@
   "trades": [
     {
       "date": "2026-12-22",
+      "time_et": "13:10",
+      "desk": "stocks",
+      "symbol": "O",
+      "label": null,
+      "side": null,
+      "qty": 1.0,
+      "entry": 58.92,
+      "stop": 58.65,
+      "target": 59.52,
+      "max_loss": 0.27,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.78,
+          "r": "It's holding its breakout near the highs, I'll give it that, but a sleepy rent-collector paying 58 cents if I'm right is a nap, not a trade."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.74,
+          "r": "A steady landlord holding above its opening range with a small gap and no visible event risk is, if you will forgive me, pleasantly dull."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.57,
+          "r": "The opening range is a slender 0.3% of price and the entry already lies one full range-width above its high, so we would be paying late for a move whose expected remainder has shrunk."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.6,
+          "r": "No headlines at all here, but the tape is talking: Realty Income is up about 1.3% while SPY is down 0.7%, holding 0.32% over its range and pressing the day's high, so this unexplained move looks real."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.57,
+          "r": "A sleepy landlord with no headlines, quietly holding above its range while everyone stares at the red tape, is my kind of dull; the biggest risk is that it's already up 1.25% and a rate wobble ends the nap."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "open",
+      "exit": 58.91,
+      "pl": -0.01,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "13:10",
+      "desk": "stocks",
+      "symbol": "CL",
+      "label": null,
+      "side": null,
+      "qty": 1.0,
+      "entry": 95.98,
+      "stop": 95.53,
+      "target": 96.85,
+      "max_loss": 0.45,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.82,
+          "r": "Toothpaste, baby: it broke out at 9:50 and three hours later it's seven cents over the line, and I don't get out of bed for a 0.9% target."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.7,
+          "r": "A toothpaste company with a modest 0.87 percent gap, no news and a sensible 45-cent stop is precisely the sort of plain, boring breakout I can support."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.6,
+          "r": "A 1.93 reward-to-risk, a sensible 0.8% opening range, a first-hour trigger and only 0.07% of extension are sound numbers, ceteris paribus, though the early-afternoon entry tempers my confidence."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.55,
+          "r": "No headlines on the wire for Colgate, and while it's up about 1.5% on a down day, a 9:50 break that's still only 0.07% over the range at 1 PM isn't a clean enough story to print."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.64,
+          "r": "Everyone hides in toothpaste when the market drops, so it's already up about 1.5% and still only seven cents over a 9:50 breakout; the biggest risk is the safety crowd leaving through the same door."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "13:10",
+      "desk": "stocks",
+      "symbol": "CELH",
+      "label": null,
+      "side": null,
+      "qty": 2.0,
+      "entry": 34.32,
+      "stop": 33.88,
+      "target": 35.2,
+      "max_loss": 0.88,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.64,
+          "r": "Now here's a name with a pulse: it ripped off 33.30, it's pushing the day's high with a 2.6% target, and buying it in a red tape feels scary, which is just how I like it, even if the breakout's still slim."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.56,
+          "r": "I see no scheduled event, but this excitable stock already fell through its opening range to 33.30 today, and one similar swing would carry it well past the 33.88 stop, so I must respectfully decline."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.57,
+          "r": "A 1.8% opening range permits a 1.3% stop outside routine noise, and a 2.0 ratio with modest 0.35% extension is acceptable, albeit discounted for a 10:40 trigger and an afternoon entry."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.55,
+          "r": "The wire is silent on Celsius, and a stock that dipped to 33.30, below its opening range, before crawling 0.35% over the top with no catalyst reads like chop, not a front-page break."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.58,
+          "r": "An energy drink stock swimming against a falling market on twelve cents of breakout and no news is caffeine, not conviction; the biggest risk is the tide dragging it back toward that 33.30 low."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "open",
+      "exit": 34.31,
+      "pl": -0.02,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "13:10",
+      "desk": "options",
+      "symbol": "WFC261231P00078000",
+      "label": "WFC Dec 31 2026 78 Put",
+      "side": "put",
+      "qty": 200.0,
+      "entry": 1.17,
+      "stop": 1.04,
+      "target": 1.43,
+      "max_loss": 26.0,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.56,
+          "r": "Big bank cracking its morning low, under VWAP, with the whole market bleeding 0.7%: that's momentum pointing my way for a 22% pop in premium, so hit it, even though the break is only pennies deep."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.66,
+          "r": "I see no event to fear, but the 1.09 bid is only five cents above the 1.04 stop and the breakdown is under four cents, which leaves no prudent margin for one bad print."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.68,
+          "r": "The 8-cent spread devours some 60% of the 13-cent risk, placing the stop only 5 cents below the bid, and a fresh breakdown at one in the afternoon belongs to the weaker base-rate cohort."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Yesterday's Jefferies target trim to $95 is stale and still far above the price, the AMD and Broadcom picks aren't about the bank itself, and a 0.04% breakdown has no fresh catalyst to carry it."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Shorting a bank on a red day is hardly a secret, and it's under the range by less than four cents with the bid a nickel above our stop; the biggest risk is a routine bounce toward VWAP at 78.18 making us the late arrival"
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "13:10",
+      "desk": "stocks",
+      "symbol": "HSBC",
+      "label": null,
+      "side": null,
+      "qty": 1.0,
+      "entry": 77.12,
+      "stop": 76.93,
+      "target": 77.5,
+      "max_loss": 0.19,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.9,
+          "r": "Thirty-eight cents of upside on a 77-dollar bank that's barely poked over its range? I tip the shoeshine guy more than that, pass."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.55,
+          "r": "The news is only routine buybacks and a loan guarantee, with no gap and nothing scheduled that I can see, so although the 19-cent stop is rather snug, I am content to approve."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.64,
+          "r": "The nominal 2.0 ratio rests on a 19-cent stop, a mere 0.25% of price, which ordinary noise can strike, and three hours after the 10:15 trigger the price sits only 0.05% above the range."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "I read all four headlines and there's no scoop: routine buyback tallies, a solar loan and a charity pledge, while the stock sits just 0.05% over its range three hours after the break."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.66,
+          "r": "Three hours after its 'breakout' it sits a majestic four cents over the range with SPY down 0.72%, and the biggest risk is that a 19-cent stop gets taken out by someone sneezing in London."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "13:10",
+      "desk": "options",
+      "symbol": "KO261231P00094000",
+      "label": "KO Dec 31 2026 94 Put",
+      "side": "put",
+      "qty": 200.0,
+      "entry": 1.49,
+      "stop": 1.28,
+      "target": 1.9,
+      "max_loss": 42.0,
+      "approve": 0,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Coke is one lousy penny under its range and the bid-ask eats 14 cents of my 41-cent target, so that's no breakdown, that's a stock dozing off."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.74,
+          "r": "The 1.35 bid sits only seven cents above the 1.28 stop after we pay 1.49, so one poor quote could take us out on a breakdown of merely a penny."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.8,
+          "r": "The 14-cent bid-ask spread consumes two-thirds of the 21-cent risk unit, leaving the stop just 7 cents beneath the bid, so the advertised 2.0 ratio is a statistical fiction."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.75,
+          "r": "The only Coke headline is a Saudi bottler putting AI cameras in its trucks, which sinks nothing, and the breakdown is a single penny under the range with a 14-cent bid-ask spread to pay."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.74,
+          "r": "A one-cent breakdown sitting right at the range low, bought across a 14-cent spread, leaves the bid just seven cents above the stop; the biggest risk is a trivial bounce in a defensive name stopping us out before the the"
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "13:10",
+      "desk": "options",
+      "symbol": "TLT261228C00080000",
+      "label": "TLT Dec 28 2026 80 Call",
+      "side": "call",
+      "qty": 1200.0,
+      "entry": 0.29,
+      "stop": 0.25,
+      "target": 0.37,
+      "max_loss": 48.0,
+      "approve": 0,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.82,
+          "r": "Twelve contracts to chase eight cents on a bond fund that's a penny over its range, with two cents gone to the spread? Bonds are where momentum goes to die, kid."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.8,
+          "r": "Twelve short-dated calls with the bid just two cents above the stop and $348 of premium exposed is far too fragile, as a single bad print would blow through it."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.82,
+          "r": "A 2-cent spread against a 4-cent stop, on an opening range of only 0.18% and with six days to expiry, surrenders half the risk budget at entry and leaves the remainder to noise."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "No headlines on bonds and a one-cent poke over the range is no breaking story, especially with a call expiring in six days across a holiday week."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.77,
+          "r": "Twelve calls on a one-cent breakout, where the spread eats half the four-cent risk before we sit down; the biggest risk is six-day time decay while bonds do what bonds do, which is nothing."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-22",
       "time_et": "12:16",
       "desk": "options",
       "symbol": "IWM261228P00265000",
@@ -306,9 +677,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 0.72,
+      "pl": 48.0,
       "pl_kind": "potential"
     },
     {
@@ -359,9 +730,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 1.51,
+      "pl": -10.0,
       "pl_kind": "potential"
     },
     {
@@ -413,8 +784,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 57.67,
-      "pl": -0.06,
+      "exit": 57.72,
+      "pl": 0.24,
       "pl_kind": "actual"
     },
     {
@@ -466,8 +837,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 146.7,
-      "pl": 0.02,
+      "exit": 146.65,
+      "pl": -0.08,
       "pl_kind": "potential"
     },
     {
@@ -519,8 +890,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 82.99,
-      "pl": 0.04,
+      "exit": 82.885,
+      "pl": -0.38,
       "pl_kind": "potential"
     },
     {
@@ -571,9 +942,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 175.54,
+      "pl": 0.25,
       "pl_kind": "potential"
     },
     {
@@ -624,9 +995,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 119.62,
+      "pl": 0.9,
       "pl_kind": "potential"
     },
     {
@@ -677,9 +1048,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 1.31,
+      "pl": -6.0,
       "pl_kind": "potential"
     },
     {
@@ -731,8 +1102,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 207.94,
-      "pl": -0.76,
+      "exit": 208.09,
+      "pl": -0.61,
       "pl_kind": "actual"
     },
     {
@@ -784,8 +1155,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 64.465,
-      "pl": -0.72,
+      "exit": 65.05,
+      "pl": 2.2,
       "pl_kind": "actual"
     },
     {
@@ -837,8 +1208,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 0.39,
-      "pl": -17.0,
+      "exit": 0.49,
+      "pl": -7.0,
       "pl_kind": "actual"
     },
     {
@@ -890,8 +1261,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 222.72,
-      "pl": -1.03,
+      "exit": 222.18,
+      "pl": -1.57,
       "pl_kind": "potential"
     },
     {
@@ -943,8 +1314,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 34.11,
-      "pl": 1.5,
+      "exit": 34.015,
+      "pl": 0.55,
       "pl_kind": "potential"
     },
     {
@@ -996,8 +1367,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 0.6,
-      "pl": 24.0,
+      "exit": 0.72,
+      "pl": 96.0,
       "pl_kind": "potential"
     },
     {
@@ -1102,8 +1473,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 36.735,
-      "pl": 0.94,
+      "exit": 36.77,
+      "pl": 1.26,
       "pl_kind": "potential"
     },
     {
@@ -1155,8 +1526,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 0.3,
-      "pl": -20.0,
+      "exit": 0.31,
+      "pl": -10.0,
       "pl_kind": "potential"
     },
     {
@@ -1335,9 +1706,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 40.435,
-      "pl": 2.84,
+      "result": "target",
+      "exit": 40.56,
+      "pl": 3.84,
       "pl_kind": "potential"
     },
     {
@@ -1389,8 +1760,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 158.5,
-      "pl": -1.14,
+      "exit": 158.52,
+      "pl": -1.1,
       "pl_kind": "actual"
     },
     {
@@ -1442,8 +1813,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 52.095,
-      "pl": -1.17,
+      "exit": 52.285,
+      "pl": -0.03,
       "pl_kind": "actual"
     },
     {
@@ -1548,8 +1919,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 173.98,
-      "pl": -1.82,
+      "exit": 174.43,
+      "pl": -0.92,
       "pl_kind": "actual"
     },
     {
@@ -1706,9 +2077,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "open",
-      "exit": 14.35,
-      "pl": -1.68,
+      "result": "stop",
+      "exit": 14.28,
+      "pl": -3.36,
       "pl_kind": "potential"
     },
     {
