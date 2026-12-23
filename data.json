@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T16:17:04Z",
+  "updated_at": "2026-12-23T17:17:21Z",
   "date": "2026-12-23",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -5.85,
+      "day_pl": -5.58,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
@@ -20,7 +20,7 @@
     },
     "options": {
       "budget": 1000.0,
-      "day_pl": -25.0,
+      "day_pl": -27.0,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
@@ -30,19 +30,19 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 3013.55,
-    "pl": 13.55,
+    "value": 3010.4,
+    "pl": 10.4,
     "peak": 3000.0,
-    "spy_pl": 5.4,
-    "tqqq_pl": 37.98,
-    "day_pl": 14.49,
+    "spy_pl": 10.39,
+    "tqqq_pl": 47.84,
+    "day_pl": 11.34,
     "sleeves": [
       {
         "id": "soxl",
         "name": "SOXL Growth v2.4.5 RL",
         "budget": 1000.0,
-        "value": 995.24,
-        "pl": -4.76,
+        "value": 989.92,
+        "pl": -10.08,
         "holds": [
           {
             "symbol": "SPXS",
@@ -50,14 +50,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": -4.58
+        "day_pl": -9.9
       },
       {
         "id": "grail",
         "name": "The Holy Grail",
         "budget": 1000.0,
-        "value": 1012.92,
-        "pl": 12.92,
+        "value": 1015.93,
+        "pl": 15.93,
         "holds": [
           {
             "symbol": "TQQQ",
@@ -65,14 +65,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": 13.02
+        "day_pl": 16.03
       },
       {
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 1005.39,
-        "pl": 5.39,
+        "value": 1004.55,
+        "pl": 4.55,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,19 +84,19 @@
           }
         ],
         "at_close": null,
-        "day_pl": 6.05
+        "day_pl": 5.21
       }
     ]
   },
   "totals": {
-    "actual_today": -30.85,
-    "potential_today": 22.8,
-    "actual_all": -487.04,
-    "potential_all": -623.38,
-    "taken_all": 113,
-    "passed_all": 253,
-    "taken_today": 10,
-    "passed_today": 15,
+    "actual_today": -32.58,
+    "potential_today": 12.14,
+    "actual_all": -488.77,
+    "potential_all": -634.04,
+    "taken_all": 114,
+    "passed_all": 258,
+    "taken_today": 11,
+    "passed_today": 20,
     "wins": 31,
     "losses": 60,
     "since": "2026-12-10",
@@ -111,17 +111,17 @@
       "desk": "stocks",
       "name": "Stocks",
       "budget": 2000.0,
-      "ideas": 244,
-      "taken": 82,
+      "ideas": 247,
+      "taken": 83,
       "closed": 76,
       "wins": 25,
       "losses": 50,
       "win_rate": 33,
       "avg_r": -0.1,
       "profit_factor": 0.5,
-      "actual_pl": -84.18,
-      "vetoed_pl": -48.81,
-      "vetoed_n": 79,
+      "actual_pl": -83.91,
+      "vetoed_pl": -41.61,
+      "vetoed_n": 80,
       "skipped_pl": 51.26,
       "skipped_n": 76,
       "since": "2026-12-10",
@@ -151,7 +151,7 @@
       "desk": "options",
       "name": "Options",
       "budget": 1000.0,
-      "ideas": 118,
+      "ideas": 121,
       "taken": 28,
       "closed": 13,
       "wins": 5,
@@ -159,11 +159,11 @@
       "win_rate": 38,
       "avg_r": -0.47,
       "profit_factor": 0.24,
-      "actual_pl": -400.0,
-      "vetoed_pl": -728.0,
-      "vetoed_n": 59,
-      "skipped_pl": 68.0,
-      "skipped_n": 22,
+      "actual_pl": -402.0,
+      "vetoed_pl": -797.0,
+      "vetoed_n": 61,
+      "skipped_pl": 38.0,
+      "skipped_n": 23,
       "since": "2026-12-14",
       "spy_same_budget": 29.74
     }
@@ -173,45 +173,45 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 156,
-      "calls": 321
+      "right": 159,
+      "calls": 325
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
-      "right": 170,
-      "calls": 321
+      "right": 172,
+      "calls": 325
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 144,
-      "calls": 321
+      "right": 147,
+      "calls": 325
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 183,
-      "calls": 321
+      "right": 186,
+      "calls": 325
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 182,
-      "calls": 321
+      "right": 184,
+      "calls": 325
     }
   ],
   "days": [
     {
       "date": "2026-12-23",
-      "actual": -30.85,
-      "potential": 22.8,
-      "taken": 10,
-      "passed": 15,
+      "actual": -32.58,
+      "potential": 12.14,
+      "taken": 11,
+      "passed": 20,
       "wins": 1,
       "losses": 2
     },
@@ -309,6 +309,324 @@
   "trades": [
     {
       "date": "2026-12-23",
+      "time_et": "12:10",
+      "desk": "stocks",
+      "symbol": "CVX",
+      "label": null,
+      "side": null,
+      "qty": 1.0,
+      "entry": 209.08,
+      "stop": 207.78,
+      "target": 211.35,
+      "max_loss": 1.3,
+      "approve": 4,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.62,
+          "r": "Opened in the hole, ripped over two bucks off the lows and punched through the range high with a fresh Kazakhstan gas deal behind it, so let the big oil horse run, baby!"
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.72,
+          "r": "The Kazakhstan exploration consortium is ordinary business rather than a buyout, the opening gap was small, and one share risking $1.19 to the stop is quite prudent."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.64,
+          "r": "Ceteris paribus the soundest specimen here: 2.0 reward-to-risk, a healthy 1.09% opening range, a 0.57% stop beyond trivial noise and only 0.03% of extension, with the 11:30 trigger as the principal deduction."
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.56,
+          "r": "Fresh off this morning's wire: Chevron joins Shell, CNOOC and Sinopec on Kazakhstan gas exploration, and the stock has turned a down open into a breakout, though it's a slow-burn story and the break is thin."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.55,
+          "r": "It already climbed over two dollars off the morning low with a shiny Kazakhstan headline for the crowd to clap at; the biggest risk is that the move is spent and we're buying the high from the people who were early."
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "open",
+      "exit": 209.065,
+      "pl": -0.01,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "12:10",
+      "desk": "stocks",
+      "symbol": "CMG",
+      "label": null,
+      "side": null,
+      "qty": 8.0,
+      "entry": 37.07,
+      "stop": 36.9,
+      "target": 37.38,
+      "max_loss": 1.36,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Best share volume on the sheet, I'll give it that, but thirty-one cents to the target is under one percent, and I don't roll up my sleeves for burrito change."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.76,
+          "r": "A modest 0.49 percent gap, a calm market, no headlines or events shown in the file, and only $1.36 at risk to the stop make this precisely the plain, boring breakout I favour."
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.56,
+          "r": "A reward-to-risk of 1.82, an adequate 0.86% opening range and an entry only 0.01% past the high give a modestly positive expectation, though the 11:25 trigger lies outside the favoured first hour and tempers my confidenc"
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.55,
+          "r": "No headlines at all on Chipotle, so the tape has to be my source, and despite decent volume a break from 11:25 that's now just a penny over the range high isn't a clean one."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.66,
+          "r": "No headlines, no crowd, a flat market and a burrito stock nobody is bragging about, which is my kind of party; the biggest risk is a midday fake-out, since it's only a penny above the range."
+        }
+      ],
+      "decision": "skipped",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "12:10",
+      "desk": "options",
+      "symbol": "UBER261231C00061000",
+      "label": "UBER Dec 31 2026 61 Call",
+      "side": "call",
+      "qty": 200.0,
+      "entry": 1.28,
+      "stop": 1.07,
+      "target": 1.71,
+      "max_loss": 42.0,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.78,
+          "r": "Uber's breaking the range high above VWAP with robotaxi headlines flying and a 34 percent pop on the premium in play, and if it feels scary to buy, that's how you know it's good!"
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.74,
+          "r": "A 12-cent spread consumes more than half of the 21-cent stop distance, and one poor print in an option expiring in eight days could blow through the stop, I am afraid."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.62,
+          "r": "The underlying's 1.3% range and 0.05% extension are respectable, but a twelve-cent spread against twenty-one cents of risk leaves the bid only nine cents above the stop and erodes the expected value of the nominal 2.0 ra"
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.64,
+          "r": "Here's the scoop: robotaxi deals for Berlin this morning and London yesterday make a fresh, building catalyst, with the stock above VWAP and breaking its range, though only by three cents."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.74,
+          "r": "Three cheerful expansion headlines in two days, two of them about robotaxis, is a crowd, not an edge; the biggest risk is buying the hype at the top of the range and handing over a 12-cent spread for the privilege."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "12:10",
+      "desk": "options",
+      "symbol": "WFC261231C00079000",
+      "label": "WFC Dec 31 2026 79 Call",
+      "side": "call",
+      "qty": 200.0,
+      "entry": 0.97,
+      "stop": 0.79,
+      "target": 1.33,
+      "max_loss": 36.0,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.7,
+          "r": "Cleanest break on the board, a dime clear of the range in a green tape with 37 percent upside on the premium, so saddle up that stagecoach and let's ride!"
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.57,
+          "r": "The bank itself is pleasantly dull with no event shown, but an out-of-the-money call expiring in eight days, with a seven-cent spread against an 18-cent stop, could too easily slip past its stop."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.58,
+          "r": "A seven-cent spread is some 39% of the eighteen-cent risk, and with a modest 0.64% opening range, the largest extension of the group at 0.13% and a midday entry, the nominal 2.0 ratio does not persuade me of positive exp"
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.57,
+          "r": "Read past the name and there's no bullish story here: the headlines are Wells Fargo's calls on other stocks plus a pause on Brighthouse sales, and with no volume in the file I can't verify the unexplained break."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.54,
+          "r": "The headlines are mostly Wells Fargo talking about other people's stocks, so nobody is talking about this modest breakout; the biggest risk is that regional banks are breaking down at the same moment and drag it back int"
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "12:10",
+      "desk": "options",
+      "symbol": "KRE261231P00061000",
+      "label": "KRE Dec 31 2026 61 Put",
+      "side": "put",
+      "qty": 300.0,
+      "entry": 0.99,
+      "stop": 0.9,
+      "target": 1.17,
+      "max_loss": 27.0,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.55,
+          "r": "A penny under a thirty-five-cent range on a snoozy regional bank basket, while the market's green, ain't a breakdown, it's a yawn, and Goldie don't pay up for yawns."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.76,
+          "r": "The bid of $0.94 already sits just four cents above the $0.90 stop, so one bad print could take us straight through it, with $297 of premium exposed in all."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.8,
+          "r": "The five-cent bid-ask spread consumes over half of the nine-cent risk, leaving the bid a mere four cents above the stop, so noise within a narrow 0.58% range is likely to decide the outcome."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "No headlines on the regional banks, no volume in the dossier, and a breakdown of just one cent below the range: I can't confirm this move is real, so I'm not printing it."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.52,
+          "r": "A quiet regional-bank breakdown with no headlines while everyone else hums along to a green tape is delightfully unpopular; the biggest risk is the nickel spread, which leaves the bid just four cents above the stop."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "12:10",
+      "desk": "stocks",
+      "symbol": "SNY",
+      "label": null,
+      "side": null,
+      "qty": 5.0,
+      "entry": 53.76,
+      "stop": 53.62,
+      "target": 54.04,
+      "max_loss": 0.7,
+      "approve": 0,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.9,
+          "r": "Twenty-eight cents of upside on a sleepy pharma giant that's crawled thirty cents all day? I spend more than that polishing my chain, pass."
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.66,
+          "r": "I must respectfully decline: an FDA decision is in yesterday's headlines, and a 14-cent stop leaves very little protection against one bad print."
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.7,
+          "r": "The 2.0 reward-to-risk is illusory when the opening range is a mere 0.48% of price and the stop sits 14 cents (0.26%) away, well within ordinary noise, while the 10:35 breakout has gone essentially nowhere by midday."
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.85,
+          "r": "I've got the story and it's yesterday's paper: the FDA's Cablivi approval is already out, a classic one-off that stalls, and the stock is sitting one cent over its range."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.6,
+          "r": "Yesterday's FDA headline has been read by everyone with a pulse, and 95 minutes after the breakout it's a penny over the range; the biggest risk is that a 14-cent stop gets taken out by somebody sneezing."
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-23",
       "time_et": "11:10",
       "desk": "stocks",
       "symbol": "FTNT",
@@ -356,8 +674,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 199.4,
-      "pl": -0.03,
+      "exit": 198.7725,
+      "pl": -0.66,
       "pl_kind": "actual"
     },
     {
@@ -409,8 +727,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 33.66,
-      "pl": 0.5,
+      "exit": 33.69,
+      "pl": 0.8,
       "pl_kind": "potential"
     },
     {
@@ -461,9 +779,9 @@
       ],
       "decision": "skipped",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "stop",
+      "exit": 0.18,
+      "pl": -30.0,
       "pl_kind": "potential"
     },
     {
@@ -515,8 +833,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 26.57,
-      "pl": 0.0,
+      "exit": 26.47,
+      "pl": -1.3,
       "pl_kind": "actual"
     },
     {
@@ -568,8 +886,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 63.26,
-      "pl": -0.05,
+      "exit": 63.405,
+      "pl": 0.68,
       "pl_kind": "actual"
     },
     {
@@ -621,8 +939,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 181.0,
-      "pl": 0.0,
+      "exit": 181.07,
+      "pl": 0.07,
       "pl_kind": "actual"
     },
     {
@@ -674,8 +992,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 32.21,
-      "pl": -0.1,
+      "exit": 32.29,
+      "pl": 0.7,
       "pl_kind": "potential"
     },
     {
@@ -727,8 +1045,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 79.105,
-      "pl": -0.18,
+      "exit": 79.24,
+      "pl": 0.36,
       "pl_kind": "potential"
     },
     {
@@ -779,9 +1097,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 0.47,
+      "pl": 150.0,
       "pl_kind": "potential"
     },
     {
@@ -832,9 +1150,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "stop",
+      "exit": 0.42,
+      "pl": -21.0,
       "pl_kind": "potential"
     },
     {
@@ -886,8 +1204,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 131.6,
-      "pl": -1.12,
+      "exit": 132.06,
+      "pl": -0.2,
       "pl_kind": "actual"
     },
     {
@@ -1045,8 +1363,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 1.29,
-      "pl": 26.0,
+      "exit": 0.97,
+      "pl": -38.0,
       "pl_kind": "potential"
     },
     {
@@ -1098,8 +1416,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 49.15,
-      "pl": -2.25,
+      "exit": 49.22,
+      "pl": -1.76,
       "pl_kind": "actual"
     },
     {
@@ -1151,8 +1469,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 1.97,
-      "pl": -25.0,
+      "exit": 1.95,
+      "pl": -27.0,
       "pl_kind": "actual"
     },
     {
@@ -1310,8 +1628,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 344.14,
-      "pl": -0.68,
+      "exit": 344.33,
+      "pl": -0.49,
       "pl_kind": "potential"
     },
     {
@@ -1416,8 +1734,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 27.755,
-      "pl": 2.1,
+      "exit": 27.77,
+      "pl": 2.28,
       "pl_kind": "potential"
     },
     {
@@ -1468,9 +1786,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 21.15,
-      "pl": 5.12,
+      "result": "target",
+      "exit": 21.28,
+      "pl": 7.2,
       "pl_kind": "potential"
     },
     {
@@ -1522,8 +1840,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 130.9,
-      "pl": -0.64,
+      "exit": 130.025,
+      "pl": -2.39,
       "pl_kind": "potential"
     },
     {
@@ -1627,9 +1945,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "stop",
+      "exit": 0.35,
+      "pl": -48.0,
       "pl_kind": "potential"
     },
     {
@@ -19188,12 +19506,12 @@
       "symbol": "TECL",
       "qty": 5.360403,
       "entry": 93.17,
-      "exit": 93.95,
+      "exit": 94.0,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 4.18,
+      "pl": 4.45,
       "pl_kind": "actual"
     },
     {
@@ -19204,12 +19522,12 @@
       "symbol": "TQQQ",
       "qty": 19.290615,
       "entry": 51.74,
-      "exit": 52.42,
+      "exit": 52.55,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 13.12,
+      "pl": 15.63,
       "pl_kind": "actual"
     },
     {
@@ -19220,12 +19538,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 37.785,
+      "exit": 37.61,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 2.16,
+      "pl": -0.16,
       "pl_kind": "actual"
     },
     {
@@ -19236,12 +19554,12 @@
       "symbol": "SPXS",
       "qty": 36.644024,
       "entry": 27.24,
-      "exit": 27.11,
+      "exit": 26.975,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -4.76,
+      "pl": -9.71,
       "pl_kind": "actual"
     }
   ]
