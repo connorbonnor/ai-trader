@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:40:57Z",
+  "updated_at": "2026-12-23T20:41:12Z",
   "date": "2026-12-23",
   "paper": true,
   "market_open": true,
@@ -30,19 +30,19 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 3048.78,
-    "pl": 48.78,
+    "value": 3048.75,
+    "pl": 48.75,
     "peak": 3048.87,
     "spy_pl": 22.78,
     "tqqq_pl": 95.97,
-    "day_pl": 49.72,
+    "day_pl": 49.69,
     "sleeves": [
       {
         "id": "soxl",
         "name": "SOXL Growth v2.4.5 RL",
         "budget": 1000.0,
-        "value": 977.66,
-        "pl": -22.34,
+        "value": 977.89,
+        "pl": -22.11,
         "holds": [
           {
             "symbol": "SPXS",
@@ -50,14 +50,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": -22.16
+        "day_pl": -21.93
       },
       {
         "id": "grail",
         "name": "The Holy Grail",
         "budget": 1000.0,
-        "value": 1031.44,
-        "pl": 31.44,
+        "value": 1031.35,
+        "pl": 31.35,
         "holds": [
           {
             "symbol": "TQQQ",
@@ -65,14 +65,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": 31.54
+        "day_pl": 31.45
       },
       {
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 1039.68,
-        "pl": 39.68,
+        "value": 1039.51,
+        "pl": 39.51,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,15 +84,15 @@
           }
         ],
         "at_close": null,
-        "day_pl": 40.34
+        "day_pl": 40.17
       }
     ]
   },
   "totals": {
     "actual_today": 144.04,
-    "potential_today": -287.49,
+    "potential_today": -287.75,
     "actual_all": -312.15,
-    "potential_all": -933.67,
+    "potential_all": -933.93,
     "taken_all": 116,
     "passed_all": 263,
     "taken_today": 13,
@@ -101,8 +101,8 @@
     "losses": 65,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": -237.56,
-      "spy": 19.03,
+      "bot": -2.92,
+      "spy": 70.62,
       "since": "2026-12-10"
     }
   },
@@ -125,7 +125,7 @@
       "skipped_pl": 53.3,
       "skipped_n": 78,
       "since": "2026-12-10",
-      "spy_same_budget": 9.16
+      "spy_same_budget": 23.93
     },
     {
       "desk": "crypto",
@@ -145,7 +145,7 @@
       "skipped_pl": 0,
       "skipped_n": 0,
       "since": "2026-12-17",
-      "spy_same_budget": 43.93
+      "spy_same_budget": 51.6
     },
     {
       "desk": "options",
@@ -165,7 +165,7 @@
       "skipped_pl": -48.0,
       "skipped_n": 24,
       "since": "2026-12-14",
-      "spy_same_budget": 29.74
+      "spy_same_budget": 37.3
     }
   ],
   "members": [
@@ -209,11 +209,12 @@
     {
       "date": "2026-12-23",
       "actual": 144.04,
-      "potential": -287.49,
+      "potential": -287.75,
       "taken": 13,
       "passed": 25,
       "wins": 6,
-      "losses": 7
+      "losses": 7,
+      "account_day_pl": 221.31
     },
     {
       "date": "2026-12-22",
@@ -1999,8 +2000,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 348.3,
-      "pl": 3.48,
+      "exit": 348.24,
+      "pl": 3.42,
       "pl_kind": "potential"
     },
     {
@@ -2211,8 +2212,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 130.43,
-      "pl": -1.58,
+      "exit": 130.33,
+      "pl": -1.78,
       "pl_kind": "potential"
     },
     {
@@ -19893,12 +19894,12 @@
       "symbol": "TQQQ",
       "qty": 19.290615,
       "entry": 51.74,
-      "exit": 53.36,
+      "exit": 53.37,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 31.25,
+      "pl": 31.44,
       "pl_kind": "actual"
     },
     {
@@ -19909,12 +19910,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 39.26,
+      "exit": 39.2815,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 21.73,
+      "pl": 22.02,
       "pl_kind": "actual"
     },
     {
