@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:12:20Z",
+  "updated_at": "2026-12-24T16:11:39Z",
   "date": "2026-12-24",
   "paper": true,
   "market_open": true,
@@ -13,7 +13,7 @@
     },
     "crypto": {
       "budget": 1000.0,
-      "day_pl": 0,
+      "day_pl": -3.27,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
@@ -30,19 +30,19 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 3087.41,
-    "pl": 87.41,
+    "value": 3084.92,
+    "pl": 84.92,
     "peak": 3048.87,
-    "spy_pl": 48.35,
-    "tqqq_pl": 189.91,
-    "day_pl": 38.53,
+    "spy_pl": 49.55,
+    "tqqq_pl": 190.49,
+    "day_pl": 36.04,
     "sleeves": [
       {
         "id": "soxl",
         "name": "SOXL Growth v2.4.5 RL",
         "budget": 1000.0,
-        "value": 954.93,
-        "pl": -45.07,
+        "value": 953.64,
+        "pl": -46.36,
         "holds": [
           {
             "symbol": "SPXS",
@@ -50,14 +50,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": -22.72
+        "day_pl": -24.01
       },
       {
         "id": "grail",
         "name": "The Holy Grail",
         "budget": 1000.0,
-        "value": 1062.69,
-        "pl": 62.69,
+        "value": 1063.14,
+        "pl": 63.14,
         "holds": [
           {
             "symbol": "TQQQ",
@@ -65,14 +65,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": 31.15
+        "day_pl": 31.6
       },
       {
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 1069.79,
-        "pl": 69.79,
+        "value": 1068.14,
+        "pl": 68.14,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,19 +84,19 @@
           }
         ],
         "at_close": null,
-        "day_pl": 30.1
+        "day_pl": 28.45
       }
     ]
   },
   "totals": {
-    "actual_today": 0,
-    "potential_today": 0,
-    "actual_all": -312.15,
-    "potential_all": -999.19,
-    "taken_all": 116,
-    "passed_all": 267,
-    "taken_today": 0,
-    "passed_today": 4,
+    "actual_today": -3.27,
+    "potential_today": 18.0,
+    "actual_all": -315.42,
+    "potential_all": -981.19,
+    "taken_all": 117,
+    "passed_all": 268,
+    "taken_today": 1,
+    "passed_today": 5,
     "wins": 36,
     "losses": 65,
     "since": "2026-12-10",
@@ -131,15 +131,15 @@
       "desk": "crypto",
       "name": "Crypto",
       "budget": 1000.0,
-      "ideas": 4,
-      "taken": 3,
+      "ideas": 6,
+      "taken": 4,
       "closed": 3,
       "wins": 1,
       "losses": 2,
       "win_rate": 33,
       "avg_r": -0.09,
       "profit_factor": 0.7,
-      "actual_pl": -2.86,
+      "actual_pl": -6.13,
       "vetoed_pl": 2.05,
       "vetoed_n": 1,
       "skipped_pl": 0,
@@ -160,8 +160,8 @@
       "avg_r": -0.15,
       "profit_factor": 0.56,
       "actual_pl": -241.0,
-      "vetoed_pl": -972.0,
-      "vetoed_n": 69,
+      "vetoed_pl": -985.0,
+      "vetoed_n": 70,
       "skipped_pl": -48.0,
       "skipped_n": 24,
       "since": "2026-12-14",
@@ -174,44 +174,44 @@
       "name": "Goldie Bullard",
       "title": "The Greedy One",
       "right": 173,
-      "calls": 352
+      "calls": 353
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
-      "right": 185,
-      "calls": 352
+      "right": 186,
+      "calls": 353
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 161,
-      "calls": 352
+      "right": 162,
+      "calls": 353
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 199,
-      "calls": 352
+      "right": 200,
+      "calls": 353
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 197,
-      "calls": 352
+      "right": 198,
+      "calls": 353
     }
   ],
   "days": [
     {
       "date": "2026-12-24",
-      "actual": 0.0,
-      "potential": 0.0,
-      "taken": 0,
-      "passed": 4,
+      "actual": -3.27,
+      "potential": 18.0,
+      "taken": 1,
+      "passed": 5,
       "wins": 0,
       "losses": 0
     },
@@ -319,6 +319,112 @@
   "trades": [
     {
       "date": "2026-12-24",
+      "time_et": "11:10",
+      "desk": "crypto",
+      "symbol": "SOL/USD",
+      "label": null,
+      "side": null,
+      "qty": 9.78841,
+      "entry": 61.632,
+      "stop": 60.462296,
+      "target": 62.966407,
+      "max_loss": 11.45,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.72,
+          "r": "Up 4.7% in a day, punching through the 24-hour high and riding way over its 50 EMA with 2-to-1 on the table; that 26-coin hour of volume is thinner than I like, but I ain't watching this train leave without me, baby!"
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.58,
+          "r": "Trading above both its 24-hour high and its 50-period average, with no news listed and only $8.17 at risk, this is an orderly enough breakout for me, though I would note politely that a 4.7 percent day and thin holiday v"
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.66,
+          "r": "Reward to risk of 2.0 needs only a 33% hit rate before costs, price is a mere 0.16% past the 24-hour high and above its EMA50, and the stop sits 1.5 ATR away, beyond ordinary noise; the thin hourly volume tempers my conf"
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.56,
+          "r": "No headlines on the wire, so the tape has to tell the story: up 4.7% and above trend, but a 0.16% poke over the 24-hour high on about 26 SOL (roughly $1,600) of last-hour volume in our feed on Christmas Eve is a rumor, n"
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.7,
+          "r": "Up 4.7% in a day and clearing its high by a heroic 0.16% on about 26 coins of last-hour volume, with stocks rising too; the biggest danger is a Christmas Eve fakeout that slips straight back under 61.20 and takes the sto"
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "open",
+      "exit": 61.297,
+      "pl": -3.27,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-24",
+      "time_et": "11:10",
+      "desk": "crypto",
+      "symbol": "DOGE/USD",
+      "label": null,
+      "side": null,
+      "qty": 7855.46,
+      "entry": 0.05092,
+      "stop": 0.050347,
+      "target": 0.052066,
+      "max_loss": 4.5,
+      "approve": 1,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.58,
+          "r": "The mutt's up 4.85% and 0.44% clear of its 24-hour high, the cleaner break of the two, and while 1,700 coins of last-hour volume is pocket lint that keeps me from pounding the table, scary is where the money lives!"
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.62,
+          "r": "I must respectfully decline: only about 1,700 coins, under $100 worth, traded in the last hour against a $400 position, and after a 4.85 percent run on Christmas Eve one bad print could carry straight through a stop bare"
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.57,
+          "r": "The 2.0 reward to risk is respectable, but entry is already 0.44% past the breakout level, roughly 0.6 ATR and 39% of the risk unit, on last-hour volume of about 1,702 coins (some 87 dollars), so the breakout is statisti"
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.7,
+          "r": "I worked the phones and found zero headlines behind this 4.85% pop, and while the 0.44% break looks cleaner, only about 1,700 DOGE (under $100) traded in our feed last hour, so I have no witnesses that the move is real."
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.76,
+          "r": "The dog is already up 4.85% with no news, trailing the same crypto bounce as SOL on roughly $87 of last-hour volume, so the biggest danger is that this breakout has no actual buyers behind it and reverses the moment anyo"
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-24",
       "time_et": "10:10",
       "desk": "options",
       "symbol": "SLV261230C00039000",
@@ -365,9 +471,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "stop",
+      "exit": 0.42,
+      "pl": -13.0,
       "pl_kind": "potential"
     },
     {
@@ -418,9 +524,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 3.2,
+      "pl": 31.0,
       "pl_kind": "potential"
     },
     {
@@ -471,9 +577,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 1.5,
+      "pl": -12.0,
       "pl_kind": "potential"
     },
     {
@@ -524,9 +630,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 1.55,
+      "pl": 12.0,
       "pl_kind": "potential"
     },
     {
@@ -20099,12 +20205,12 @@
       "symbol": "TECL",
       "qty": 5.360403,
       "entry": 93.17,
-      "exit": 99.56,
+      "exit": 99.42,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 34.25,
+      "pl": 33.5,
       "pl_kind": "actual"
     },
     {
@@ -20115,12 +20221,12 @@
       "symbol": "TQQQ",
       "qty": 19.290615,
       "entry": 51.74,
-      "exit": 55.0,
+      "exit": 55.025,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 62.89,
+      "pl": 63.37,
       "pl_kind": "actual"
     },
     {
@@ -20131,12 +20237,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 40.3036,
+      "exit": 40.255,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 35.58,
+      "pl": 34.94,
       "pl_kind": "actual"
     },
     {
@@ -20147,12 +20253,12 @@
       "symbol": "SPXS",
       "qty": 36.644024,
       "entry": 27.24,
-      "exit": 26.0099,
+      "exit": 25.9706,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -45.08,
+      "pl": -46.52,
       "pl_kind": "actual"
     }
   ]
