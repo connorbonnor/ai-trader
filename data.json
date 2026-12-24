@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:40:56Z",
+  "updated_at": "2026-12-24T20:41:04Z",
   "date": "2026-12-24",
   "paper": true,
   "market_open": false,
@@ -30,12 +30,12 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 3040.49,
-    "pl": 40.49,
+    "value": 3040.58,
+    "pl": 40.58,
     "peak": 3048.87,
     "spy_pl": 50.74,
     "tqqq_pl": 161.5,
-    "day_pl": -8.39,
+    "day_pl": -8.3,
     "sleeves": [
       {
         "id": "soxl",
@@ -71,8 +71,8 @@
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 1039.45,
-        "pl": 39.45,
+        "value": 1039.54,
+        "pl": 39.54,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,7 +84,7 @@
           }
         ],
         "at_close": null,
-        "day_pl": -0.24
+        "day_pl": -0.15
       }
     ]
   },
@@ -101,8 +101,8 @@
     "losses": 66,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": -2.92,
-      "spy": 70.62,
+      "bot": -25.12,
+      "spy": 136.14,
       "since": "2026-12-10"
     }
   },
@@ -125,7 +125,7 @@
       "skipped_pl": 53.3,
       "skipped_n": 78,
       "since": "2026-12-10",
-      "spy_same_budget": 23.93
+      "spy_same_budget": 42.7
     },
     {
       "desk": "crypto",
@@ -145,7 +145,7 @@
       "skipped_pl": 0,
       "skipped_n": 0,
       "since": "2026-12-17",
-      "spy_same_budget": 51.6
+      "spy_same_budget": 61.35
     },
     {
       "desk": "options",
@@ -165,7 +165,7 @@
       "skipped_pl": -48.0,
       "skipped_n": 24,
       "since": "2026-12-14",
-      "spy_same_budget": 37.3
+      "spy_same_budget": 46.92
     }
   ],
   "members": [
@@ -213,7 +213,8 @@
       "taken": 1,
       "passed": 5,
       "wins": 0,
-      "losses": 1
+      "losses": 1,
+      "account_day_pl": -39.29
     },
     {
       "date": "2026-12-23",
@@ -20237,12 +20238,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 38.3611,
+      "exit": 38.3682,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 9.8,
+      "pl": 9.9,
       "pl_kind": "actual"
     },
     {
