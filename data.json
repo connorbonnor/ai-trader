@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:11:39Z",
+  "updated_at": "2026-12-24T16:11:53Z",
   "date": "2026-12-24",
   "paper": true,
   "market_open": true,
@@ -30,19 +30,19 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 3084.92,
-    "pl": 84.92,
+    "value": 3086.21,
+    "pl": 86.21,
     "peak": 3048.87,
-    "spy_pl": 49.55,
-    "tqqq_pl": 190.49,
-    "day_pl": 36.04,
+    "spy_pl": 50.25,
+    "tqqq_pl": 192.81,
+    "day_pl": 37.33,
     "sleeves": [
       {
         "id": "soxl",
         "name": "SOXL Growth v2.4.5 RL",
         "budget": 1000.0,
-        "value": 953.64,
-        "pl": -46.36,
+        "value": 953.1,
+        "pl": -46.9,
         "holds": [
           {
             "symbol": "SPXS",
@@ -50,14 +50,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": -24.01
+        "day_pl": -24.55
       },
       {
         "id": "grail",
         "name": "The Holy Grail",
         "budget": 1000.0,
-        "value": 1063.14,
-        "pl": 63.14,
+        "value": 1064.14,
+        "pl": 64.14,
         "holds": [
           {
             "symbol": "TQQQ",
@@ -65,14 +65,14 @@
           }
         ],
         "at_close": null,
-        "day_pl": 31.6
+        "day_pl": 32.6
       },
       {
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 1068.14,
-        "pl": 68.14,
+        "value": 1068.97,
+        "pl": 68.97,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,7 +84,7 @@
           }
         ],
         "at_close": null,
-        "day_pl": 28.45
+        "day_pl": 29.28
       }
     ]
   },
@@ -20221,12 +20221,12 @@
       "symbol": "TQQQ",
       "qty": 19.290615,
       "entry": 51.74,
-      "exit": 55.025,
+      "exit": 55.0665,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 63.37,
+      "pl": 64.17,
       "pl_kind": "actual"
     },
     {
@@ -20237,12 +20237,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 40.255,
+      "exit": 40.29,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 34.94,
+      "pl": 35.4,
       "pl_kind": "actual"
     },
     {
@@ -20253,12 +20253,12 @@
       "symbol": "SPXS",
       "qty": 36.644024,
       "entry": 27.24,
-      "exit": 25.9706,
+      "exit": 25.96,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -46.52,
+      "pl": -46.9,
       "pl_kind": "actual"
     }
   ]
