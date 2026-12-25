@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:40:42Z",
+  "updated_at": "2026-12-25T20:40:46Z",
   "date": "2026-12-25",
   "paper": true,
   "market_open": false,
@@ -101,7 +101,7 @@
     "losses": 66,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": -25.12,
+      "bot": -15.78,
       "spy": 136.14,
       "since": "2026-12-10"
     }
