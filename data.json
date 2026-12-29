@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:41:05Z",
+  "updated_at": "2026-12-29T20:41:23Z",
   "date": "2026-12-29",
   "paper": true,
   "market_open": true,
@@ -30,12 +30,12 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 3002.68,
-    "pl": 2.68,
+    "value": 3003.23,
+    "pl": 3.23,
     "peak": 3048.87,
-    "spy_pl": 35.12,
-    "tqqq_pl": 75.09,
-    "day_pl": -40.6,
+    "spy_pl": 35.27,
+    "tqqq_pl": 75.67,
+    "day_pl": -40.05,
     "sleeves": [
       {
         "id": "soxl",
@@ -56,8 +56,8 @@
         "id": "grail",
         "name": "The Holy Grail",
         "budget": 1000.0,
-        "value": 1024.79,
-        "pl": 24.79,
+        "value": 1025.08,
+        "pl": 25.08,
         "holds": [
           {
             "symbol": "TQQQ",
@@ -65,14 +65,14 @@
           }
         ],
         "at_close": 1040.96,
-        "day_pl": -16.01
+        "day_pl": -15.72
       },
       {
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 1009.77,
-        "pl": 9.77,
+        "value": 1010.03,
+        "pl": 10.03,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,7 +84,7 @@
           }
         ],
         "at_close": 1042.54,
-        "day_pl": -34.41
+        "day_pl": -34.15
       }
     ]
   },
@@ -101,8 +101,8 @@
     "losses": 80,
     "since": "2026-12-10",
     "bot_vs_spy": {
-      "bot": 56.26,
-      "spy": 123.22,
+      "bot": -27.45,
+      "spy": 99.98,
       "since": "2026-12-10"
     }
   },
@@ -125,7 +125,7 @@
       "skipped_pl": 56.72,
       "skipped_n": 88,
       "since": "2026-12-10",
-      "spy_same_budget": 39.0
+      "spy_same_budget": 32.35
     },
     {
       "desk": "crypto",
@@ -145,7 +145,7 @@
       "skipped_pl": 0,
       "skipped_n": 0,
       "since": "2026-12-17",
-      "spy_same_budget": 59.43
+      "spy_same_budget": 55.97
     },
     {
       "desk": "options",
@@ -165,7 +165,7 @@
       "skipped_pl": -129.0,
       "skipped_n": 26,
       "since": "2026-12-14",
-      "spy_same_budget": 45.03
+      "spy_same_budget": 41.62
     }
   ],
   "members": [
@@ -213,7 +213,8 @@
       "taken": 14,
       "passed": 33,
       "wins": 5,
-      "losses": 7
+      "losses": 7,
+      "account_day_pl": -95.39
     },
     {
       "date": "2026-12-28",
@@ -24273,12 +24274,12 @@
       "symbol": "TQQQ",
       "qty": 19.290615,
       "entry": 51.74,
-      "exit": 53.03,
+      "exit": 53.04,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 24.88,
+      "pl": 25.08,
       "pl_kind": "actual"
     },
     {
@@ -24289,12 +24290,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 37.11,
+      "exit": 37.105,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -6.8,
+      "pl": -6.86,
       "pl_kind": "actual"
     },
     {
@@ -24305,12 +24306,12 @@
       "symbol": "SPXS",
       "qty": 36.644024,
       "entry": 27.24,
-      "exit": 26.375,
+      "exit": 26.37,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -31.7,
+      "pl": -31.88,
       "pl_kind": "actual"
     }
   ]
