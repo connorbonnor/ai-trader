@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-30T17:16:49Z",
+  "updated_at": "2026-12-30T18:11:50Z",
   "date": "2026-12-30",
   "paper": true,
   "market_open": true,
   "desks": {
     "stocks": {
       "budget": 2000.0,
-      "day_pl": -8.59,
+      "day_pl": -22.9,
       "stop_at": -300.0,
       "lock_at": 400.0,
       "halted": null
     },
     "crypto": {
       "budget": 1000.0,
-      "day_pl": -2.38,
+      "day_pl": -8.07,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
     },
     "options": {
       "budget": 1000.0,
-      "day_pl": -17.0,
+      "day_pl": -12.0,
       "stop_at": -150.0,
       "lock_at": 200.0,
       "halted": null
@@ -30,19 +30,19 @@
     "since": "2026-12-22",
     "paused": null,
     "budget": 3000.0,
-    "value": 2991.66,
-    "pl": -8.34,
+    "value": 2964.03,
+    "pl": -35.97,
     "peak": 3048.87,
-    "spy_pl": 17.52,
-    "tqqq_pl": 35.08,
-    "day_pl": -11.14,
+    "spy_pl": 8.2,
+    "tqqq_pl": -12.47,
+    "day_pl": -38.77,
     "sleeves": [
       {
         "id": "soxl",
         "name": "SOXL Growth v2.4.5 RL",
         "budget": 1000.0,
-        "value": 985.35,
-        "pl": -14.65,
+        "value": 994.32,
+        "pl": -5.68,
         "holds": [
           {
             "symbol": "SPXS",
@@ -50,14 +50,14 @@
           }
         ],
         "at_close": 961.68,
-        "day_pl": 17.23
+        "day_pl": 26.2
       },
       {
         "id": "grail",
         "name": "The Holy Grail",
         "budget": 1000.0,
-        "value": 1011.57,
-        "pl": 11.57,
+        "value": 995.76,
+        "pl": -4.24,
         "holds": [
           {
             "symbol": "TQQQ",
@@ -65,14 +65,14 @@
           }
         ],
         "at_close": 1040.96,
-        "day_pl": -13.41
+        "day_pl": -29.22
       },
       {
         "id": "kmlm",
         "name": "Simons KMLM switcher V2",
         "budget": 1000.0,
-        "value": 994.74,
-        "pl": -5.26,
+        "value": 973.95,
+        "pl": -26.05,
         "holds": [
           {
             "symbol": "SOXL",
@@ -84,21 +84,21 @@
           }
         ],
         "at_close": 1042.54,
-        "day_pl": -14.96
+        "day_pl": -35.75
       }
     ]
   },
   "totals": {
-    "actual_today": -27.97,
-    "potential_today": -0.59,
-    "actual_all": -382.92,
-    "potential_all": -1158.64,
-    "taken_all": 157,
-    "passed_all": 342,
-    "taken_today": 13,
-    "passed_today": 22,
+    "actual_today": -42.97,
+    "potential_today": 39.96,
+    "actual_all": -397.92,
+    "potential_all": -1118.09,
+    "taken_all": 158,
+    "passed_all": 343,
+    "taken_today": 14,
+    "passed_today": 23,
     "wins": 46,
-    "losses": 83,
+    "losses": 86,
     "since": "2026-12-10",
     "bot_vs_spy": {
       "bot": -27.45,
@@ -113,15 +113,15 @@
       "budget": 2000.0,
       "ideas": 317,
       "taken": 111,
-      "closed": 104,
+      "closed": 106,
       "wins": 37,
-      "losses": 66,
-      "win_rate": 36,
-      "avg_r": -0.1,
-      "profit_factor": 0.58,
-      "actual_pl": -79.0,
-      "vetoed_pl": -29.92,
-      "vetoed_n": 104,
+      "losses": 68,
+      "win_rate": 35,
+      "avg_r": -0.11,
+      "profit_factor": 0.55,
+      "actual_pl": -93.31,
+      "vetoed_pl": -32.26,
+      "vetoed_n": 105,
       "skipped_pl": 55.32,
       "skipped_n": 92,
       "since": "2026-12-10",
@@ -133,13 +133,13 @@
       "budget": 1000.0,
       "ideas": 8,
       "taken": 5,
-      "closed": 4,
+      "closed": 5,
       "wins": 1,
-      "losses": 3,
-      "win_rate": 25,
-      "avg_r": -0.36,
-      "profit_factor": 0.29,
-      "actual_pl": -18.92,
+      "losses": 4,
+      "win_rate": 20,
+      "avg_r": -0.62,
+      "profit_factor": 0.22,
+      "actual_pl": -24.61,
       "vetoed_pl": -8.32,
       "vetoed_n": 3,
       "skipped_pl": 0,
@@ -151,15 +151,15 @@
       "desk": "options",
       "name": "Options",
       "budget": 1000.0,
-      "ideas": 174,
-      "taken": 41,
+      "ideas": 176,
+      "taken": 42,
       "closed": 22,
       "wins": 8,
       "losses": 14,
       "win_rate": 36,
       "avg_r": -0.21,
       "profit_factor": 0.59,
-      "actual_pl": -285.0,
+      "actual_pl": -280.0,
       "vetoed_pl": -1196.0,
       "vetoed_n": 96,
       "skipped_pl": -104.0,
@@ -173,47 +173,47 @@
       "id": "goldie",
       "name": "Goldie Bullard",
       "title": "The Greedy One",
-      "right": 217,
-      "calls": 442
+      "right": 218,
+      "calls": 446
     },
     {
       "id": "margaret",
       "name": "Margaret Hale",
       "title": "The Conservative",
       "right": 232,
-      "calls": 442
+      "calls": 446
     },
     {
       "id": "professor",
       "name": "Dr. Felix Brandt",
       "title": "The Professor",
-      "right": 213,
-      "calls": 442
+      "right": 214,
+      "calls": 446
     },
     {
       "id": "nadia",
       "name": "Nadia Wire",
       "title": "The News Hound",
-      "right": 247,
-      "calls": 442
+      "right": 248,
+      "calls": 446
     },
     {
       "id": "vic",
       "name": "Vic Contrario",
       "title": "The Contrarian",
-      "right": 244,
-      "calls": 442
+      "right": 246,
+      "calls": 446
     }
   ],
   "days": [
     {
       "date": "2026-12-30",
-      "actual": -27.97,
-      "potential": -0.59,
-      "taken": 13,
-      "passed": 22,
+      "actual": -42.97,
+      "potential": 39.96,
+      "taken": 14,
+      "passed": 23,
       "wins": 0,
-      "losses": 3
+      "losses": 6
     },
     {
       "date": "2026-12-29",
@@ -349,6 +349,112 @@
   "trades": [
     {
       "date": "2026-12-30",
+      "time_et": "13:10",
+      "desk": "options",
+      "symbol": "AAL270108P00012500",
+      "label": "AAL Jan 08 2027 12.5 Put",
+      "side": "put",
+      "qty": 800.0,
+      "entry": 0.42,
+      "stop": 0.37,
+      "target": 0.56,
+      "max_loss": 40.0,
+      "approve": 3,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "approve",
+          "c": 0.58,
+          "r": "Airlines move, baby: the tape's red 0.83%, AAL is under VWAP and just cracked its range low, and while a penny-thin break with no volume print isn't the thunder I love, a shot at 30% on premium is worth stepping into the"
+        },
+        {
+          "m": "margaret",
+          "v": "veto",
+          "c": 0.68,
+          "r": "With respect, I must decline: American is cancelling China flights after reported military strikes in Cuba, so one headline or oil move could jump an eight-contract position straight through a six-cent stop, and the brea"
+        },
+        {
+          "m": "professor",
+          "v": "approve",
+          "c": 0.58,
+          "r": "Reward to risk of about 2.0, a mere 0.08% extension below the range and a respectable opening range near 2% of price put the breakeven hit rate around one in three before costs; the 13:10 trigger and a one-cent spread ag"
+        },
+        {
+          "m": "nadia",
+          "v": "approve",
+          "c": 0.54,
+          "r": "Scoop: skip the Anglo American mine stories, they're the wrong company; the real lead is American cancelling U.S.-China flights after military strikes in Cuba, a live geopolitical headwind that could keep pushing the sto"
+        },
+        {
+          "m": "vic",
+          "v": "veto",
+          "c": 0.74,
+          "r": "Shorting an airline by one whole penny below its range, with SPY already down 0.83% and grim geopolitical headlines a day old, is arriving at the party as the chairs get stacked; the biggest risk is a trivial bounce back"
+        }
+      ],
+      "decision": "taken",
+      "source": "board",
+      "result": "open",
+      "exit": 0.4,
+      "pl": -16.0,
+      "pl_kind": "actual"
+    },
+    {
+      "date": "2026-12-30",
+      "time_et": "13:10",
+      "desk": "options",
+      "symbol": "KO270108P00094000",
+      "label": "KO Jan 08 2027 94 Put",
+      "side": "put",
+      "qty": 300.0,
+      "entry": 0.91,
+      "stop": 0.71,
+      "target": 1.32,
+      "max_loss": 60.0,
+      "approve": 2,
+      "votes_n": 5,
+      "votes": [
+        {
+          "m": "goldie",
+          "v": "veto",
+          "c": 0.72,
+          "r": "Coca-Cola? I've seen parked cars with more momentum, and a 0.15% dribble under the range in the sleepiest name on the board isn't a breakdown, it's a nap."
+        },
+        {
+          "m": "margaret",
+          "v": "approve",
+          "c": 0.62,
+          "r": "Coca-Cola is agreeably dull, with no earnings, deal or ruling evident in the file, a clean break below the range and VWAP, and a modest planned loss of $61.50, though I note SPY's 0.83 percent decline is approaching my o"
+        },
+        {
+          "m": "professor",
+          "v": "veto",
+          "c": 0.6,
+          "r": "The 2.0 reward to risk is respectable and the 0.15% extension modest, but an opening range of only 0.57% of price puts the underlying stop a mere 0.44% away, within ordinary noise, and with a 13:10 trigger and a spread c"
+        },
+        {
+          "m": "nadia",
+          "v": "veto",
+          "c": 0.66,
+          "r": "My only Coke headline is a Mekong Delta sustainability workshop, which moves no stock, so this is an unexplained dip, and a 0.15% slip below the range with no volume figure in the dossier doesn't prove the move is real."
+        },
+        {
+          "m": "vic",
+          "v": "approve",
+          "c": 0.54,
+          "r": "Nobody brags about shorting fizzy water, and the only news is a Mekong Delta workshop, so this is the quiet, overlooked breakdown I grudgingly like; the biggest thing that could go wrong is frightened money hiding in def"
+        }
+      ],
+      "decision": "vetoed",
+      "source": "board",
+      "result": "pending",
+      "exit": null,
+      "pl": null,
+      "pl_kind": "potential"
+    },
+    {
+      "date": "2026-12-30",
       "time_et": "12:10",
       "desk": "options",
       "symbol": "SOFI270108P00012500",
@@ -396,8 +502,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 0.32,
-      "pl": -1.0,
+      "exit": 0.35,
+      "pl": 2.0,
       "pl_kind": "actual"
     },
     {
@@ -449,8 +555,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 1.67,
-      "pl": -16.0,
+      "exit": 1.76,
+      "pl": 2.0,
       "pl_kind": "actual"
     },
     {
@@ -502,8 +608,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 63.19,
-      "pl": -0.06,
+      "exit": 63.21,
+      "pl": -0.02,
       "pl_kind": "actual"
     },
     {
@@ -554,9 +660,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 0.86,
+      "pl": 32.0,
       "pl_kind": "potential"
     },
     {
@@ -607,9 +713,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 33.71,
+      "pl": 0.32,
       "pl_kind": "potential"
     },
     {
@@ -660,9 +766,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 1.69,
+      "pl": 24.0,
       "pl_kind": "potential"
     },
     {
@@ -713,9 +819,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "pending",
-      "exit": null,
-      "pl": null,
+      "result": "open",
+      "exit": 13.56,
+      "pl": -0.55,
       "pl_kind": "potential"
     },
     {
@@ -767,8 +873,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 32.705,
-      "pl": 0.55,
+      "exit": 32.63,
+      "pl": -0.2,
       "pl_kind": "actual"
     },
     {
@@ -820,8 +926,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 277.92,
-      "pl": -1.03,
+      "exit": 275.66,
+      "pl": -3.29,
       "pl_kind": "actual"
     },
     {
@@ -873,8 +979,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 310.62,
-      "pl": -1.14,
+      "exit": 308.0,
+      "pl": -3.76,
       "pl_kind": "actual"
     },
     {
@@ -926,8 +1032,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 0.64,
-      "pl": 114.0,
+      "exit": 0.62,
+      "pl": 102.0,
       "pl_kind": "potential"
     },
     {
@@ -978,9 +1084,9 @@
       ],
       "decision": "vetoed",
       "source": "board",
-      "result": "open",
-      "exit": 26.88,
-      "pl": 0.26,
+      "result": "stop",
+      "exit": 26.68,
+      "pl": -2.34,
       "pl_kind": "potential"
     },
     {
@@ -1032,8 +1138,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 0.37,
-      "pl": -1.0,
+      "exit": 0.36,
+      "pl": -2.0,
       "pl_kind": "potential"
     },
     {
@@ -1085,8 +1191,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 26.43,
-      "pl": -0.52,
+      "exit": 26.46,
+      "pl": -0.13,
       "pl_kind": "potential"
     },
     {
@@ -1138,8 +1244,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 43.055,
-      "pl": -0.12,
+      "exit": 43.095,
+      "pl": 0.2,
       "pl_kind": "potential"
     },
     {
@@ -1191,8 +1297,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 1.69,
-      "pl": -6.0,
+      "exit": 1.72,
+      "pl": 0.0,
       "pl_kind": "potential"
     },
     {
@@ -1296,9 +1402,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 49.76,
-      "pl": -2.68,
+      "result": "stop",
+      "exit": 49.55,
+      "pl": -3.94,
       "pl_kind": "actual"
     },
     {
@@ -1350,8 +1456,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 138.75,
-      "pl": 0.38,
+      "exit": 137.96,
+      "pl": -1.2,
       "pl_kind": "potential"
     },
     {
@@ -1403,8 +1509,8 @@
       "decision": "skipped",
       "source": "board",
       "result": "open",
-      "exit": 218.13,
-      "pl": 1.64,
+      "exit": 217.01,
+      "pl": 0.52,
       "pl_kind": "potential"
     },
     {
@@ -1455,9 +1561,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 128.55,
-      "pl": -1.88,
+      "result": "stop",
+      "exit": 127.02,
+      "pl": -4.94,
       "pl_kind": "actual"
     },
     {
@@ -1562,8 +1668,8 @@
       "decision": "taken",
       "source": "board",
       "result": "open",
-      "exit": 30.55,
-      "pl": 7.57,
+      "exit": 30.15,
+      "pl": 3.17,
       "pl_kind": "actual"
     },
     {
@@ -1667,9 +1773,9 @@
       ],
       "decision": "taken",
       "source": "board",
-      "result": "open",
-      "exit": 48669.853,
-      "pl": -2.38,
+      "result": "stop",
+      "exit": 48448.875,
+      "pl": -8.07,
       "pl_kind": "actual"
     },
     {
@@ -1774,8 +1880,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 33.895,
-      "pl": 5.15,
+      "exit": 33.83,
+      "pl": 4.5,
       "pl_kind": "potential"
     },
     {
@@ -1827,8 +1933,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 41.17,
-      "pl": 10.16,
+      "exit": 40.55,
+      "pl": 5.2,
       "pl_kind": "potential"
     },
     {
@@ -1880,8 +1986,8 @@
       "decision": "vetoed",
       "source": "board",
       "result": "open",
-      "exit": 10.54,
-      "pl": 0.33,
+      "exit": 10.6,
+      "pl": 2.31,
       "pl_kind": "potential"
     },
     {
@@ -26122,12 +26228,12 @@
       "symbol": "TECL",
       "qty": 5.360403,
       "entry": 93.17,
-      "exit": 95.995,
+      "exit": 94.295,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 15.14,
+      "pl": 6.03,
       "pl_kind": "actual"
     },
     {
@@ -26138,12 +26244,12 @@
       "symbol": "TQQQ",
       "qty": 19.290615,
       "entry": 51.74,
-      "exit": 52.3497,
+      "exit": 51.515,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": 11.76,
+      "pl": -4.34,
       "pl_kind": "actual"
     },
     {
@@ -26154,12 +26260,12 @@
       "symbol": "SOXL",
       "qty": 13.269512,
       "entry": 37.622261,
-      "exit": 36.11,
+      "exit": 35.2099,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -20.07,
+      "pl": -32.01,
       "pl_kind": "actual"
     },
     {
@@ -26170,12 +26276,12 @@
       "symbol": "SPXS",
       "qty": 36.644024,
       "entry": 27.24,
-      "exit": 26.8402,
+      "exit": 27.085,
       "closed": null,
       "decision": "taken",
       "source": "rules",
       "result": "open",
-      "pl": -14.65,
+      "pl": -5.68,
       "pl_kind": "actual"
     }
   ]
